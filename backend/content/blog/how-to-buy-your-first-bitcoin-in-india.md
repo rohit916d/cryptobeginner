@@ -1,7 +1,7 @@
 ---
 title: "How to Buy Your First Bitcoin in India: A Step-by-Step Guide for 2026"
 category: "Bitcoin"
-excerpt: "Buying your first Bitcoin in India is easier than you think. This step-by-step 2026 guide covers choosing an exchange, KYC, UPI deposits, placing your first order, and staying safe."
+excerpt: "Learn how to buy Bitcoin in India step by step: pick an FIU-registered exchange, finish KYC, deposit with UPI, place your first order, and store it safely."
 read_time: 8
 author: Crypto Beginner Editorial Team
 cover_image: "/covers/bitcoin.jpg"
@@ -173,6 +173,32 @@ Start small, prioritise security over speed, and treat your first purchase as tu
 
 Ready for the next step? Learn [what Bitcoin actually is and how it works](/learn/what-is-bitcoin) so you understand what you now own.
 
+## Step by Step: Buying Bitcoin With UPI in India
+
+Most first purchases in India happen through UPI, because it is instant and familiar. The screens differ slightly between apps, but on any FIU-registered Indian exchange the flow looks like this:
+
+1. **Open the deposit screen.** In the exchange app, tap "Add Money", "Deposit INR", or the wallet icon, and choose UPI as the deposit method.
+2. **Enter a small amount.** Type the rupee amount — ₹500 or ₹1,000 is plenty for a first purchase. The UPI ID you pay from must belong to the same bank account and name as your exchange KYC; deposits from someone else's account are usually rejected or frozen for review.
+3. **Approve the payment inside your own UPI app.** The exchange sends a collect request or shows a payment screen. Check that the request names the exchange's official merchant or VPA before you approve it, and enter your UPI PIN only inside your own UPI app (Google Pay, PhonePe, Paytm, or your bank's app) — never on a website or in a chat window someone sent you.
+4. **Wait for the INR balance to update.** UPI deposits usually reflect within seconds; occasionally they take a few minutes. Do not pay twice if the balance looks delayed — check the transaction status in your UPI app and the exchange's deposit history first.
+5. **Place the buy order.** Go to the BTC/INR trading pair, choose a market buy, enter the rupee amount, and review the summary screen: the quantity of BTC, the trading fee, and the total. Confirm only when all three look right.
+6. **Verify and record.** Your order history should now show the completed buy. Save a screenshot and note the date, amount, and BTC quantity for your tax records.
+
+Two tax points belong in every UPI walkthrough, because the deposit screen never shows them. First, 1% TDS applies to crypto transfers and sales under India's current rules, deducted by the exchange in most cases. Second, any profit when you eventually sell is taxed at a flat 30% (plus surcharge and cess). Buying itself is not taxed, but the records you keep from this first deposit are what make filing straightforward later. (Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.) If a deposit gets stuck, our guide to [depositing INR on exchanges with UPI](https://cryptobeginner.in/blog/upi-to-crypto-how-indians-deposit-inr-on-exchanges) covers the common failure modes and fixes.
+
+## Common Mistakes First-Time Buyers in India Make
+
+Beyond the general mistakes listed earlier, Indian first-time buyers run into a specific set of traps. Knowing them in advance is cheaper than learning from them.
+
+**Buying through P2P offers from strangers on social media.** Telegram and Instagram "sellers" offering Bitcoin below market price, outside any exchange's escrow system, are one of the most common ways beginners lose money outright — you send rupees, they disappear. Legitimate P2P trading happens inside a platform's escrow, never in a private chat. Our [guide to common crypto scams targeting Indians](https://cryptobeginner.in/blog/7-common-crypto-scams-targeting-indians/) shows how these offers are usually structured, and our [beginner's guide to P2P trading](https://cryptobeginner.in/blog/what-is-crypto-p2p-trading-a-beginner-s-guide/) explains how escrow is supposed to protect you.
+
+**Sending crypto on the wrong network.** When you later move Bitcoin or stablecoins to a wallet, the sending and receiving networks must match exactly. Crypto sent on the wrong network usually cannot be recovered — there is no bank helpline for the blockchain. This is why the test-withdrawal habit from the safety routine above matters so much.
+
+**Assuming the 1% TDS settles your taxes.** It does not. TDS is only an advance deduction; you still owe 30% tax on gains when you sell, and losses on one crypto cannot be set off against gains on another. Buyers who keep no records discover this painfully at filing time. Our guide on [keeping crypto records for Indian tax filing](https://cryptobeginner.in/blog/how-to-keep-crypto-records-india-tax-filing/) shows the simple habit that prevents it.
+
+**Using unregistered foreign apps.** Some overseas platforms are not registered with India's FIU and have faced app-store removals and URL blocks. Money sent there can be hard to withdraw, TDS handling is unclear, and if something goes wrong there is effectively no Indian regulator to complain to. An FIU-registered Indian exchange is the safer starting point for a first purchase.
+
+**Paying a "release fee" or "verification charge" after buying.** If anyone — a "support agent", a recovery service, a fellow investor — asks for an extra payment to unlock, verify, or release your own crypto, it is a scam. Legitimate exchanges deduct their published fees from the transaction itself; they never ask for a separate unlocking payment.
 
 ## Keep Learning
 

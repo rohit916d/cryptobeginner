@@ -93,3 +93,4 @@ A careful first setup takes under an hour: buy officially, verify the device, se
 - [What is a Crypto Hot Wallet vs Cold Wallet?](/blog/what-is-a-crypto-hot-wallet-vs-cold-wallet/) — explains the difference between crypto hot wallet and cold wallet
 - [What Is a Paper Wallet? Old Crypto Storage Explained](/blog/what-is-a-paper-wallet-india-guide/) — explains what a paper wallet is and why it matters
 - [What Is a Watch-Only Wallet? Track Crypto Without Risk](/blog/what-is-a-watch-only-wallet-india-guide/) — explains what a watch-only wallet is and why it matters
+- [How to Buy Your First Bitcoin in India: A Step-by-Step Guide](/blog/how-to-buy-your-first-bitcoin-in-india/) — the step-by-step buying guide that comes before setting up cold storage
