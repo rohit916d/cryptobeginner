@@ -1,7 +1,7 @@
 ---
 title: "Binance Withdrawals Fully Restored After Hack: India Guide"
 category: "Security"
-excerpt: "Binance has fully lifted the withdrawal freeze from its $6.3B October hack. What the 26 November announcement means for Indian users."
+excerpt: "Binance has fully lifted the withdrawal freeze from its $6.3B October hack. What the 26 November announcement means for Indian users and what to check first."
 read_time: 9
 author: Crypto Beginner Editorial Team
 cover_image: "/covers/security.jpg"
