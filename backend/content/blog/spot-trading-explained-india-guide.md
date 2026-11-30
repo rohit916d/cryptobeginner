@@ -136,3 +136,4 @@ Yes. In India, gains from selling crypto are taxed at a flat 30% under the virtu
 - [How to Create a Crypto Trading Plan (Even as a Beginner)](/blog/how-to-create-a-crypto-trading-plan-beginners-guide/) — shows you how to create a crypto trading plan (even as a beginner), step by step
 - [What Is a Trading Pair? BTC/INR Explained for Beginners](/blog/what-is-a-trading-pair-india-guide/) — explains what a trading pair is and why it matters
 - [What Is Crypto Trading Volume in India? Full Guide](/blog/what-is-crypto-trading-volume-india-guide/) — explains what crypto trading volume in india is and why it matters
+- [What Are Crypto Futures? Contracts and Risks Explained](/blog/what-are-crypto-futures-explained-india-guide/) — explains what crypto futures are, how leverage works, and the risks beginners should know

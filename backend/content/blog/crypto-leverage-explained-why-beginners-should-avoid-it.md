@@ -133,3 +133,4 @@ If you found this guide useful, these related guides will help you go deeper:
 - [What Is a Crypto ETF? What Indian Beginners Must Know](https://cryptobeginner.in/blog/what-is-a-crypto-etf-india-guide)
 - [Why Crypto Prices Swing So Much: Volatility Explained](https://cryptobeginner.in/blog/why-crypto-prices-swing-so-much-volatility-guide)
 - [How Do Crypto Prices Get Value? Supply and Demand Basics](https://cryptobeginner.in/blog/how-do-crypto-prices-get-value-india-guide)
+- [What Are Crypto Futures? Contracts and Risks Explained](https://cryptobeginner.in/blog/what-are-crypto-futures-explained-india-guide)

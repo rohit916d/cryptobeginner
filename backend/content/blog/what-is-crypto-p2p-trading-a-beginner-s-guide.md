@@ -124,3 +124,4 @@ If you found this guide useful, these related guides will help you go deeper:
 - [The Hardest Part of Crypto Trading Isn't Finding a Trade](https://cryptobeginner.in/blog/the-hardest-part-of-crypto-trading-isn-t-finding-a-trade)
 - [Why USDT Costs 6% More in India: The Premium Explained](https://cryptobeginner.in/blog/usdt-premium-india-guide)
 - [How to Buy Your First Bitcoin in India: A Step-by-Step Guide for 2026](https://cryptobeginner.in/blog/how-to-buy-your-first-bitcoin-in-india)
+- [UPI to Crypto: How Indians Deposit INR on Exchanges](https://cryptobeginner.in/blog/upi-to-crypto-how-indians-deposit-inr-on-exchanges)

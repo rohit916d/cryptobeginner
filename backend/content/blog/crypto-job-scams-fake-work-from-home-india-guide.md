@@ -143,3 +143,4 @@ Crypto work-from-home scams succeed because they sell exactly what job seekers w
 - [Fake Crypto Apps & Telegram Scams: How Indians Stay Safe](/blog/fake-crypto-apps-telegram-scams-india-guide/) — a beginner-friendly guide to fake crypto apps & telegram scams
 - [NFT Scams Explained: Fake Collections and Wash Trading](/blog/nft-scams-fake-collections-wash-trading-india-guide/) — a beginner-friendly guide to nft scams explained
 - [Phishing Emails & Fake Exchange Sites: India Safety Guide](/blog/phishing-emails-fake-exchange-websites-india-guide/) — a beginner-friendly guide to phishing emails & fake exchange sites
+- [Getting Paid in Crypto in India: Salary & Freelance Guide](/blog/getting-paid-in-crypto-india-salary-freelance-guide/) — a beginner-friendly guide to getting paid in crypto in india

@@ -123,7 +123,7 @@ UPI is the most convenient method, but it's not the only one. Here's how the opt
 
 **Bank transfers** (IMPS for instant, NEFT for scheduled) work well for larger amounts — there's no ₹1,00,000-per-transaction-style UPI cap getting in your way. The exchange gives you its bank account details, you add it as a beneficiary in your net banking, and transfer. The catch: the first transfer to a new beneficiary sometimes has a cooling period, so plan ahead.
 
-**P2P (peer-to-peer)** is the fallback. Instead of depositing to the exchange directly, you buy crypto from another user on the exchange's P2P marketplace, paying them via UPI or bank transfer while the exchange holds the crypto in escrow until both sides confirm. It's useful when direct INR deposits are down, but it has its own risks — always stay inside the exchange's escrow system and never pay a seller outside the platform. (Our guide to P2P trading in India covers this in detail.)
+**P2P (peer-to-peer)** is the fallback. Instead of depositing to the exchange directly, you buy crypto from another user on the exchange's P2P marketplace, paying them via UPI or bank transfer while the exchange holds the crypto in escrow until both sides confirm. It's useful when direct INR deposits are down, but it has its own risks — always stay inside the exchange's escrow system and never pay a seller outside the platform. (Our guide to [P2P trading in India](/blog/what-is-crypto-p2p-trading-a-beginner-s-guide) covers this in detail.)
 
 ## What deposits actually cost you
 
@@ -145,6 +145,18 @@ Run through this list before you send your first rupee:
 4. **Use your own bank account.** Name on the bank account must match your exchange KYC. No exceptions.
 5. **Beware of fake support.** No legitimate exchange support agent will ever ask for your UPI PIN, your OTP, or remote access to your phone. Anyone asking is a scammer.
 6. **Keep records from day one.** Screenshot every deposit, save every UTR number, and maintain a simple spreadsheet of deposits, trades, and withdrawals. You'll thank yourself at tax-filing time.
+
+## UPI Deposit Limits: What to Plan Around
+
+UPI feels limitless because everyday payments are instant and free — but deposits to a crypto exchange run into limits from three different places, and beginners usually discover them mid-transaction.
+
+**Your bank's daily UPI limit.** Most Indian banks cap UPI transfers at around ₹1,00,000 per day per account, and some set the cap lower. The exact figure varies by bank, so check yours in your banking app rather than guessing. Hitting the cap mid-deposit simply declines the payment — your money stays put — but repeated failed attempts can trigger your bank's fraud filters, so do not keep retrying the same amount.
+
+**Per-transaction limits.** Some banks and UPI apps also cap individual transactions, often lower than the daily limit. A deposit that works fine at ₹25,000 may fail at ₹90,000 for this reason alone, even with daily limit remaining.
+
+**The exchange's own minimums and maximums.** Exchanges set their own minimum deposit (often a few hundred rupees) and sometimes a maximum per deposit. These are shown on the deposit screen — read them before you send, not after a failed attempt.
+
+How to plan around all three: for a first deposit, start with a small test amount well under every limit, confirm it credits, and only then send the rest. For a larger amount than your daily UPI limit allows, split it across days — or use an IMPS bank transfer instead, which has no UPI-style daily cap. And if a deposit fails, check which limit you hit before retrying: the fix for a bank cap is waiting until tomorrow, not tapping "pay" again. Our guide to [P2P trading](/blog/what-is-crypto-p2p-trading-a-beginner-s-guide) explains the fallback route for days when direct deposits are unavailable.
 
 ## Frequently asked questions
 

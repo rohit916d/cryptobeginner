@@ -98,3 +98,4 @@ If you found this guide useful, these related guides will help you go deeper:
 - [Why USDT Costs 6% More in India: The Premium Explained](https://cryptobeginner.in/blog/usdt-premium-india-guide)
 - [What Is DeFi? Decentralized Finance Explained Simply](https://cryptobeginner.in/blog/what-is-defi-explained-without-jargon-india-guide)
 - [How to Buy Your First Bitcoin in India: A Step-by-Step Guide for 2026](https://cryptobeginner.in/blog/how-to-buy-your-first-bitcoin-in-india)
+- [Getting Paid in Crypto in India: Salary & Freelance Guide](https://cryptobeginner.in/blog/getting-paid-in-crypto-india-salary-freelance-guide)

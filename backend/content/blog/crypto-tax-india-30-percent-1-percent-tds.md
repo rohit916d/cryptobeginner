@@ -1,7 +1,7 @@
 ---
 title: "Crypto Tax in India Explained: 30% Rule, 1% TDS & How to File in 2026"
 category: "Regulation"
-excerpt: "Confused about crypto tax in India? This plain-English 2026 guide explains the 30% tax on profits, the 1% TDS on every transfer, what you can and can't claim, and how to file your return."
+excerpt: "Crypto tax in India explained simply: the 30% tax on profits, 1% TDS on transfers, what you can and can't claim, and how to file your return."
 read_time: 8
 author: Crypto Beginner Editorial Team
 cover_image: "/covers/regulation.jpg"
@@ -51,7 +51,7 @@ The only thing that's NOT taxed is simply holding. If you bought Bitcoin and it'
 The 30% tax comes with harsh restrictions that beginners often miss:
 
 - **No deductions except the purchase cost.** You can subtract what you originally paid for the crypto, but nothing else — no exchange fees, no gas fees, no internet costs, no "research" expenses.
-- **No set-off of losses.** If you made ₹50,000 on Bitcoin but lost ₹40,000 on an altcoin, you cannot net them out. You pay 30% on the ₹50,000 gain. The ₹40,000 loss just disappears for tax purposes.
+- **[No set-off of losses](/blog/can-you-set-off-crypto-losses-india-guide).** If you made ₹50,000 on Bitcoin but lost ₹40,000 on an altcoin, you cannot net them out. You pay 30% on the ₹50,000 gain. The ₹40,000 loss just disappears for tax purposes.
 - **No carrying losses forward.** Unlike stocks, crypto losses can't be carried to next year either.
 
 ### A worked example
@@ -144,6 +144,20 @@ India's crypto tax framework is widely considered punitive, and the industry has
 The practical takeaway for beginners: factor the 30% tax into every decision. A trade that looks profitable before tax can look very different after. Keep records from day one — it's far easier than reconstructing a year's trades in March.
 
 Trading on a properly registered platform makes that record-keeping far easier, so before you trust any platform with your money, use our checklist on [how to check if an exchange is FIU-registered](/blog/how-to-check-if-exchange-is-fiu-registered-india-guide).
+
+*Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.*
+
+## Advance Tax: The Quarterly Deadline Beginners Miss
+
+Most beginners learn about the 30% tax at filing time — and then discover a second obligation they missed all year: advance tax.
+
+In India, if your total tax liability for the year is ₹10,000 or more, you are generally expected to pay it in instalments during the year, not in one lump sum at filing time. Crypto gains count toward that liability, so a profitable year of trading can easily cross the threshold even if your salary already has TDS deducted.
+
+The instalment schedule runs on the financial year: roughly 15% of your estimated annual tax by mid-June, 45% by mid-September, 75% by mid-December, and 100% by mid-March. The percentages apply to your total estimated tax for the year, including salary, business income, and crypto gains together — not to crypto alone. If you pay late or pay too little, interest can apply under the advance-tax rules, which quietly adds to what you owe.
+
+For crypto traders, the practical challenge is estimation: you cannot know your full-year gains in June. A workable approach is to set aside roughly a third of every profitable sale when it happens — the 30% tax plus cess — in a separate savings account, and pay each quarterly instalment from that pot based on your gains so far. If your later trades lose money, remember the no-set-off rule: those losses do not reduce the tax on earlier gains, so do not spend the set-aside money expecting a refund at filing time.
+
+This is a summary of how the system works, not personal tax advice — the exact calculation depends on your full income picture. Our guide to [crypto advance tax](/blog/crypto-advance-tax-india-quarterly-payments-guide) walks through the quarterly schedule in detail, and a CA can confirm your instalments before each due date.
 
 *Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.*
 

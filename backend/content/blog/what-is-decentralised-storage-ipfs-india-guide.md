@@ -127,3 +127,4 @@ Start with reading and exploring through a gateway, keep personal files off publ
 - [What Is Decentralised Identity (DID)? A Beginner's Guide](/blog/what-is-decentralised-identity-did-india-guide/) — explains what decentralised identity (did) is and why it matters
 - [Read a Token Contract on a Block Explorer: Beginner Guide](/blog/how-to-read-a-token-contract-on-a-block-explorer-guide/) — a beginner-friendly guide to read a token contract on a block explorer
 - [What Is a Node in Crypto? Validators Explained Simply](/blog/what-is-a-node-validators-india-guide/) — explains what a node in crypto is and why it matters
+- [What Is Web3? The Internet's Next Chapter Explained Simply](/blog/what-is-web3-internets-next-chapter-explained/) — explains what web3 is and how it works for indian beginners

@@ -156,6 +156,22 @@ Sooner or later, every Web3 beginner faces a button that says "Connect Wallet" �
 
 The habit to build is simple: connect freely, sign carefully, approve rarely. And whenever a wallet request surprises you, close it and re-read the app's official documentation before trying again. Nothing legitimate in Web3 punishes you for taking five extra minutes.
 
+## A Sensible Web3 Learning Path for Indian Beginners
+
+Web3 rewards patience more than speed. A structured path keeps you from paying "tuition" in the form of lost funds, so here is an order that works for most beginners.
+
+**Step 1: wallets and seed phrases (week 1).** Before touching any app, learn how a crypto wallet works and why the seed phrase matters. Set one up, write the phrase on paper, and practise restoring it. If you cannot confidently explain what happens when a seed phrase is lost, you are not ready for step 2 — our guide to [storing crypto safely](/blog/how-to-store-crypto-safely-india-beginners-guide) covers the security habits that matter most.
+
+**Step 2: small, real transactions (weeks 2–3).** Move a tiny amount between your own wallets, then try a simple swap on a decentralised exchange. The goal is not profit — it is learning how network fees, confirmations, and wallet approvals feel when real money is involved. Keep the amounts at "pizza money" level.
+
+**Step 3: DeFi basics (weeks 4–6).** Read how lending, borrowing, and swapping work without a bank, and try one small, well-understood action. Our plain-language [DeFi guide](/blog/what-is-defi-explained-without-jargon-india-guide) is the right starting point — and its warning applies here too: smart-contract bugs have cost users real money, so only experiment with sums you can afford to lose completely.
+
+**Step 4: observe before participating (ongoing).** Watch how a DAO votes, follow an NFT project without buying, and read a project's documentation before its marketing. Most Web3 losses come from joining something before understanding it; observation is free and teaches the same lessons.
+
+**Step 5: testnets for everything new.** Whenever you want to try an unfamiliar app or chain, look for its test network first. Practising with valueless test tokens builds the same muscle memory as real transactions, minus the risk.
+
+The common thread: every step is small, reversible, and cheap. Beginners who rush to step 3 or 4 usually end up re-learning steps 1 and 2 — expensively.
+
 ## Conclusion: Understand Web3, Don't Worship or Dismiss It
 
 Web3 is best understood as an experiment in progress: an attempt to rebuild parts of the internet so users own what they create and use. Some of it will work — decentralised finance and digital ownership are already real. Some of it will fail — and the failures will be loud, expensive, and instructive.

@@ -143,3 +143,4 @@ The 1% TDS under Section 194S applies to payments made for the transfer of a VDA
 - [NRI Crypto Rules in India: Accounts, Tax and FEMA Guide](/blog/nri-crypto-rules-india-accounts-tax-fema-guide/) — a beginner-friendly guide to nri crypto rules in india
 - [How to Keep Crypto Tax Records for Filing in India](/blog/how-to-keep-crypto-records-india-tax-filing/) — shows you how to keep crypto tax records for filing in india, step by step
 - [Crypto Tax Notices in India: Beginner's Guide 2026](/blog/crypto-tax-notices-india-beginners-guide/) — a beginner-friendly guide to crypto tax notices in india
+- [Crypto Tax in India Explained: 30% Rule, 1% TDS & How to File in 2026](/blog/crypto-tax-india-30-percent-1-percent-tds/) — explains crypto tax in india, the 30% rule and 1% tds

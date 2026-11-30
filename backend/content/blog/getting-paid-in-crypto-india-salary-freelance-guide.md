@@ -113,6 +113,20 @@ If you suspect fraud, stop communicating, preserve screenshots and transaction I
 
 Before accepting any crypto-paid work, confirm: a written agreement stating amount, asset, payment date, and INR valuation method; a genuinely tradeable payment asset that is not a fake copy; a confirmed wallet address and network; the full cost of converting to INR, including fees, spreads, and TDS; a plan for volatility, including prompt conversion of bill money; records kept from day one, with INR values at receipt and sale; and a professional tax check, especially for foreign clients. If you cannot answer yes to most of these, pause and fix the gaps before starting work. A good client respects careful questions; a scammer pressures you to skip them.
 
+## When the Payment Goes Wrong: Late Pay, Wrong Asset, Wrong Network
+
+Not every problem with crypto pay is a scam. Honest mistakes happen, and knowing the difference — and what to do — saves both money and relationships.
+
+**Late payment.** If a client misses the agreed date, send a short written follow-up restating the amount, asset, wallet address, and the original due date, and ask for a new date in writing. One polite reminder is normal; a pattern of delays is a signal. Do not start the next milestone until the previous payment lands, and keep every message — if a dispute ever needs a record, the message history is your evidence. A client who goes silent after two written follow-ups is telling you something; pause the work rather than chasing it with more unpaid hours.
+
+**Paid in the wrong asset.** Sometimes a client sends a different coin than agreed — often because they assumed it was "basically the same." Do not silently accept it. The wrong asset can be harder to convert, carry different tax treatment, or be worth less than the agreed amount. Reply promptly, state what was agreed, and ask them to correct it or agree a conversion value in writing before you spend or convert anything.
+
+**Sent on the wrong network.** Crypto networks are not interchangeable: a payment sent on the wrong network may not appear in your wallet at all. If this happens, stop and do not send anything else. Note the transaction ID, check the transaction on a block explorer for the network it was sent on, and contact your wallet or exchange support with the details — recovery is sometimes possible, sometimes not, and it depends on the wallet and network involved. This is why the "confirm the network first" step in the payment flow matters so much: a two-minute check prevents a problem that can take weeks to untangle, if it can be untangled at all.
+
+**Partial payment.** If a client pays part of the agreed amount and promises the rest "soon," treat the unpaid balance as outstanding work, not a favour. Record the partial payment with its date, asset, and INR value, and agree the remaining schedule in writing before continuing.
+
+In every case, the same habit protects you: written terms before the work, records during it, and no further work until the payment picture is clear. Our guide on [keeping crypto tax records](/blog/how-to-keep-crypto-records-india-tax-filing/) shows what to save for each payment.
+
 ## Frequently Asked Questions
 
 ### Is it legal to get paid in crypto in India?

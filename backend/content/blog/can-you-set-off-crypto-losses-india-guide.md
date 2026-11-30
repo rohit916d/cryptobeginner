@@ -118,3 +118,4 @@ In India, crypto losses cannot be set off against crypto gains and cannot be car
 - [How to Keep Crypto Tax Records for Filing in India](/blog/how-to-keep-crypto-records-india-tax-filing/) — shows you how to keep crypto tax records for filing in india, step by step
 - [Schedule VDA Explained: Where Crypto Goes in Your ITR](/blog/schedule-vda-explained-india-itr-guide/) — a beginner-friendly guide to schedule vda explained
 - [Crypto Advance Tax in India: Quarterly Payments Explained](/blog/crypto-advance-tax-india-quarterly-payments-guide/) — a beginner-friendly guide to crypto advance tax in india
+- [Crypto Tax in India Explained: 30% Rule, 1% TDS & How to File in 2026](/blog/crypto-tax-india-30-percent-1-percent-tds/) — explains crypto tax in india, the 30% rule and 1% tds
