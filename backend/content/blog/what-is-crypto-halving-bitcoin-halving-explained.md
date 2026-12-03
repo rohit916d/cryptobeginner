@@ -103,6 +103,31 @@ And one India-specific note: if you hold Bitcoin on an Indian exchange through a
 Want to understand the mining process that halvings regulate? Continue with [our free beginner track](/learn), which explains mining, blocks, and supply from absolute zero.
 
 
+## The Halving Schedule, Worked Out in Numbers
+
+Abstract schedules are easier to trust when you run the arithmetic yourself. Bitcoin targets one block roughly every ten minutes, which works out to about **144 blocks per day**. Multiply the block reward by 144 and you get the approximate number of new Bitcoins created daily in each era:
+
+| Era | Block reward | Approx. new BTC per day |
+|---|---|---|
+| 2009 – 2012 | 50 BTC | ~7,200 |
+| 2020 – 2024 | 6.25 BTC | ~900 |
+| 2024 – ~2028 | 3.125 BTC | ~450 |
+| ~2028 onwards | 1.5625 BTC | ~225 |
+
+Read that table top to bottom and the design intent becomes obvious: Bitcoin's issuance is a countdown, not a policy. In the network's first years, thousands of new coins entered circulation daily. Today the figure is a few hundred, and it will keep shrinking on a schedule anyone can calculate in advance. This worked example uses approximate figures — block times vary slightly — but the pattern is exact, because it is enforced by code rather than announced by a committee.
+
+You can also estimate the next halving date yourself. The current era began at block **840,000** in April 2024, and the next halving is coded for block **1,050,000**. Count the blocks remaining, multiply by the roughly ten-minute target block time, and you land in the first half of 2028. Treat any exact date you see online as an estimate, not a schedule: blocks arrive slightly faster or slower than ten minutes depending on total mining power, so the calendar date drifts even though the block height never changes. This is a useful beginner lesson in itself — Bitcoin schedules events in *blocks*, and the human calendar is only an approximation layered on top.
+
+### What actually changed after the April 2024 halving
+
+The fourth halving, in April 2024, cut the block reward from 6.25 BTC to **3.125 BTC**. For miners, the change was mechanical and immediate: the same hardware, electricity, and effort suddenly produced half as much new Bitcoin per block. Operations that survived did so the way the "How Does the Halving Affect Miners?" section above describes — more efficient machines, cheaper power, and a growing reliance on transaction fees as a share of income. The network's total computing power (its hash rate) dipped briefly around the event and then recovered, which is the difficulty adjustment doing its job. If you want to understand that security side in depth, our guide to [hash rate and mining power](https://cryptobeginner.in/blog/what-is-a-hash-rate-mining-power-explained) explains it in plain language.
+
+For **holders**, including the many Indians who hold Bitcoin on domestic exchanges, the halving changed nothing operational. Your balance did not halve — only the rate of *new* supply did. No action was required, no conversion happened, and no tax event occurred merely because the protocol reached a scheduled block height. Indian tax treatment continues to attach to what *you* do — buying, selling, swapping, or transferring — not to protocol milestones. If you sell at a profit, the flat 30% tax on gains applies, and 1% TDS applies to transactions, exactly as before the halving. Our complete breakdown of [crypto tax in India — the 30% rate and 1% TDS](https://cryptobeginner.in/blog/crypto-tax-india-30-percent-1-percent-tds) walks through worked examples.
+
+A small number of Indians also mine, usually at a very small scale. For them the halving's lesson is a budgeting one: mining income denominated in Bitcoin halves overnight at each event, while electricity bills do not. Anyone evaluating mining should model the *next* halving (~2028, reward 1.5625 BTC) into their costs from day one, rather than being surprised by a date that has been public for years.
+
+*Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.*
+
 ## Keep Learning
 
 If you found this guide useful, these related guides will help you go deeper:

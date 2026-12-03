@@ -106,6 +106,24 @@ Continue your research skills in [our free beginner track](/learn).
 *Disclaimer: This article is for educational purposes only and does not constitute financial advice. Always do your own research before interacting with any cryptocurrency project.*
 
 
+## Read a Real Whitepaper in 20 Minutes: A Step-by-Step Checklist
+
+Knowing the anatomy of a whitepaper is one thing; sitting down with a real one is another. Here is a timed routine that turns the method above into a single focused session. Set a timer — the discipline of a time limit stops you drifting into marketing pages and social media threads, which is where most "research" quietly goes wrong.
+
+**Minutes 0–3: The problem test.** Read only the introduction. Write down, in one sentence, the problem the project claims to solve. If you cannot write that sentence, stop — the paper has failed its first job. Ask whether the problem is real and whether it genuinely needs a blockchain, or whether an ordinary database and a normal company would solve it more simply.
+
+**Minutes 3–8: The solution in your own words.** Skim the proposed solution and technical overview. Now close the document and explain the mechanism out loud in two or three sentences, as if to a friend. Where your explanation turns vague, the paper was probably vague too. Note the exact claims being made — "faster," "cheaper," "more secure" — and whether any numbers, comparisons, or test results support them.
+
+**Minutes 8–13: Follow the tokens.** Go straight to the tokenomics section. Find four numbers: total supply, the share allocated to the team and early investors, the share for the public, and the unlock schedule. A small circle holding a large share that unlocks soon is one of the most reliable warning signs in all of crypto. Then ask what the token is *for*. If removing the token would change nothing about how the product works, the token exists mainly to be sold.
+
+**Minutes 13–16: Roadmap and team reality check.** Compare the roadmap's past milestones with what actually shipped — a quick search of the project's official channels will usually confirm or contradict it. Check whether team members are named and findable. For Indian readers there is one extra check: does the project acknowledge Indian users' reality at all — for example, how its token would be taxed as a Virtual Digital Asset, or whether its services are even offered in India? Silence on basic regulatory facts is information too.
+
+**Minutes 16–20: The red-flag sweep.** Re-read the sections above on red flags and tick through them one by one: guaranteed-return language, buzzwords without mechanics, plagiarised passages (search one distinctive sentence online), anonymous team plus a large pre-sale. Finish by writing three questions the paper did not answer. A serious project's documentation or community should be able to answer them; evasion is an answer in itself.
+
+This routine pairs naturally with the broader research habit in our guide on [how to DYOR — research before buying crypto in India](https://cryptobeginner.in/blog/how-to-dyor-research-before-buying-crypto-india), and with the fraud patterns collected in our [guide to common crypto scams targeting Indians](https://cryptobeginner.in/blog/7-common-crypto-scams-targeting-indians). Twenty minutes per project feels slow when hype moves fast — but that slowness is precisely the protection. Scams are engineered for people in a hurry.
+
+One final habit makes the routine compound in value: keep a one-page research note for every project you examine. Record the date, the one-sentence problem, the four tokenomics numbers, the red flags you found, and your three unanswered questions. Most notes will end with a decision to walk away, and that is fine — the file becomes your evidence that you did the work. Months later, when a project you rejected is back in the headlines, your note tells you whether anything material has actually changed or whether it is the same pitch wearing new clothes. Judgment you can re-read beats enthusiasm you can only remember.
+
 ## Keep Learning
 
 If you found this guide useful, these related guides will help you go deeper:

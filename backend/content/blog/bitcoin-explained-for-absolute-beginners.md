@@ -102,6 +102,26 @@ Bitcoin is digital money without middlemen: a shared, unchangeable ledger secure
 Ready for the next step? The free structured course at [/learn](/learn) takes you from this overview into wallets, exchanges, and staying safe — one short lesson at a time.
 
 
+## Your First ₹500: What Actually Happens, Step by Step
+
+Abstract explanations land better with one concrete walkthrough. The example below is purely illustrative — it describes mechanics, not a suggestion to buy anything — but every step mirrors what an Indian beginner would actually experience with a first small purchase.
+
+**Step 1: Account and KYC.** You register on a regulated Indian exchange and complete KYC with your PAN and Aadhaar-linked verification. This is mandatory, not optional: Indian platforms must know who their customers are, and your trades are linked to your PAN for tax purposes.
+
+**Step 2: Deposit rupees.** You add ₹500 from your bank account, typically via UPI or bank transfer. No tax applies to simply depositing your own rupees.
+
+**Step 3: Place the order.** You choose Bitcoin and enter ₹500. Because Bitcoin is divisible into 100 million satoshis, you are not buying "a coin" — you are buying a small fraction of one, whatever ₹500 converts to at that moment's market price. The exchange may charge a small trading fee, shown before you confirm.
+
+**Step 4: What you now hold.** The fraction of Bitcoin sits in your exchange account. Legally and practically, the exchange is holding it on your behalf — which is why the storage guidance in our guide on [how to store crypto safely in India](https://cryptobeginner.in/blog/how-to-store-crypto-safely-india-beginners-guide) matters once amounts grow beyond learning-sized sums.
+
+**Step 5: Selling, TDS, and the 30% tax.** Suppose — purely as an illustration — that your ₹500 purchase is later worth ₹650 and you sell it. Three things happen. First, **1% TDS** is deducted from the sale amount (₹6.50 on ₹650) and deposited against your PAN; you can see it in your Form 26AS/AIS. Second, your **profit** is ₹150 (₹650 − ₹500), and gains on crypto are taxed at a flat **30%** — ₹45 in this example. Third, the ₹6.50 TDS is not extra tax; it is adjusted against the ₹45 you owe when you file your ITR, so you would pay the balance of ₹38.50. Note what does *not* happen: if the value had fallen to ₹400 instead, the ₹100 loss could not be set off against other income, and you would still have borne TDS on the sale. That asymmetry is why our detailed [crypto tax guide for India](https://cryptobeginner.in/blog/crypto-tax-india-30-percent-1-percent-tds) deserves a read before any real transaction.
+
+The lesson of the walkthrough is not the numbers — prices move constantly, and a first ₹500 can shrink as easily as grow. The lesson is the machinery: KYC, fractional buying, exchange custody, TDS on exit, and a flat tax on gains. Understand the machinery with a tiny, affordable amount, and no step will surprise you later.
+
+Two practical footnotes complete the picture. First, records: save the exchange's transaction statement for every buy and sell, because at ITR time you — not the exchange — are responsible for reporting each gain, and reconstructing a year of small trades from memory is miserable. Most Indian platforms provide downloadable statements, and the TDS deducted appears in your AIS, so cross-check the two. Second, custody: a ₹500 learning balance can reasonably stay on the exchange while you learn, but the habit to build early is knowing the difference between "the exchange holds it for me" and "I hold it myself." The amounts decide when that difference matters; the understanding should come first, while the stakes are small enough that a mistake is a lesson rather than a loss.
+
+*Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.*
+
 ## Keep Learning
 
 If you found this guide useful, these related guides will help you go deeper:

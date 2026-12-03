@@ -113,6 +113,38 @@ Ready to practise? Try our [demo-trading simulator](/demo-trading) with a virtua
 > **Educational content only.** This is not financial advice.
 
 
+## A Focused 2-Week Practice Plan (The Short Version)
+
+The 30-day plan above is the full programme. If a month feels too long to commit, this condensed two-week version covers the same core skills — mechanics, rules, journaling, honest review — in fourteen days. It suits beginners who simply want to learn how orders, charts, and their own reactions work before deciding whether trading interests them at all.
+
+**Days 1–2: Set up and set rules.** Open a demo account or virtual portfolio and set your virtual balance to an amount you might realistically one day risk — ₹25,000 or ₹50,000, not ₹1 crore. Write your rules before any trade: maximum risk per trade of 1–2% of the balance, a fixed number of practice trades for the fortnight (say, eight), and one simple entry idea you will test, such as buying pullbacks to a support level (our guide to [support and resistance in crypto](https://cryptobeginner.in/blog/support-and-resistance-in-crypto-india-guide) explains that concept from zero).
+
+**Days 3–5: First trades, tiny and deliberate.** Place your first two or three trades strictly by the written rules. Try one market order and one limit order so you feel the difference. After each trade closes, journal it immediately — memory edits itself within hours.
+
+**Days 6–7: First review.** Stop trading for a day. Re-read every journal entry and mark each trade as *followed the plan* or *improvised*. Most beginners discover their results split cleanly along that line.
+
+**Days 8–12: Trade the plan, nothing else.** Place the remaining trades using only your rules. If you use an indicator to time entries, keep it to one — our explainer on [RSI in crypto](https://cryptobeginner.in/blog/what-is-rsi-in-crypto-india-guide) covers the most common beginner choice and its limits.
+
+**Days 13–14: Final review.** Score the fortnight with the journal template below, then answer in writing: did the plan survive contact with real prices, and did *you* survive contact with the plan?
+
+### The journal template
+
+Copy this table into a notebook or spreadsheet and complete one row per trade — no exceptions:
+
+| # | Date | Coin | Why I entered (in one line) | Entry ₹ | Exit ₹ | Result ₹ | Followed plan? (Y/N) | One lesson |
+|---|------|------|------------------------------|---------|--------|----------|----------------------|------------|
+| 1 | | | | | | | | |
+| 2 | | | | | | | | |
+
+### Mistakes specific to a short plan
+
+- **Cramming trades.** Eight planned trades in fourteen days teaches more than forty impulsive ones. If the setup is not there, an empty day is a correct result.
+- **Judging by profit alone.** Two weeks is far too short for results to mean anything statistically. Judge the fortnight on rule-following, not on the final balance.
+- **Skipping the written reviews.** Days 6–7 and 13–14 are where the learning actually happens. Trading without reviewing is just clicking.
+- **Letting a good fortnight rush you.** A lucky two weeks is the most dangerous outcome of all — it feels like proof. It is not. If you continue, graduate to the full 30-day plan above before real money is ever discussed.
+
+Think of the two plans as gears of the same machine. The two-week version is a diagnostic: it quickly reveals whether you enjoy the process, whether you can follow written rules when prices move against you, and whether journaling feels like a chore you will abandon. The 30-day version is the endurance test that follows for those who pass the diagnostic. Neither plan's purpose is to produce a winning strategy in a fortnight or a month — markets are too noisy for that to be a meaningful target. Their purpose is to produce *evidence about yourself*, gathered at zero financial cost, before the market starts charging tuition for the same lessons.
+
 ## Keep Learning
 
 If you found this guide useful, these related guides will help you go deeper:
