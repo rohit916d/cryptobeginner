@@ -1,7 +1,7 @@
 ---
 title: "What Is a Light Client? A Beginner's Guide for India"
 category: "Blockchain"
-excerpt: "A light client verifies crypto payments without downloading the whole blockchain. Here's how it works, what it can and can't prove, and what Indian users should know."
+excerpt: "A light client verifies crypto payments without downloading the whole blockchain. Here's how it works, what it can prove, and what Indian users should know."
 read_time: 8
 author: Crypto Beginner Editorial Team
 cover_image: "/covers/blockchain.jpg"
