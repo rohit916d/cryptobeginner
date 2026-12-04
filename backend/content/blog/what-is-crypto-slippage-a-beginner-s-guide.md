@@ -116,6 +116,32 @@ Slippage is the market charging you for immediacy and size in thin, fast-moving 
 
 Continue with [our free beginner track](/learn) to connect slippage with order books, liquidity, and smart trading habits.
 
+## Slippage on Indian Exchanges: A Worked ₹10,000 Example
+
+Let us make this concrete with an Indian exchange scenario. **The coin, prices, and order book below are invented for illustration — but the mechanics are exactly what happens on real Indian platforms every day, especially on smaller coins outside the top few by volume.**
+
+Imagine a mid-sized token listed on an Indian exchange, quoted at **₹100**. You want to buy ₹10,000 worth. At the quoted price, you expect 100 tokens. But the [order book](/blog/what-is-crypto-order-book-the-trading-ledger-explained) — the list of what sellers are actually offering right now — looks like this:
+
+| Sellers offering | Price |
+| --- | --- |
+| 40 tokens | ₹100 |
+| 38 tokens | ₹103 |
+| 25 tokens | ₹108 |
+
+This is a *thin* book: only ₹4,000 worth is available at the price on your screen. Now watch what your **market order** does. It takes the best price first, then the next, then the next, until your ₹10,000 is spent:
+
+- ₹4,000 buys the 40 tokens at ₹100.
+- The next ~₹3,914 buys the 38 tokens at ₹103.
+- The remaining ~₹2,086 buys about 19 tokens at ₹108.
+
+You end up with roughly **97 tokens instead of 100**, at an average price of about **₹103**. That is close to **3% slippage** — ₹300 of your ₹10,000 gone before the market has moved at all, on top of the exchange's trading fee and the 1% TDS that applies to the transfer. Nothing went wrong. Nobody cheated you. Your own order was simply too big for the sellers available at that moment — a very common situation on Indian exchanges, where order books for smaller tokens can be far thinner than on global platforms.
+
+Now replay the same ₹10,000 as a **limit order at ₹100**. The order buys the 40 tokens available at your price — ₹4,000 filled immediately — and the remaining ₹6,000 simply waits in the book until a seller appears at ₹100, or expires unfilled if you set it that way. Slippage on the filled portion: **zero, by definition**. The trade-off is patience: part of your order may never fill, and the price may run away without you. For a beginner buying an illiquid token, that is usually the right trade-off — a missed trade costs nothing, while a slipped trade costs real money on day one.
+
+Two habits follow from this example. First, before buying any smaller token on an Indian exchange, open its order book and look at how much is actually available near the quoted price; if your order is large compared with that depth, expect slippage or split the order into smaller pieces over time. Second, if you want to see these mechanics with zero risk, rehearse them first in a [paper-trading simulator](/blog/what-is-crypto-paper-trading-a-risk-free-guide/), where a thin-book market order teaches the same lesson for free.
+
+The one-line summary to remember: **on a thin order book, the price on your screen is the price of the *first* coins, not of *your* coins.** The bigger your order relative to the book, the more of the book you personally walk up. Beginners who internalise that single idea stop being surprised by slippage — and start structuring their orders so it rarely costs them anything at all.
+
 
 ## Keep Learning
 

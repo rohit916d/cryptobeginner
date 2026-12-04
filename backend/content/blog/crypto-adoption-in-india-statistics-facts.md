@@ -95,4 +95,36 @@ India's ranking tells you that millions of people around you are already using c
 
 The real lesson of the statistics is quieter: crypto in India is no longer an experiment happening somewhere else. It is a large, everyday activity — which makes patient, accurate education more valuable, not less.
 
+## What the Numbers Mean for a Beginner
+
+Statistics are easy to quote and easy to misunderstand. Here is what the figures on this page actually tell a beginner, read carefully:
+
+**India's lead is about breadth, not a few big traders.** Because the index weights scores by population and purchasing power, and because India finished first in all four sub-indices — retail activity, centralised services, DeFi, and institutional-sized activity — the ranking reflects millions of ordinary users, not a small circle of wealthy speculators. When you hear "India is No. 1," the honest translation is: "crypto use here is unusually widespread among everyday people."
+
+**The ~$338 billion figure measures movement, not wealth.** That is the on-chain value *received* by India over twelve months — money flowing through, including the same funds moving more than once. It is not the amount Indians "have invested," and it is definitely not profit. The same caution applies to the Asia-Pacific total of ~$2.36 trillion and its ~69% growth: rising activity means more usage, which says nothing about whether the average participant made or lost money.
+
+**Popularity cuts both ways.** A country where crypto is everyday knowledge is also the world's most attractive target for fraud. The impersonation and fake-app scams described in our guide to [crypto impersonation scams](/blog/what-is-crypto-impersonation-a-beginner-s-security-guide/) work precisely because victims have heard of crypto but have not yet learned how it works. High adoption raises the value of basic safety skills; it does not replace them.
+
+**Adoption and official approval are separate stories.** India holds the No. 1 adoption ranking while taxing gains at 30%, charging 1% TDS, and requiring exchanges to register with FIU-IND. Both facts are true at once. If a statistic is ever used to suggest that crypto is "government approved" or "risk-free" in India, that is a misuse of the data — and a common opening line in scam pitches.
+
+**Ownership and activity are different measurements — do not merge them.** The ~741 million figure in the table above is an estimate of how many people worldwide *own* some crypto. India's No. 1 ranking, by contrast, measures how actively a country's population *uses* crypto across exchanges, DeFi, and transfers. A country can have many owners who rarely transact, or fewer owners who transact constantly. When a headline swaps one measure for the other — "India has the most crypto users in the world" is a claim this page's sources do not make — it has stopped reporting the data and started selling a story. Noticing that swap is exactly the skill the checklist in the previous section is meant to build.
+
+**Rankings describe the past, not the future.** The 2025 index covers activity up to June 2025. It cannot tell you what any coin will be worth next month, and no honest reading of it tries to. Treat adoption data the way you would treat UPI transaction statistics: as evidence that a technology is being used at scale — useful context for learning, useless as a buying signal.
+
+The practical takeaway is modest but real: you are not late to some secret opportunity, and you are not missing a guaranteed one either. You are a beginner in a country where this technology is already mainstream, which means good information — and a [check that any exchange you use is FIU-registered](/blog/how-to-check-if-exchange-is-fiu-registered-india-guide/) — matters more than speed.
+
+## How This Page Is Maintained
+
+A statistics page is only useful if its numbers can be trusted, so here is how this one is put together and kept current.
+
+**Named sources only.** Every figure on this page is attributed to a specific, checkable source — principally Chainalysis's annual Global Crypto Adoption Index and Geography of Cryptocurrency Report, with the global ownership estimate credited to Crypto.com's market sizing research. If a number cannot be traced to a named published source, it does not appear here. We do not repeat statistics from social media posts, exchange marketing, or unsourced news summaries.
+
+**Figures are quoted as published.** Where a source gives an approximation (such as "roughly $338 billion"), we keep the approximation rather than inventing false precision. Where estimates from different firms disagree — as ownership counts often do — we say so on the page instead of picking the largest number.
+
+**Reviewed on a fixed cadence.** This page is reviewed whenever Chainalysis publishes a new annual edition of the index (normally each September), and the headline figures, rankings, and top-five table are updated to the new edition at that point. If a cited source issues a correction or a materially revised figure between editions, we update the page and note the change. Tax and regulatory statements follow the same discipline as the rest of this site: they carry a dated qualifier (the 30% rate and 1% TDS described here were current as of September 2026) and are checked against the latest rules before republication.
+
+**Corrections are welcome.** If you spot a figure here that does not match the cited source, that is exactly the kind of error we want to fix — accuracy is the entire point of a reference page like this one.
+
+**What maintenance cannot do.** Keeping this page accurate keeps the *data* honest; it cannot make the data say more than it does. Even a perfectly maintained statistics page cannot tell you whether crypto is safe, whether any asset is a good purchase, or what happens next — and any page, however carefully curated, that claims otherwise should be trusted less, not more.
+
 *Sources: Chainalysis, "The 2025 Global Crypto Adoption Index" and 2025 Geography of Cryptocurrency Report (September 2025); Crypto.com market sizing estimate for global ownership (2025). Figures are cited as published by those sources and may be revised in later editions.*

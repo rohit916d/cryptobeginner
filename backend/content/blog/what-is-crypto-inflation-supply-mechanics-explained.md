@@ -112,6 +112,36 @@ The most useful habit: whenever a coin catches your interest, spend ten minutes 
 
 Want to see how supply schedules connect to mining and network security? Continue with [our free beginner track](/learn), which builds these concepts step by step from absolute zero.
 
+## A Five-Year Worked Example: Fixed Supply vs. Inflationary Supply
+
+Abstract percentages are hard to feel, so let us run two imaginary coins side by side. **Both coins in this example are invented for illustration — the numbers are simple teaching arithmetic, not data about any real asset.**
+
+- **Coin A** has a fixed supply: exactly 10,000,000 coins exist, all already issued, and no more will ever be created. (Bitcoin's design works on this principle — our explainer of [the crypto halving](/blog/what-is-crypto-halving-bitcoin-halving-explained/) shows how its issuance slows toward its cap.)
+- **Coin B** starts with the same 10,000,000 coins but creates new coins equal to 5% of its supply every year, paid to the validators who secure its network.
+
+Suppose you hold 10,000 coins of each. Here is what happens to your *share of the total supply* over five years:
+
+| End of year | Coin A total supply | Your share of A | Coin B total supply | Your share of B |
+| --- | --- | --- | --- | --- |
+| Year 0 | 10,000,000 | 0.100% | 10,000,000 | 0.100% |
+| Year 1 | 10,000,000 | 0.100% | 10,500,000 | 0.095% |
+| Year 2 | 10,000,000 | 0.100% | 11,025,000 | 0.091% |
+| Year 3 | 10,000,000 | 0.100% | 11,576,250 | 0.086% |
+| Year 4 | 10,000,000 | 0.100% | 12,155,063 | 0.082% |
+| Year 5 | 10,000,000 | 0.100% | 12,762,816 | 0.078% |
+
+Three lessons fall out of this table:
+
+**1. Dilution is real, and it compounds.** With Coin B, your slice of the whole shrank by more than a fifth in five years — even though your coin balance never changed. To keep your 0.100% share of Coin B, you would have needed to earn or buy roughly 2,763 additional coins along the way. This is exactly why staking rewards exist on inflationary networks: they are partly compensation for this dilution, not free money appearing from nowhere.
+
+**2. Dilution is not the same as losing value.** Your share of Coin B shrank — but whether you lost money depends on demand, which this example deliberately leaves out. If the network grew and far more people wanted Coin B in year 5 than in year 0, each coin could still be worth more. Conversely, Coin A's perfect scarcity guarantees nothing: a fixed-supply coin nobody wants is worth nothing, however elegant its cap. Supply tells you how the pie is sliced; demand decides what the pie is worth — the relationship we unpack in [how crypto prices get their value](/blog/how-do-crypto-prices-get-value-india-guide/).
+
+**3. The honest comparison is net, long-term, and against alternatives.** A 5% issuance rate funding a secure, growing network may serve holders better than a 0% rate on a network that cannot pay for its own security. What you cannot do is judge from the inflation number alone — which is why the checklist above asks about issuance *and* burns *and* distribution together.
+
+Keep this example in mind the next time a project advertises either "fixed supply — guaranteed scarce!" or "earn 12% staking rewards!" Both statements can be true and still tell you almost nothing on their own.
+
+A final wrinkle worth noticing: if you had *staked* your 10,000 Coin B and earned roughly the network's 5% issuance rate each year, your balance would have grown to about 12,763 coins — and your share of the supply would have stayed near 0.100%. That is the real function of staking rewards on an inflationary network: they are first a defence against dilution, and only secondarily a gain. Judging them without the supply schedule — like judging a salary without knowing inflation — misses the point of the number.
+
 
 ## Keep Learning
 

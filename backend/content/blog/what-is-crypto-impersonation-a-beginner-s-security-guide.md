@@ -90,6 +90,24 @@ That sounds daunting, but notice something: every defence on the checklist above
 
 Make security your first crypto skill, not an afterthought. Continue with [our free beginner track](/learn), which covers wallet safety, seed phrase protection, and scam awareness from absolute zero — before you put a single rupee at risk.
 
+## Someone Claims to Be an Exchange or a Celebrity? Verify in 5 Checks
+
+Knowing the tactics is one thing; having a routine for the moment a suspicious message arrives is another. When anyone — an "exchange support agent," a "famous investor," a "project founder" — contacts you about crypto, run these five checks before you reply, click, or send anything.
+
+**Check 1: Stop, and refuse the deadline.** Impersonators always add urgency: "verify within 30 minutes," "offer ends tonight," "your account is being closed." Treat the deadline itself as the first proof of fraud. Close the chat or tab. Nothing legitimate in crypto expires while you take ten minutes to verify it, and the pause alone breaks the scammer's script.
+
+**Check 2: Reach the official app or website yourself — never through their link.** If the message claims to be from your exchange, ignore every link and button inside it. Open the exchange's app from your phone's app drawer, or type the website address you already know into your browser. If you originally installed the app from the Play Store or App Store, check that the developer name on the store listing matches the real company — copycat apps with near-identical names are a standard trick, as our guide to [fake crypto apps and Telegram scams](/blog/fake-crypto-apps-telegram-scams-india-guide/) explains in detail. If the "problem" does not exist when you log in through the real app, the message was fake. That settles most cases on its own.
+
+**Check 3: Compare the handle character by character.** On X, Telegram, or Instagram, open the profile and read the actual username, not the display name or photo. Look for swapped letters (a lowercase "l" for an uppercase "I"), extra underscores, a missing letter, or an account created days ago with few followers. Celebrities and founders do not run giveaways from fresh accounts, and exchanges do not run support from personal-looking profiles.
+
+**Check 4: Cross-check the claim on a second, official channel.** A real announcement — a giveaway, a policy change, an account warning — will also appear on the project's official website or verified main account. Search for it there, arriving via your own bookmark, not via the message. If the claim exists only inside one DM or one post, it does not exist. For Indian exchanges, make this a habit: before trusting any platform with money, confirm it appears on the FIU-IND registered list, the way we explain in [how to check if an exchange is FIU-registered](/blog/how-to-check-if-exchange-is-fiu-registered-india-guide/). An impersonator can copy a logo in seconds; they cannot get onto the regulator's list.
+
+**Check 5: Apply the credential test.** Ask one question: *is this person asking for something no legitimate service ever needs?* A seed phrase, a private key, an OTP, a password, a screen share, or a "small verification payment" — any one of these ends the conversation. Real support can see your account from their side; they never need your secrets to "unlock," "validate," or "sync" your wallet. There is no exception to this rule, for any company, ever.
+
+Five checks, about two minutes, no technical skill required. Run them every time, including when the message appears to come from someone you know — hijacked accounts of real friends are part of the playbook too.
+
+One last habit makes the five checks far more powerful: **teach them to one other person.** Impersonators deliberately target the least experienced member of a family or friend group — often someone who was introduced to crypto by a relative and given an app, but not the safety briefing. Walking your parents, spouse, or friends through these checks once, in plain language, closes the gap scammers count on. In practice, most Indian victims were not careless; they were simply never told that "support" asking for a seed phrase is always, without exception, a thief.
+
 
 ## Keep Learning
 

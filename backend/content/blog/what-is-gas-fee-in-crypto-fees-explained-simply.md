@@ -110,6 +110,25 @@ Gas fees are the toll that keeps the decentralised highway running — paying th
 
 Continue with [our free beginner track](/learn) to learn how transactions, wallets, and networks fit together — so you never overpay a toll again.
 
+## Why the Same Transfer Costs More at 7 PM Than at 3 AM
+
+Beginners often notice something odd: the identical transfer from the same wallet costs noticeably more in the evening than it did in the small hours. Nothing about *your* transaction changed — the network around it did. Here is why the clock matters.
+
+A blockchain does not sleep, and its users are spread across every time zone. Block space, however, is fixed: each block holds roughly the same number of transactions whether it is produced at noon or midnight. Fees are set by competition for that fixed space, and the competition follows the world's waking hours.
+
+**Around 7 PM IST**, several crowds arrive at once. It is afternoon in Europe and morning in the United States — the two largest centres of crypto trading are both active, Indian users are home from work and checking their apps, and scheduled events like popular token launches and NFT mints (often timed for US mornings) dump thousands of transactions into the queue simultaneously. More bidders chasing the same block space means the auction price climbs, and your transfer — identical in every technical respect — must outbid more rivals to be included quickly.
+
+**Around 3 AM IST**, the picture reverses. The US is in its late evening, Europe is asleep, and most of Asia has not yet started its day. Transaction volume falls to its daily low. With few bidders, even a modest fee wins a place in the next block, and wallets' "slow" tier becomes genuinely cheap. The highway is the same width; there are simply fewer vehicles on it.
+
+This rhythm is a tendency, not a promise — a market crash at 3 AM will spike fees at any hour, because panic ignores time zones. But on ordinary days, the pattern is reliable enough to build a habit around:
+
+1. **Before any non-urgent transfer, check a fee tracker** for your network (most wallets show the current estimate, and dedicated gas-tracker sites show whether fees are high or low *for that network right now*). If the quote looks steep and the transfer can wait, let it wait.
+2. **Compare the quote against the amount.** A fee that is trivial on a ₹50,000 consolidation can be absurd on a ₹500 test transfer. Doing small learning transfers in quiet hours is one of the simplest ways Indian beginners stretch a small budget further.
+3. **Batch your housekeeping.** Moving funds between your own wallets, claiming anything on-chain, or tidying up small balances — group these into one quiet-window session instead of scattering them across busy evenings.
+4. **Remember the fee is quoted before you confirm.** The number on the confirmation screen *is* the network's current price signal. Treat a shocking quote the way you would treat a surge-priced cab fare: if the trip is not urgent, waiting is a legitimate strategy, not a failure.
+
+For a deeper technical walkthrough of how gas is calculated on Ethereum-style networks, continue with our complete guide to [crypto gas and network fees](/blog/what-is-crypto-gas-network-fees-explained/), and if fees on a main network regularly eat your transfers, our explainer of [Layer 2 networks](/blog/layer-2-networks-explained-india-guide/) shows how the batching trick keeps costs down at any hour.
+
 
 ## Keep Learning
 
