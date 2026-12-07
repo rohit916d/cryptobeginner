@@ -102,3 +102,4 @@ NFT scams succeed because they borrow trust: the trust of a famous name, the tru
 - [What Is a Honeypot Token? The Buy-Only Trap Explained](/blog/what-is-a-honeypot-token-india-guide/) — explains what a honeypot token is and why it matters
 - [Crypto Job Scams in India: Fake Work-From-Home Offers](/blog/crypto-job-scams-fake-work-from-home-india-guide/) — a beginner-friendly guide to crypto job scams in india
 - [Fake Crypto Apps & Telegram Scams: How Indians Stay Safe](/blog/fake-crypto-apps-telegram-scams-india-guide/) — a beginner-friendly guide to fake crypto apps & telegram scams
+- [7 Common Crypto Scams in India (And How to Avoid Them)](/blog/7-common-crypto-scams-targeting-indians/) — the wider scam patterns behind fake collections and other traps

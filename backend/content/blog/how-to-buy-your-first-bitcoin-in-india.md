@@ -1,7 +1,7 @@
 ---
 title: "How to Buy Your First Bitcoin in India: A Step-by-Step Guide for 2026"
 category: "Bitcoin"
-excerpt: "Learn how to buy Bitcoin in India step by step: pick an FIU-registered exchange, finish KYC, deposit with UPI, place your first order, and store it safely."
+excerpt: "You can start with just ₹100. How to buy your first Bitcoin in India in 5 steps — FIU-registered exchange, KYC, UPI deposit, first order, safe storage."
 read_time: 8
 author: Crypto Beginner Editorial Team
 cover_image: "/covers/bitcoin.jpg"

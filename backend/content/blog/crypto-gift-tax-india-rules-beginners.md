@@ -1,7 +1,7 @@
 ---
 title: "Crypto Gift Tax in India: Rules Beginners Must Know"
 category: "Regulation"
-excerpt: "Who pays tax on gifted crypto — giver or receiver? The ₹50,000 threshold, the relative exemption, TDS rules and records to keep, explained for beginners."
+excerpt: "Your father gifted you Bitcoin — do YOU pay the tax? Above ₹50,000, usually yes. Who pays, which relatives are exempt, and the records you must keep."
 read_time: 8
 author: Crypto Beginner Editorial Team
 cover_image: "/covers/regulation.jpg"

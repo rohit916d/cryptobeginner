@@ -122,3 +122,4 @@ BWA's Budget 2027 submission is the Indian crypto industry's most formal tax ask
 - [BWA Crypto Self-Regulatory Body: What It Means for India](/blog/bwa-crypto-self-regulatory-body-india-guide) — the voluntary self-regulatory body BWA launched on 28 October 2026, the other half of the industry's bargain with the government.
 - [Bitcoin's $55K Two-Year Low and $60K Rebound: India Guide](/blog/bitcoin-55000-two-year-low-60k-rebound-india-guide) — the November sell-off that made the loss set-off question concrete, with roughly $2 billion of positions liquidated in a day.
 - [Crypto Tax in India: 30% Tax and 1% TDS Explained](/blog/crypto-tax-india-30-percent-1-percent-tds) — the current tax rules in full: how the 30% rate and 1% TDS actually work, and what records to keep.
+- [Crypto Gift Tax in India: Rules Beginners Must Know](/blog/crypto-gift-tax-india-rules-beginners) — who pays tax on gifted crypto, the ₹50,000 threshold and the relative exemption.

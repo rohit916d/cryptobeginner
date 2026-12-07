@@ -109,3 +109,4 @@ UST was an algorithmic stablecoin backed by the LUNA token. In May 2022, a large
 - [What Are Stablecoin Reserves? How USDT & USDC Back Pegs](/blog/what-are-stablecoin-reserves-india-guide/) — explains what stablecoin reserves are and why they matter
 - [What Is a Stablecoin Depeg? Why Pegs Break Explained](/blog/what-is-a-stablecoin-depeg-india-guide/) — explains what a stablecoin depeg is and why it matters
 - [What Are Liquid Staking Tokens? A Beginner's Guide India](/blog/what-are-liquid-staking-tokens-india-guide/) — explains what liquid staking tokens are and why they matter
+- [Why USDT Costs More in India: The Premium Explained](/blog/usdt-premium-india-guide/) — the India-specific premium on the biggest stablecoin, explained with dated readings

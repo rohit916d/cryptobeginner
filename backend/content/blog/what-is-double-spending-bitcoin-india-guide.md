@@ -103,3 +103,4 @@ For your own crypto journey in India, the takeaways are practical: wait for conf
 - [What Is a Bitcoin Bridge? How BTC Moves to Other Networks](/blog/what-is-a-bitcoin-bridge/) — explains what a bitcoin bridge is and why it matters
 - [What Are Bitcoin Ordinals? NFTs on Bitcoin Explained](/blog/what-are-bitcoin-ordinals-india-guide/) — explains what bitcoin ordinals are and why they matter
 - [What is Crypto Satoshis? Small Bitcoin Units Explained](/blog/what-is-crypto-satoshis-small-bitcoin-units-explained/) — explains what crypto satoshis is and why it matters
+- [How to Buy Your First Bitcoin in India: A Step-by-Step Guide for 2026](/blog/how-to-buy-your-first-bitcoin-in-india/) — the 5-step first purchase, from KYC to safe storage

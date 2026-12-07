@@ -84,3 +84,4 @@ Run the five-minute peg check on any stablecoin you already hold — before a cr
 - [Algorithmic Stablecoins Explained: Why Pegs Can Fail](/blog/what-is-an-algorithmic-stablecoin-india-guide/) — a beginner-friendly guide to algorithmic stablecoins explained
 - [What Are Stablecoin Reserves? How USDT & USDC Back Pegs](/blog/what-are-stablecoin-reserves-india-guide/) — explains what stablecoin reserves are and why they matter
 - [What Is Airdrop Farming? Free Tokens and the Risks](/blog/what-is-airdrop-farming-india-guide/) — explains what airdrop farming is and why it matters
+- [Why USDT Costs More in India: The Premium Explained](/blog/usdt-premium-india-guide/) — why USDT trades above the dollar rate in India, and how the gap is measured

@@ -132,3 +132,4 @@ The goal is not to fear the notice system, but to stay organised enough that a n
 - [Crypto Gift Tax in India: Rules Beginners Must Know](/blog/crypto-gift-tax-india-rules-beginners/) — a beginner-friendly guide to crypto gift tax in india
 - [Crypto Advance Tax in India: Quarterly Payments Explained](/blog/crypto-advance-tax-india-quarterly-payments-guide/) — a beginner-friendly guide to crypto advance tax in india
 - [Crypto Tax in India Explained: 30% Rule, 1% TDS & How to File in 2026](/blog/crypto-tax-india-30-percent-1-percent-tds/) — explains crypto tax in india, the 30% rule and 1% tds
+- [Can You Set Off Crypto Losses in India? Rules Explained](/blog/can-you-set-off-crypto-losses-india-guide/) — the no-set-off rule a tax notice may ask you about

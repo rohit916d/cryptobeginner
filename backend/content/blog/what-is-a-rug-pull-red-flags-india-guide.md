@@ -139,3 +139,4 @@ If you found this guide useful, these related guides will help you go deeper:
 - [How to Spot a Crypto Ponzi Scheme: 10 Red Flags for Indians](https://cryptobeginner.in/blog/how-to-spot-crypto-ponzi-scheme-red-flags)
 - [What Is a Dusting Attack? Crypto Privacy Risk Explained](https://cryptobeginner.in/blog/what-is-a-dusting-attack-india-guide)
 - [Fake Crypto Apps & Telegram Scams: How Indians Stay Safe](https://cryptobeginner.in/blog/fake-crypto-apps-telegram-scams-india-guide)
+- [7 Common Crypto Scams in India (And How to Avoid Them)](https://cryptobeginner.in/blog/7-common-crypto-scams-targeting-indians)

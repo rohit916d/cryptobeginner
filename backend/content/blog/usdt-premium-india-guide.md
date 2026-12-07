@@ -1,7 +1,7 @@
 ---
 title: "Why USDT Costs 6% More in India: The Premium Explained"
 category: "Altcoins"
-excerpt: "India's USDT premium hit ~+13% in late Nov 2026 — 1 USDT ≈ ₹105 against a ~₹93 dollar. The 1% TDS, 30% tax and freeze risk behind the gap, explained."
+excerpt: "On 25 Nov 2026, India's USDT premium hit +12.85%: 1 USDT cost ₹104.71 while a dollar cost ₹92.92. Why the gap exists — and how to check it yourself."
 read_time: 9
 author: Crypto Beginner Editorial Team
 cover_image: "/covers/crypto.jpg"
@@ -18,6 +18,21 @@ faqs:
 A dollar and a dollar-linked token sound as though they should cost roughly the same number of rupees. India's crypto market has spent 2026 demonstrating why that assumption fails. On 5 November 2026, one USDT cost ₹100.18 on Indian exchanges while the dollar reference rate stood at ₹94.64 — a premium of 5.97%. On the morning of 6 November, the gap was still there: about 6.14%, or roughly ₹100.30 per USDT. This is the USDT premium in India, and it is one of the most India-specific features of the country's crypto market. It affects every Indian who buys a stablecoin, yet it is rarely explained in plain language.
 
 > **Educational content only.** This is not financial advice. Crypto markets are volatile — never invest money you can't afford to lose. This guide explains a reported market phenomenon; it does not predict prices and does not recommend any coin, trade or investment.
+
+## Premium Snapshot: The Dated Readings in This Guide
+
+**Dated snapshot — not live prices.** A static guide cannot show today's premium, and this page will not pretend to. What it can do is collect every dated reading documented in this guide in one place, so you can see how the gap has actually moved. The premium is a live market price that changes every day; for today's figure, use the steps in "How to Check the Premium Yourself" below.
+
+| Date | USDT premium in India | What one USDT cost |
+|---|---|---|
+| June 2026 (post-ED-action weekend) | ~8.5%+ | About ₹102.88 against a dollar near ₹94.65 |
+| July–October 2026 (index range) | 2.56%–7.19% | 30-day average premium of 5.12% |
+| 30 October 2026 | 7.19% | The widest reading in the index's recent series at the time |
+| 5 November 2026 | 5.97% | ₹100.18 against a dollar reference of ₹94.64 |
+| 6 November 2026 (morning) | ~6.14% | About ₹100.30 per USDT |
+| 25 November 2026 | +12.85% | ₹104.71 against a dollar reference of ₹92.92; P2P buy listings near ₹105–106 |
+
+The pattern in the table matters more than any single row: the premium sat in a 2.5%–7% band for months, spiked when enforcement tightened supply in June, and stretched to nearly 13% by late November. Each reading is explained in the sections that follow.
 
 ## The Premium in Late November 2026
 

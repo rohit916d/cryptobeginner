@@ -100,6 +100,7 @@ The report gives Indian users something practical, even though the law has not c
 - [Crypto Tax in India Explained: 30% Rule, 1% TDS & How to File in 2026](/blog/crypto-tax-india-30-percent-1-percent-tds) — the full guide to the current rules: the 30% flat rate, how 1% TDS works, what you can and cannot set off, and how to file.
 - [Vitalik Buterin's India Crypto-Tax Warning: India Guide](/blog/vitalik-buterin-india-crypto-tax-warning-india-guide) — the Devcon 8 warning that the same 30% tax and 1% TDS could burden small developers and push innovation out of India.
 - [How to Check If an Exchange Is FIU-Registered in India](/blog/how-to-check-if-exchange-is-fiu-registered-india-guide) — how to verify that the exchange you use is registered with India's Financial Intelligence Unit, and why it matters for your records and your tax return.
+- [Crypto Gift Tax in India: Rules Beginners Must Know](/blog/crypto-gift-tax-india-rules-beginners) — the ₹50,000 gift threshold, the relative exemption and who actually pays.
 
 ## The Bottom Line
 

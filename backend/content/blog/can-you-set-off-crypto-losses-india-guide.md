@@ -1,7 +1,7 @@
 ---
 title: "Can You Set Off Crypto Losses in India? Rules Explained"
 category: "Regulation"
-excerpt: "Short answer: No — crypto losses in India can't be set off against gains or carried forward. What the rule means, rupee examples, and what you can do."
+excerpt: "Made ₹50,000 profit on one coin and lost ₹30,000 on another? India won't let you net them off. The rule, a worked example, and what you can still do."
 read_time: 7
 author: Crypto Beginner Editorial Team
 cover_image: "/covers/regulation.jpg"

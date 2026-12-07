@@ -123,3 +123,4 @@ If you have many transfers to report, filling in one Schedule VDA row per transf
 - [How to Keep Crypto Tax Records for Filing in India](/blog/how-to-keep-crypto-records-india-tax-filing/) — shows you how to keep crypto tax records for filing in india, step by step
 - [Crypto Tax Notices in India: Beginner's Guide 2026](/blog/crypto-tax-notices-india-beginners-guide/) — a beginner-friendly guide to crypto tax notices in india
 - [Crypto Gift Tax in India: Rules Beginners Must Know](/blog/crypto-gift-tax-india-rules-beginners/) — a beginner-friendly guide to crypto gift tax in india
+- [Can You Set Off Crypto Losses in India? Rules Explained](/blog/can-you-set-off-crypto-losses-india-guide/) — why losses cannot be netted off against gains, and what that means at filing time

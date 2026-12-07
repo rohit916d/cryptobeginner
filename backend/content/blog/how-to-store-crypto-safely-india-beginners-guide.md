@@ -1,7 +1,7 @@
 ---
 title: "How to Store Crypto Safely: The Complete Safety Playbook for Indians"
 category: "Wallets"
-excerpt: "Exchange par crypto chhodna safe hai? WazirX's hack taught lakhs of Indians the hard way. The 3-bucket wallet system that keeps your crypto safe."
+excerpt: "Exchange, app wallet or hardware wallet — where does your crypto actually stay safest? The 3-bucket system explained, with the setup steps in order."
 read_time: 8
 author: "Crypto Beginner Editorial Team"
 cover_image: "/covers/wallets.jpg"
