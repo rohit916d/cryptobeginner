@@ -26,7 +26,7 @@ Before we start: this is an educational guide, not financial advice. Bitcoin's p
 If you only have a minute, here is the whole process:
 
 1. **Pick an FIU-registered exchange** (an Indian crypto app that follows India's registration rules).
-2. **Sign up and finish KYC** with your PAN and Aadhaar — usually approved within a day.
+2. **Sign up and finish KYC** with your PAN and Aadhaar — usually approved within a day. If you want the details first, our guide to [KYC on crypto exchanges in India](https://cryptobeginner.in/blog/kyc-on-crypto-exchanges-india-guide/) walks through the documents, the timing, and the fake-KYC scams to avoid.
 3. **Deposit rupees** with UPI or bank transfer (most apps accept as little as ₹100).
 4. **Buy Bitcoin** — search for BTC, enter the rupee amount, and confirm the order.
 5. **Secure it** — turn on two-factor authentication, and for larger amounts move it to your own wallet.

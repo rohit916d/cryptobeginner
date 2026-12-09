@@ -1,7 +1,7 @@
 ---
 title: "KYC on Crypto Exchanges: Why India Requires Verification"
 category: "Regulation"
-excerpt: "KYC on crypto exchanges explained for Indian beginners: why verification is required, which documents you need, how the process works, and how to stay safe."
+excerpt: "No PAN, no Aadhaar, no selfie — no deposit. Indian exchanges freeze accounts without KYC. How it works, how long it takes, and spotting fake-KYC scams."
 read_time: 7
 author: Crypto Beginner Editorial Team
 cover_image: "/covers/regulation.jpg"

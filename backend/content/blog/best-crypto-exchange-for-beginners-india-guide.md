@@ -35,7 +35,7 @@ A better approach: decide what matters to you, score each platform on those fact
 
 Under India's anti-money-laundering rules, crypto exchanges serving Indian users are expected to register with the Financial Intelligence Unit–India (FIU-IND). As of 2026, dozens of platforms have done so. Registration isn't a gold-plated safety guarantee, but it is the single fastest compliance filter: a registered exchange has committed to reporting requirements and basic oversight that unregistered offshore platforms skip.
 
-Equally important: legitimate exchanges will require full KYC before you can deposit INR or trade. You'll need your PAN card, a government-issued ID, and usually a selfie or live photo. If a platform lets you deposit real rupees and trade without any identity verification, treat that as a red flag, not a convenience.
+Equally important: legitimate exchanges will require full KYC before you can deposit INR or trade. You'll need your PAN card, a government-issued ID, and usually a selfie or live photo. If a platform lets you deposit real rupees and trade without any identity verification, treat that as a red flag, not a convenience. Our full guide to [KYC on crypto exchanges in India](https://cryptobeginner.in/blog/kyc-on-crypto-exchanges-india-guide/) explains exactly which documents you need, how long verification takes, and how to spot fake-KYC scams.
 
 **What to check:** Is the exchange FIU-IND registered? Does it require PAN-based KYC? Are its terms and privacy policy clearly written and accessible?
 
