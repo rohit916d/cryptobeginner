@@ -1358,7 +1358,7 @@ async def blogs(category: Optional[str] = None):
     ).sort(
         "created_at",
         -1
-    ).to_list(500)
+    ).to_list(5000)
 
     return data
 
@@ -1498,12 +1498,12 @@ async def sitemap():
     lessons = await db.lessons.find(
         {},
         {"slug": 1, "updated_at": 1, "created_at": 1}
-    ).to_list(500)
+    ).sort("created_at", -1).to_list(5000)
 
     blogs = await db.blog.find(
         {},
         {"slug": 1, "updated_at": 1, "created_at": 1}
-    ).to_list(500)
+    ).sort("created_at", -1).to_list(5000)
 
     def _lastmod(doc):
         # Prefer the real updated_at/created_at so Google sees actual freshness.
@@ -1598,7 +1598,7 @@ async def rss_feed():
         {},
         {"slug": 1, "title": 1, "excerpt": 1, "category": 1,
          "created_at": 1, "updated_at": 1}
-    ).to_list(500)
+    ).sort("created_at", -1).to_list(5000)
 
     items = []
     for b in blogs:
