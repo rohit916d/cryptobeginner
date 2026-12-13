@@ -566,6 +566,52 @@ ${groups}
     })
   );
   console.log("[prerender] homepage written");
+
+  /* ---------------- 404 page + routes manifest ----------------
+   * The Pages SPA fallback (/* /index.html 200) makes every unknown URL
+   * a soft-404 (200 + homepage). The worker fixes that: it reads
+   * /routes-manifest.json (every real file + prerendered route + the
+   * client-only SPA routes below) and returns this 404 page with a real
+   * 404 status for anything else. Keep SPA_ROUTES in sync with
+   * src/App.js routes that have no prerendered file. */
+  const SPA_ROUTES = ["/admin", "/real-trading"];
+  fs.writeFileSync(
+    path.join(BUILD, "404.html"),
+    buildPage(tpl, {
+      title: "Page Not Found — Crypto Beginner",
+      desc: "This page does not exist on Crypto Beginner. Browse our beginner crypto guides for India instead.",
+      url: `${ORIGIN}/404.html`,
+      bodyHtml: `<main class="max-w-3xl mx-auto px-4 sm:px-6 py-14 md:py-20">
+<h1 class="text-4xl md:text-5xl font-normal text-white tracking-tight">404 — Page not found</h1>
+<p class="text-zinc-400 mt-4 leading-relaxed">The page you are looking for does not exist or may have moved. Start from our <a href="/blog">beginner guides</a> or <a href="/">homepage</a> instead.</p>
+<p class="text-zinc-500 mt-6 text-sm">Educational content only. This is not financial advice.</p>
+</main>`,
+    })
+  );
+  const manifestFiles = [];
+  const manifestRoutes = [];
+  (function walk(dir) {
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+      const full = path.join(dir, entry.name);
+      if (entry.isDirectory()) {
+        if (fs.existsSync(path.join(full, "index.html"))) {
+          manifestRoutes.push("/" + path.relative(BUILD, full).split(path.sep).join("/"));
+        }
+        walk(full);
+      } else if (!["_worker.js", "_redirects", "_headers", "_routes.json"].includes(entry.name)) {
+        manifestFiles.push("/" + path.relative(BUILD, full).split(path.sep).join("/"));
+      }
+    }
+  })(BUILD);
+  manifestRoutes.push("/");
+  manifestFiles.push("/routes-manifest.json");
+  fs.writeFileSync(
+    path.join(BUILD, "routes-manifest.json"),
+    JSON.stringify({ files: manifestFiles, routes: manifestRoutes, spaRoutes: SPA_ROUTES })
+  );
+  console.log(
+    `[prerender] 404 + manifest written (${manifestFiles.length} files, ${manifestRoutes.length} routes)`
+  );
   console.log("[prerender] DONE");
 }
 
