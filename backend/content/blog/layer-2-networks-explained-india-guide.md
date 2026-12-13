@@ -105,3 +105,6 @@ If you found this guide useful, these related guides will help you go deeper:
 - [What Is a Node in Crypto? Validators Explained Simply](https://cryptobeginner.in/blog/what-is-a-node-validators-india-guide)
 - [What Is Web3? The Internet's Next Chapter Explained Simply](https://cryptobeginner.in/blog/what-is-web3-internets-next-chapter-explained)
 - [What Is an NFT? A Beginner's Guide With Indian Examples](https://cryptobeginner.in/blog/what-is-an-nft-beginners-guide-indian-examples)
+- [How to Read a Crypto Project Roadmap: A Beginner's Guide](/blog/how-to-read-a-crypto-project-roadmap-india-guide/)
+- [What Is a Block Reward? How Miners & Validators Get Paid](/blog/what-is-a-block-reward-india-guide/)
+- [What Is a Blockchain Parachain? Shared Security Explained](/blog/what-is-a-blockchain-parachain-india-guide/)

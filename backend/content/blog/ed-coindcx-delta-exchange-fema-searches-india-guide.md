@@ -118,3 +118,6 @@ For Indian users, the case is a useful lesson in a rule that is easy to forget: 
 - [ED Crypto Searches Explained: FEMA and Indian Exchanges](/blog/ed-crypto-searches-fema-india-guide)
 - [How to Check If a Crypto Exchange Is FIU-Registered in India](/blog/how-to-check-if-exchange-is-fiu-registered-india-guide)
 - [Crypto Tax in India: 30% Tax and 1% TDS Explained](/blog/crypto-tax-india-30-percent-1-percent-tds)
+- [Crypto Cards in India: RBI Scrutiny Explained for Beginners](/blog/crypto-cards-india-rbi-scrutiny-guide/)
+- [Crypto Exchange Licensing Ranking: Crypto.com Leads](/blog/crypto-exchange-licensing-ranking-india-guide/)
+- [Crypto Risk Management for Beginners: A Simple Guide](/blog/crypto-risk-management-beginners-india-guide/)

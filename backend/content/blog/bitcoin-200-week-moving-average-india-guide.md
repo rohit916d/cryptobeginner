@@ -94,3 +94,4 @@ On Friday 13 November 2026, Bitcoin fell to $67,652, below its 200-week moving a
 - [Bitcoin Below $70,000 as the Dollar Hits a 19-Month High](/blog/bitcoin-below-70000-strong-dollar-india-guide) — the other driver of this week's fall: how a strong dollar and $1.3 billion in liquidations pushed Bitcoin through $70,000.
 - [Anthropic IPO and Bitcoin's $68,000 Fall: Explained](/blog/anthropic-ipo-bitcoin-68000-fall-india-guide) — the freshest explanation for the fall: the capital-rotation theory, the SpaceX precedent, and why the causal link is unproven.
 - [US PPI October: Bitcoin Bounces Back Above $70,000](/blog/us-ppi-october-2026-bitcoin-india-guide) — the bounce that did not last: the cooler producer-price print, the $39 million short liquidation, and why the recovery faded within hours.
+- [What Is a Moving Average in Crypto? A Beginner's Guide](/blog/what-is-a-moving-average-in-crypto-india-guide/)

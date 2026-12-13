@@ -134,3 +134,4 @@ First, revoke any approvals you granted, using a token-approval checker such as 
 - [What Is a Wallet Drainer? How One Click Empties Crypto](/blog/what-is-a-wallet-drainer-india-guide)
 - [Top 5 Crypto Scams to Avoid in India](/blog/top-5-crypto-scams-to-avoid)
 - [What Is a Crypto Airdrop? Free Tokens and Scam Warnings](/blog/what-is-a-crypto-airdrop-free-tokens-scam-warnings)
+- [What Is WalletConnect? Connect Your Wallet to dApps Safely](/blog/what-is-walletconnect-india-guide/)

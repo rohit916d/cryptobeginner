@@ -130,3 +130,4 @@ On most Indian exchanges, yes — the exchange holds the private keys and you lo
 - [What Is a Public Key? How Crypto Addresses Are Made](/blog/what-is-a-public-key-india-guide/) — explains what a public key is and why it matters
 - [What Is Account Abstraction? Simpler Wallets Explained](/blog/what-is-account-abstraction-wallets-india-guide/) — explains what account abstraction is and why it matters
 - [How to Choose a Crypto Wallet App: A Beginner's Guide](/blog/how-to-choose-a-crypto-wallet-app-india-guide/) — shows you how to choose a crypto wallet app, step by step
+- [What Is a Crypto ATM? Are There Crypto ATMs in India?](/blog/what-is-a-crypto-atm-india-guide/)

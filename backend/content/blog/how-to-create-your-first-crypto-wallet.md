@@ -117,3 +117,4 @@ If you found this guide useful, these related guides will help you go deeper:
 - [DeFi vs Traditional Finance: A Beginner's Comparison](https://cryptobeginner.in/blog/defi-vs-traditional-finance)
 - [How to Create a Crypto Trading Plan (Even as a Beginner)](https://cryptobeginner.in/blog/how-to-create-a-crypto-trading-plan-beginners-guide)
 - [How to Buy Your First Bitcoin in India: A Step-by-Step Guide for 2026](https://cryptobeginner.in/blog/how-to-buy-your-first-bitcoin-in-india)
+- [Crypto Inheritance in India: What Happens After You?](/blog/crypto-inheritance-india-guide/)

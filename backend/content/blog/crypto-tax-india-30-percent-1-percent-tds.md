@@ -185,3 +185,6 @@ If you found this guide useful, these related guides will help you go deeper:
 - [RBI vs Crypto: The Complete History of Regulation in India](https://cryptobeginner.in/blog/rbi-vs-crypto-history-regulation-india)
 - [Can You Set Off Crypto Losses in India? Rules Explained](https://cryptobeginner.in/blog/can-you-set-off-crypto-losses-india-guide)
 - [Crypto Gift Tax in India: Rules Beginners Must Know](https://cryptobeginner.in/blog/crypto-gift-tax-india-rules-beginners)
+- [What Is a Crypto Tax Calculator? A Guide for Indians](/blog/what-is-a-crypto-tax-calculator-india-guide/)
+- [What Is an Altcoin? Beyond Bitcoin, Explained Simply](/blog/what-is-an-altcoin-india-guide/)
+- [What Is an Atomic Swap? Cross-Chain Trades Explained](/blog/what-is-an-atomic-swap-india-guide/)

@@ -104,5 +104,7 @@ None of that tells you what any token will do next, and no article should preten
 - [Post-Quantum Crypto Warning: What the NSA Advisory Actually Said](/blog/post-quantum-crypto-warning-india-guide) — the Anthropic lattice papers, the NSA advisory and the Big Tech joint statement that started this week, and why nothing is broken yet.
 - [Coinbase Code Red: The Exchange Sprint to Go Post-Quantum](/blog/coinbase-code-red-post-quantum-india-guide) — how the largest US exchange is accelerating its own post-quantum protections, and why most custodied bitcoin is already protected by undisclosed public keys.
 - [Solana's Post-Quantum Plan: Mainnet by March 2027](/blog/solana-post-quantum-plan-march-2027-india-guide) — the dated mainnet target, the Quantumglow consensus upgrade and the recovery-key programme, plus Ethereum's parallel end-2027 plan.
+- [What Is a Mainnet? When a Crypto Project Goes Live](/blog/what-is-a-mainnet-india-guide/)
+- [What Is a Merkle Tree? Blockchain Data Explained Simply](/blog/what-is-a-merkle-tree-india-guide/)
 
 Nine developers, signing as individuals, have told the world that post-quantum signatures are now their top priority — and given themselves until the end of January 2027 to show their work. For Indian holders, nothing needs to move, nothing needs to change, and the only action the week demands is the one that never changes: keep your seed phrase offline, ignore anyone who tells you to move your crypto, and let the engineers do the work.

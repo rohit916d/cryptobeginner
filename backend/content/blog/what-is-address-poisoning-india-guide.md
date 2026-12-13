@@ -136,3 +136,4 @@ Address poisoning needs no hacking and no password — only one careless copy-pa
 - [SIM Swap Attacks in Crypto: How Indians Lose OTP Access](https://cryptobeginner.in/blog/sim-swap-attacks-crypto-india-guide)
 - [What Is Self-Custody? Taking Crypto Off Exchanges Safely](https://cryptobeginner.in/blog/what-is-self-custody-india-guide)
 - [What is Crypto Dust? Small Balances Explained](https://cryptobeginner.in/blog/what-is-crypto-dust-small-balances-explained)
+- [What Is a Crypto Whitelist? Early Access and Risks](/blog/what-is-a-crypto-whitelist-india-guide/)

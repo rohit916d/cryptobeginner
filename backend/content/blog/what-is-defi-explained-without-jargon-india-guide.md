@@ -150,4 +150,6 @@ If you found this guide useful, these related guides will help you go deeper:
 - [What Is a DEX? Decentralized Exchanges Explained Simply](https://cryptobeginner.in/blog/what-is-a-dex-decentralized-exchanges-india-guide)
 - [What Is Yield Farming? DeFi Rewards and Risks Explained](https://cryptobeginner.in/blog/what-is-yield-farming-defi-rewards-india-guide)
 - [What Is Web3? The Internet's Next Chapter Explained Simply](https://cryptobeginner.in/blog/what-is-web3-internets-next-chapter-explained)
-
+- [What Is a Blockchain Parachain? Shared Security Explained](/blog/what-is-a-blockchain-parachain-india-guide/)
+- [What Is a Crypto Escrow Service? Safe Deals Explained](/blog/what-is-a-crypto-escrow-service-india-guide/)
+- [What is a Crypto Testnet? Safe Practice Networks Explained](/blog/what-is-a-crypto-testnet-safe-practice-networks-explained/)

@@ -126,3 +126,6 @@ The story is still developing. Binance's promised technical post-mortem, the reo
 - [CoinDCX Hack Explained: What Happened, Are Funds Safe?](/blog/coindcx-hack-explained-what-happened-india-guide)
 - [How to Check If an Exchange Is FIU-Registered in India](/blog/how-to-check-if-exchange-is-fiu-registered-india-guide)
 - [What Is Self-Custody? A Beginner's Guide](/blog/what-is-self-custody-india-guide)
+- [What Is a Funding Rate? Crypto Perpetual Costs Explained](/blog/what-is-a-funding-rate-india-guide/)
+- [What Is a Modular Blockchain? Layers Explained Simply](/blog/what-is-a-modular-blockchain-india-guide/)
+- [What Is a TWAP Order? Crypto Orders Explained India](/blog/what-is-a-twap-order-in-crypto-india-guide/)

@@ -132,3 +132,5 @@ No. Privacy technology does not change your tax obligations. If you earn profits
 - [What Is the Blockchain Trilemma? A Beginner's Guide](/blog/what-is-the-blockchain-trilemma-india-guide/) — explains what the blockchain trilemma is and why it matters
 - [What is a Crypto Mempool? The Waiting Room Explained](/blog/what-is-a-crypto-mempool-the-waiting-room-explained/) — explains what a crypto mempool is and why it matters
 - [What Are Sidechains? How Blockchains Scale, Explained](/blog/what-are-sidechains-india-guide/) — explains what sidechains are and why they matter
+- [What Is a ZK-Rollup? Zero-Knowledge Scaling Explained](/blog/what-is-a-zk-rollup-india-guide/)
+- [What Is an Optimistic Rollup? Fraud Proofs Explained](/blog/what-is-an-optimistic-rollup-india-guide/)

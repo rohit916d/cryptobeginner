@@ -97,3 +97,8 @@ Also keep records. Moving crypto between your own wallets or networks is differe
 If you remember one sentence, make it this: an optimistic rollup is Ethereum saying, "I will trust this batch, but anyone may prove it wrong within the challenge window." The sequencer does the work, Ethereum stores the evidence, watchers keep everyone honest, and the seven-day withdrawal wait is the price of that trust-but-verify design.
 
 For beginners in India, that model turns confusing moments — a cheap fee here, a week-long withdrawal there, a network name you do not recognise on a withdrawal screen — into predictable behaviour. Learn to check the network, respect the challenge period, keep your records, and treat fast third-party bridges as separate services to evaluate. With those habits, Layer 2 networks stop being a mystery and become what they are meant to be: a cheaper way to use Ethereum, with trade-offs you understand before your money moves.
+
+## Keep Learning
+
+- [What Is a Sequencer in Crypto? Rollup Order Explained](/blog/what-is-a-sequencer-india-guide/)
+- [What Is a ZK-Rollup? Zero-Knowledge Scaling Explained](/blog/what-is-a-zk-rollup-india-guide/)

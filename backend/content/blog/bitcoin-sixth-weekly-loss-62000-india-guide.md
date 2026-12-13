@@ -111,3 +111,4 @@ On the weekend of 14–15 November 2026, Bitcoin fell to $62,006, its lowest sin
 - [Bitcoin Below $65,000: $1.9B Liquidations Explained](/blog/bitcoin-below-65000-63k-liquidations-india-guide) — the previous leg of the same sell-off: the $63,320 low, the $1.9 billion liquidation cascade, and the seven-session ETF outflow streak.
 - [Fed December Rate Hike Odds Near 100%: Crypto Guide](/blog/fed-december-rate-hike-odds-crypto-india-guide) — the rate story behind the week: what FedWatch measures, how the December hike odds flipped after hot inflation data, and what to watch before 8–9 December.
 - [Crypto Liquidation Cascades Explained for India Beginners](/blog/crypto-liquidation-cascade-explained-india-guide) — the mechanism in general terms: how leveraged longs, forced selling and thin liquidity turn a fall into a cascade, and why weekends make it worse.
+- [Bitcoin's Eighth Straight Weekly Loss: India Guide](/blog/bitcoin-eighth-straight-weekly-loss-india-guide/)

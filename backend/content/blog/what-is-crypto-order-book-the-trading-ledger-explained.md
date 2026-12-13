@@ -137,3 +137,5 @@ If you found this guide useful, these related guides will help you go deeper:
 - [What is Crypto Paper Trading? A Risk-Free Guide](https://cryptobeginner.in/blog/what-is-crypto-paper-trading-a-risk-free-guide)
 - [What is Crypto P2P Trading? A Beginner's Guide](https://cryptobeginner.in/blog/what-is-crypto-p2p-trading-a-beginner-s-guide)
 - [The Hardest Part of Crypto Trading Isn't Finding a Trade](https://cryptobeginner.in/blog/the-hardest-part-of-crypto-trading-isn-t-finding-a-trade)
+- [What Is a TWAP Order? Crypto Orders Explained India](/blog/what-is-a-twap-order-in-crypto-india-guide/)
+- [What Is a VWAP Order? Volume-Weighted Price Explained](/blog/what-is-a-vwap-order-in-crypto-india-guide/)

@@ -152,3 +152,6 @@ If you found this guide useful, these related guides will help you go deeper:
 - [What is Crypto Order Book? The Trading Ledger Explained](https://cryptobeginner.in/blog/what-is-crypto-order-book-the-trading-ledger-explained)
 - [What is Crypto P2P Trading? A Beginner's Guide](https://cryptobeginner.in/blog/what-is-crypto-p2p-trading-a-beginner-s-guide)
 - [The Hardest Part of Crypto Trading Isn't Finding a Trade](https://cryptobeginner.in/blog/the-hardest-part-of-crypto-trading-isn-t-finding-a-trade)
+- [Crypto Portfolio Rebalancing Explained for Indians](/blog/crypto-portfolio-rebalancing-explained-india/)
+- [How to Keep a Crypto Trading Journal in India: A Guide](/blog/how-to-keep-a-crypto-trading-journal-in-india-guide/)
+- [What Is a Crypto Trading Bot? Automated Trading Risks India](/blog/what-is-a-crypto-trading-bot-india-guide/)

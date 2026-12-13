@@ -136,3 +136,4 @@ Your next step is simple: pick one registered Indian exchange, complete your KYC
 - [What Is Crypto Trading Volume in India? Full Guide](/blog/what-is-crypto-trading-volume-india-guide/) — explains what crypto trading volume in india is and why it matters
 - [How to Create a Crypto Trading Plan (Even as a Beginner)](/blog/how-to-create-a-crypto-trading-plan-beginners-guide/) — shows you how to create a crypto trading plan (even as a beginner), step by step
 - [How to Track a Crypto Portfolio in India: Apps & Safety](/blog/how-to-track-crypto-portfolio-india-apps-sheets-safety/) — shows you how to track a crypto portfolio in india, step by step
+- [What Is a Crypto ATM? Are There Crypto ATMs in India?](/blog/what-is-a-crypto-atm-india-guide/)

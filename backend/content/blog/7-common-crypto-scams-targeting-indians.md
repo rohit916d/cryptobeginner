@@ -173,3 +173,6 @@ If you found this guide useful, these related guides will help you go deeper:
 - [Fake Crypto Apps & Telegram Scams: How Indians Stay Safe](https://cryptobeginner.in/blog/fake-crypto-apps-telegram-scams-india-guide)
 - [Are Crypto Faucets Legit? How Indians Can Tell Real vs Scam](https://cryptobeginner.in/blog/are-crypto-faucets-legit-real-vs-scam)
 - [How to Spot a Crypto Ponzi Scheme: 10 Red Flags for Indians](https://cryptobeginner.in/blog/how-to-spot-crypto-ponzi-scheme-red-flags)
+- [Crypto Cards in India: RBI Scrutiny Explained for Beginners](/blog/crypto-cards-india-rbi-scrutiny-guide/)
+- [Crypto Recovery Services: Legit Help or Another Scam?](/blog/crypto-recovery-services-india-guide/)
+- [How to Read a Crypto Project Roadmap: A Beginner's Guide](/blog/how-to-read-a-crypto-project-roadmap-india-guide/)

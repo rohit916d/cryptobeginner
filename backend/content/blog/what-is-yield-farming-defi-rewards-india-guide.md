@@ -118,3 +118,5 @@ If you found this guide useful, these related guides will help you go deeper:
 - [What Is a Smart Contract? DeFi Code Explained Simply](https://cryptobeginner.in/blog/what-is-a-smart-contract-defi-explained-india-guide)
 - [What Is DeFi? Decentralized Finance Explained Simply](https://cryptobeginner.in/blog/what-is-defi-explained-without-jargon-india-guide)
 - [What is Crypto Staking? Earning Rewards Explained](https://cryptobeginner.in/blog/what-is-crypto-staking-earning-rewards-explained)
+- [What Is a Crypto OTC Desk? Large Trades Explained India](/blog/what-is-a-crypto-otc-desk-india-guide/)
+- [What Is a Yield Aggregator? Auto-Compounding DeFi Explained](/blog/what-is-a-yield-aggregator-india-guide/)

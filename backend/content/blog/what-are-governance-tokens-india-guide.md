@@ -127,3 +127,5 @@ If you found this guide useful, these related guides will help you go deeper:
 - [What Are Wrapped Tokens? WBTC Explained for Beginners](https://cryptobeginner.in/blog/what-are-wrapped-tokens-wbtc-india-guide)
 - [What is a Crypto Faucet? Free Tokens Explained](https://cryptobeginner.in/blog/what-is-a-crypto-faucet-free-tokens-explained)
 - [What Is Impermanent Loss? Liquidity Risk Explained](https://cryptobeginner.in/blog/what-is-impermanent-loss-india-guide)
+- [What Is a Crypto Snapshot? Airdrop Snapshots Explained](/blog/what-is-a-crypto-snapshot-india-guide/)
+- [What is Crypto Dominance? A Beginner's Guide](/blog/what-is-crypto-dominance-a-beginner-s-guide/)

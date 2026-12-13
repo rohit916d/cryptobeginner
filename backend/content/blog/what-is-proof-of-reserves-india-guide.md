@@ -126,3 +126,4 @@ As a beginner in India, your next steps are simple: prefer FIU-registered platfo
 - [How to Store Crypto Safely: The Complete Safety Playbook for Indians](/blog/how-to-store-crypto-safely-india-beginners-guide/) — the habits that protect your coins beyond any exchange report
 - [What Happens to Your Crypto If an Exchange Shuts Down?](/blog/what-happens-to-your-crypto-if-exchange-shuts-down/) — what really happens to your balance if a platform fails
 - [What is a Crypto Hot Wallet vs Cold Wallet?](/blog/what-is-a-crypto-hot-wallet-vs-cold-wallet/) — the difference between keeping coins online and storing them offline
+- [What Is a Merkle Tree? Blockchain Data Explained Simply](/blog/what-is-a-merkle-tree-india-guide/)

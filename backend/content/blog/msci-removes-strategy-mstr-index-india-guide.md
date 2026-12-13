@@ -108,3 +108,4 @@ On 11 November 2026, MSCI confirmed in its November review filing that Strategy 
 - [What Is a Crypto ETF? A Beginner's Guide for India](/blog/what-is-a-crypto-etf-india-guide) — how index funds and ETFs work, why they must buy and sell exactly what the index tells them, and what that means for the assets they hold.
 - [Why Bitcoin Fell With the Nasdaq: The Transmission Chain Explained](/blog/why-bitcoin-fell-with-nasdaq-india-guide) — how stock-market events move crypto prices, and why the link between the two markets runs through funds, leverage and risk appetite.
 - [Bitcoin ETF $643 Million Outflows Explained for India](/blog/bitcoin-etf-643-million-outflows-india-guide) — how to read ETF flow headlines, why outflows do not always mean what they seem to, and what the numbers mean for an Indian investor.
+- [What Is a Crypto Watchlist? Track Coins Safely in India](/blog/what-is-crypto-watchlist-india-guide/)

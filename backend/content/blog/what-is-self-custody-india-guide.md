@@ -113,3 +113,6 @@ If you found this guide useful, these related guides will help you go deeper:
 - [How to Store Crypto Safely: The Complete Safety Playbook for Indians](https://cryptobeginner.in/blog/how-to-store-crypto-safely-india-beginners-guide)
 - [What is a Crypto Seed Phrase? A Beginner's Guide](https://cryptobeginner.in/blog/what-is-a-crypto-seed-phrase-a-beginner-s-guide)
 - [What is a Crypto Wallet Address? A Beginner's Guide](https://cryptobeginner.in/blog/what-is-a-crypto-wallet-address-a-beginner-s-guide)
+- [Bitcoin UTXO Consolidation Hits Record 175,000 BTC](/blog/bitcoin-utxo-consolidation-record-india-guide/)
+- [Crypto Recovery Services: Legit Help or Another Scam?](/blog/crypto-recovery-services-india-guide/)
+- [What Is a Block Reward? How Miners & Validators Get Paid](/blog/what-is-a-block-reward-india-guide/)

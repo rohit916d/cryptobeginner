@@ -120,3 +120,5 @@ If you found this guide useful, these related guides will help you go deeper:
 - [Bitcoin Halving Meaning: A Simple Guide for Indian Beginners](https://cryptobeginner.in/blog/bitcoin-halving-meaning-beginners-india)
 - [What Is a Bitcoin Bridge? How BTC Moves to Other Networks](https://cryptobeginner.in/blog/what-is-a-bitcoin-bridge)
 - [Should You Invest in Bitcoin or Ethereum First? An Honest Comparison](https://cryptobeginner.in/blog/bitcoin-vs-ethereum-which-to-buy-first)
+- [What Is a Crypto OTC Desk? Large Trades Explained India](/blog/what-is-a-crypto-otc-desk-india-guide/)
+- [What Is a Digital Signature in Crypto? Signing Explained](/blog/what-is-a-digital-signature-in-crypto-india-guide/)

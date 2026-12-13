@@ -102,6 +102,8 @@ function buildPage(tpl, opts) {
   h = setMeta(h, "property", "og:title", opts.title);
   h = setMeta(h, "property", "og:description", opts.desc);
   h = setMeta(h, "property", "og:url", opts.url);
+  if (opts.ogType) h = setMeta(h, "property", "og:type", opts.ogType);
+  if (opts.ogImage) h = setMeta(h, "property", "og:image", opts.ogImage);
   h = setCanonical(h, opts.url);
   if (opts.jsonLd) {
     h = h.replace(
@@ -260,6 +262,8 @@ ${relatedHtml}
       url,
       bodyHtml,
       jsonLd,
+      ogType: "article",
+      ogImage: p.fm.cover_image ? ORIGIN + p.fm.cover_image : undefined,
     });
   }
   console.log("[prerender] post pages written");
@@ -534,6 +538,31 @@ ${groups}
       desc: "India's free crypto beginner guide: learn Bitcoin, blockchain, wallets, crypto tax (30% + 1% TDS) and scam safety in simple language. No hype, no financial advice.",
       url: `${ORIGIN}/`,
       bodyHtml: homeBody,
+      jsonLd: JSON.stringify({
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            name: "Crypto Beginner",
+            url: `${ORIGIN}/`,
+            logo: `${ORIGIN}/cryptobeginner-icon.png`,
+            founder: { "@type": "Person", name: "Rohit Prajapati", jobTitle: "Founder & Editor", url: `${ORIGIN}/about/` },
+            sameAs: [
+              "https://www.instagram.com/cryptobeginner.in/",
+              "https://www.threads.com/@cryptobeginner.in",
+              "https://x.com/Cryptobegin_ner",
+            ],
+          },
+          {
+            "@type": "WebSite",
+            name: "Crypto Beginner",
+            url: `${ORIGIN}/`,
+            description:
+              "India's free crypto beginner guide: learn Bitcoin, blockchain, wallets, crypto tax (30% + 1% TDS) and scam safety in simple language. No hype, no financial advice.",
+            publisher: { "@type": "Organization", name: "Crypto Beginner", url: `${ORIGIN}/` },
+          },
+        ],
+      }),
     })
   );
   console.log("[prerender] homepage written");

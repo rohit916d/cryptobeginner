@@ -113,3 +113,6 @@ If you found this guide useful, these related guides will help you go deeper:
 - [Crypto Leverage Explained: Why Beginners Should Avoid It](https://cryptobeginner.in/blog/crypto-leverage-explained-why-beginners-should-avoid-it)
 - [Why Crypto Prices Swing So Much: Volatility Explained](https://cryptobeginner.in/blog/why-crypto-prices-swing-so-much-volatility-guide)
 - [How Do Crypto Prices Get Value? Supply and Demand Basics](https://cryptobeginner.in/blog/how-do-crypto-prices-get-value-india-guide)
+- [Crypto Adoption in India: Statistics & Key Facts 2026](/blog/crypto-adoption-in-india-statistics-facts/)
+- [Crypto Risk Management for Beginners: A Simple Guide](/blog/crypto-risk-management-beginners-india-guide/)
+- [How to Keep a Crypto Trading Journal in India: A Guide](/blog/how-to-keep-a-crypto-trading-journal-in-india-guide/)

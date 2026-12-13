@@ -124,3 +124,6 @@ If you found this guide useful, these related guides will help you go deeper:
 - [Crypto Tax in India Explained: 30% Rule, 1% TDS & How to File in 2026](https://cryptobeginner.in/blog/crypto-tax-india-30-percent-1-percent-tds)
 - [Can You Set Off Crypto Losses in India? Rules Explained](https://cryptobeginner.in/blog/can-you-set-off-crypto-losses-india-guide)
 - [Crypto Gift Tax in India: Rules Beginners Must Know](https://cryptobeginner.in/blog/crypto-gift-tax-india-rules-beginners)
+- [What Is a Crypto Tax Calculator? A Guide for Indians](/blog/what-is-a-crypto-tax-calculator-india-guide/)
+- [What Is a Genesis Block? Blockchain's First Block Explained](/blog/what-is-a-genesis-block-india-guide/)
+- [What Is an Atomic Swap? Cross-Chain Trades Explained](/blog/what-is-an-atomic-swap-india-guide/)

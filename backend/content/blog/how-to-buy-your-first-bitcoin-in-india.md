@@ -207,3 +207,6 @@ If you found this guide useful, these related guides will help you go deeper:
 - [Bitcoin vs Digital Gold in India: A Beginner Guide](https://cryptobeginner.in/blog/bitcoin-vs-digital-gold-india-guide)
 - [Bitcoin Halving Meaning: A Simple Guide for Indian Beginners](https://cryptobeginner.in/blog/bitcoin-halving-meaning-beginners-india)
 - [How to Store Crypto Safely: The Complete Safety Playbook for Indians](https://cryptobeginner.in/blog/how-to-store-crypto-safely-india-beginners-guide)
+- [Bitcoin's Eighth Straight Weekly Loss: India Guide](/blog/bitcoin-eighth-straight-weekly-loss-india-guide/)
+- [Bitcoin Hashrate Hijacking: How Miners' Work Gets Stolen](/blog/bitcoin-hashrate-hijacking-bgp-stratum-india-guide/)
+- [Bitcoin Treasury Firms Sell BTC to Repay Loans in Crash](/blog/bitcoin-treasury-firms-sell-btc-repay-loans-india-guide/)

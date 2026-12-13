@@ -109,3 +109,6 @@ If you found this guide useful, these related guides will help you go deeper:
 - [What Is Web3? The Internet's Next Chapter Explained Simply](https://cryptobeginner.in/blog/what-is-web3-internets-next-chapter-explained)
 - [What is Crypto Mining? Proof of Work Explained Simply](https://cryptobeginner.in/blog/what-is-crypto-mining-proof-of-work-explained-simply)
 - [Layer 2 Networks Explained: Faster, Cheaper Crypto](https://cryptobeginner.in/blog/layer-2-networks-explained-india-guide)
+- [What Is a Crypto Escrow Service? Safe Deals Explained](/blog/what-is-a-crypto-escrow-service-india-guide/)
+- [What Is a Dead Coin? Failed Crypto Projects Explained](/blog/what-is-a-dead-coin-india-guide/)
+- [What Is a Genesis Block? Blockchain's First Block Explained](/blog/what-is-a-genesis-block-india-guide/)

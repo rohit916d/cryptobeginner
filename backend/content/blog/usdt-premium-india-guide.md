@@ -131,3 +131,6 @@ For Indian users, the premium is not a mystery and not a scam. It is a visible, 
 - [Stablecoins Explained: USDT, USDC, and Beyond](/blog/stablecoins-explained)
 - [What Is a Stablecoin Depeg? Why Pegs Break Explained](/blog/what-is-a-stablecoin-depeg-india-guide)
 - [ED Crypto Searches in India: FEMA Rules Explained Simply](/blog/ed-crypto-searches-fema-india-guide)
+- [What Is a Crypto Snapshot? Airdrop Snapshots Explained](/blog/what-is-a-crypto-snapshot-india-guide/)
+- [What Is a Moving Average in Crypto? A Beginner's Guide](/blog/what-is-a-moving-average-in-crypto-india-guide/)
+- [What Is Move-to-Earn Crypto? Walking for Tokens Guide](/blog/what-is-move-to-earn-crypto-india-guide/)

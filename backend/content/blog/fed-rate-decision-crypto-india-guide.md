@@ -119,3 +119,4 @@ For Indian beginners, the most useful takeaway is not a prediction but a framewo
 - [Bitcoin Is Around $79K — But the Next Move May Depend on U.S. Inflation](/blog/bitcoin-is-around-79k-but-the-next-move-may-depend-on-u-s-inflation)
 - [Why Crypto Prices Swing So Much: A Beginner's Volatility Guide](/blog/why-crypto-prices-swing-so-much-volatility-guide)
 - [What Is a Crypto ETF? What Indian Beginners Must Know](/blog/what-is-a-crypto-etf-india-guide)
+- [What Is a Funding Rate? Crypto Perpetual Costs Explained](/blog/what-is-a-funding-rate-india-guide/)

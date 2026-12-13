@@ -150,3 +150,4 @@ If you found this guide useful, these related guides will help you go deeper:
 - [Crypto Leverage Explained: Why Beginners Should Avoid It](https://cryptobeginner.in/blog/crypto-leverage-explained-why-beginners-should-avoid-it)
 - [What Is a Crypto ETF? What Indian Beginners Must Know](https://cryptobeginner.in/blog/what-is-a-crypto-etf-india-guide)
 - [Why Crypto Prices Swing So Much: Volatility Explained](https://cryptobeginner.in/blog/why-crypto-prices-swing-so-much-volatility-guide)
+- [What Is Copy Trading in Crypto? A Beginner's Guide](/blog/what-is-copy-trading-crypto-india-guide/)

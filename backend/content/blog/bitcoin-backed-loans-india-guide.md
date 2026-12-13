@@ -152,3 +152,5 @@ The sensible way to approach this launch is as a financial product to be evaluat
 - [What Is a Multisig Wallet? Shared Control Explained](/blog/what-is-a-multisig-wallet-india-guide)
 - [Cold Wallet Setup Guide: Your First Hardware Wallet](/blog/cold-wallet-setup-guide-first-hardware-wallet)
 - [How to Buy Your First Bitcoin in India](/blog/how-to-buy-your-first-bitcoin-in-india)
+- [Bitcoin Treasury Firms Sell BTC to Repay Loans in Crash](/blog/bitcoin-treasury-firms-sell-btc-repay-loans-india-guide/)
+- [Can You Insure Crypto in India? A Beginner's Guide 2026](/blog/can-you-insure-crypto-in-india-guide/)

@@ -106,3 +106,4 @@ On Saturday 14 November 2026, markets priced a December Federal Reserve rate hik
 - [Fed Rate Decision and Crypto: What Indian Beginners Should Know](/blog/fed-rate-decision-crypto-india-guide) — the general mechanism: what the Fed is, how a hold, cut or hike moves crypto, and why the December meeting was already on the calendar.
 - [Hot US CPI Sends Bitcoin Below $74,000: India Guide](/blog/hot-us-cpi-bitcoin-below-74000-india-guide) — the inflation print that triggered the repricing: October CPI at 0.4% against a 0.3% forecast, and Bitcoin's first leg down.
 - [Bitcoin Below $65,000: $1.9B Liquidations Explained](/blog/bitcoin-below-65000-63k-liquidations-india-guide) — the market side of the same weekend: the $63,320 low, the $1.9 billion liquidation cascade, and the seven-session ETF outflow streak.
+- [What Is Crypto Correlation? Why Coins Move Together](/blog/what-is-crypto-correlation-india-guide/)

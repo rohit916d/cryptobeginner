@@ -102,3 +102,4 @@ For your next reads on this site: how smart contracts work, what Layer 2 network
 - [What Is a Smart Contract? DeFi Code Explained Simply](/blog/what-is-a-smart-contract-defi-explained-india-guide/) — the self-running code that the EVM executes, in plain words
 - [Layer 2 Networks Explained: Faster, Cheaper Crypto](/blog/layer-2-networks-explained-india-guide/) — how networks built on top of Ethereum cut fees and speed things up
 - [What is Crypto Gas? Network Fees Explained](/blog/what-is-crypto-gas-network-fees-explained/) — why every EVM transaction charges a fee and how that fee is set
+- [What Is the Metaverse? Virtual Worlds Guide for India](/blog/what-is-the-metaverse-virtual-worlds-india-guide/)

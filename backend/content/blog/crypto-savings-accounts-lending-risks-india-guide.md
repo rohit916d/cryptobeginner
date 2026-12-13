@@ -127,3 +127,4 @@ A bank savings account holds a regulated deposit, usually protected by deposit i
 - [What Is Yield Farming? DeFi Rewards and Risks Explained](/blog/what-is-yield-farming-defi-rewards-india-guide/) — explains what yield farming is and why it matters
 - [What Is Crypto Restaking? Reusing Staked Assets Explained](/blog/what-is-crypto-restaking-india-guide/) — explains what crypto restaking is and why it matters
 - [What Is a DEX? Decentralized Exchanges Explained Simply](/blog/what-is-a-dex-decentralized-exchanges-india-guide/) — explains what a dex is and why it matters
+- [What Is CeFi? Centralised Finance Explained Simply](/blog/what-is-cefi-india-guide/)

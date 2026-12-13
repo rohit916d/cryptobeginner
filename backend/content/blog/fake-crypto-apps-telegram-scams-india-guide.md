@@ -113,3 +113,6 @@ If you found this guide useful, these related guides will help you go deeper:
 - [7 Common Crypto Scams Targeting Indians (And How to Avoid Them)](https://cryptobeginner.in/blog/7-common-crypto-scams-targeting-indians)
 - [Are Crypto Faucets Legit? How Indians Can Tell Real vs Scam](https://cryptobeginner.in/blog/are-crypto-faucets-legit-real-vs-scam)
 - [How to Spot a Crypto Ponzi Scheme: 10 Red Flags for Indians](https://cryptobeginner.in/blog/how-to-spot-crypto-ponzi-scheme-red-flags)
+- [What Is Block Time? How Fast Crypto Transactions Confirm](/blog/what-is-block-time-india-guide/)
+- [What Is Learn-and-Earn Crypto? A Beginner's Guide India](/blog/what-is-learn-and-earn-crypto-india-guide/)
+- [What Is Transaction Finality? Crypto Payments Explained](/blog/what-is-transaction-finality-india-guide/)

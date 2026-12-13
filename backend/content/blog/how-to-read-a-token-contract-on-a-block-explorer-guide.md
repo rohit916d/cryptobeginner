@@ -161,3 +161,4 @@ Stay calm and do not rush. Check the flag again — a single warning sign is not
 A block explorer turns crypto from a mystery into something you can inspect yourself. You do not need to understand every line of code — you need to know where the important numbers live, which tabs to trust, and when to walk away. Practice on tokens you already know, run the five-minute routine a few times, and the page that once looked like a wall of numbers will start to read like a report card.
 
 Your next step: pick a token you have heard of, open its contract page, and check its holders and verification status. The skill costs nothing to practise, and it is one of the most practical habits a crypto beginner in India can build.
+- [What Is Block Time? How Fast Crypto Transactions Confirm](/blog/what-is-block-time-india-guide/)

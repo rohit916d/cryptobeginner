@@ -102,3 +102,8 @@ Using a rollup does not change your tax obligations. Swapping one crypto for ano
 If the main blockchain is a court that insists on checking every receipt itself, a ZK-rollup is like an auditor who checks a thousand receipts privately and hands the court a sealed certificate: "I verified these; here is mathematical proof the totals are right." The court checks the certificate in moments instead of redoing a thousand checks. Fees fall, speed rises, and the court's authority — the main chain's security — still stands behind the result.
 
 For a beginner in India, you do not need to use a ZK-rollup on day one. But when an exchange or wallet offers you a cheaper network with "ZK" in the name, you will now know what it is, why the fee is lower, and which questions to ask before sending: Is this the exact network the receiver expects? Is the platform established? Have I tested with a small amount first? Those habits protect you far more than any single technology choice.
+
+## Keep Learning
+
+- [What Is a Sequencer in Crypto? Rollup Order Explained](/blog/what-is-a-sequencer-india-guide/)
+- [What Is an Optimistic Rollup? Fraud Proofs Explained](/blog/what-is-an-optimistic-rollup-india-guide/)

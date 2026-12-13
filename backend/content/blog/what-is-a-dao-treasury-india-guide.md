@@ -135,3 +135,4 @@ For beginners, the treasury is best used as a research tool. Before you trust a 
 - [What Is a DAO? Decentralized Organizations Explained](/blog/what-is-a-dao-india-guide/) — explains what a dao is and why it matters
 - [What Is Airdrop Farming? Free Tokens and the Risks](/blog/what-is-airdrop-farming-india-guide/) — explains what airdrop farming is and why it matters
 - [What Are Governance Tokens? Voting Rights Explained](/blog/what-are-governance-tokens-india-guide/) — explains what governance tokens are and why they matter
+- [Crypto Donations in India: How Giving Crypto Works](/blog/crypto-donations-in-india-guide/)

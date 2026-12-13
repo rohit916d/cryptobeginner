@@ -134,3 +134,6 @@ If you found this guide useful, these related guides will help you go deeper:
 - [Why Crypto Prices Swing So Much: Volatility Explained](https://cryptobeginner.in/blog/why-crypto-prices-swing-so-much-volatility-guide)
 - [How Do Crypto Prices Get Value? Supply and Demand Basics](https://cryptobeginner.in/blog/how-do-crypto-prices-get-value-india-guide)
 - [What Are Crypto Futures? Contracts and Risks Explained](https://cryptobeginner.in/blog/what-are-crypto-futures-explained-india-guide)
+- [What Is a Dead Coin? Failed Crypto Projects Explained](/blog/what-is-a-dead-coin-india-guide/)
+- [What Is a VWAP Order? Volume-Weighted Price Explained](/blog/what-is-a-vwap-order-in-crypto-india-guide/)
+- [What Is Move-to-Earn Crypto? Walking for Tokens Guide](/blog/what-is-move-to-earn-crypto-india-guide/)
