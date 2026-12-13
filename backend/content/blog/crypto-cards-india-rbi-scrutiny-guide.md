@@ -1,7 +1,7 @@
 ---
 title: "Crypto Cards in India: RBI Scrutiny Explained for Beginners"
 category: "Regulation"
-excerpt: "Can you spend crypto like rupees with a card in India? Offshore crypto cards are now under RBI and FIU scrutiny — how they work, and the real risks."
+excerpt: "RBI and FIU are examining offshore crypto cards Indians use to spend like rupees. Are they legal? What if yours is blocked? Read before you load one."
 read_time: 9
 author: Crypto Beginner Editorial Team
 cover_image: "/covers/regulation.jpg"
