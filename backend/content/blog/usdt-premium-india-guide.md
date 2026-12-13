@@ -120,6 +120,8 @@ You do not need a special tool to see the premium. The method is simple, and any
 
 A daily index like the one published by The Crypto Times does this calculation every trading day at a fixed time, which makes it possible to track the trend rather than a single snapshot. But the underlying idea is accessible to any user with two numbers and a calculator.
 
+**Try it yourself:** our free [USDT Premium Calculator](/tools/usdt-premium-calculator/) does this maths for you — enter the USDT price on your exchange and today's USD/INR rate, and it shows the premium percentage, your effective cost per dollar, and how much extra the premium adds to a purchase of any size. It is an educational tool only: it uses the numbers you type, fetches no live prices, and recommends no exchange or trade.
+
 ## The Bottom Line
 
 USDT costs about 6% more in India than a dollar does, and the reason is structural. India buys more crypto than it sells, while a 30% tax on gains, 1% TDS on transfers and cautious banking make it harder for fresh USDT to flow in. When demand outruns supply, buyers pay more rupees per token than the dollar rate implies. Enforcement actions that tighten supply — like the ED's June 2026 searches in Bengaluru — can push the premium past 8.5% in a weekend, and through October and into November 2026 it has stayed elevated, between 5% and 7%.
@@ -128,6 +130,7 @@ For Indian users, the premium is not a mystery and not a scam. It is a visible, 
 
 ## Keep Learning
 
+- [USDT Premium Calculator — Check Today's Premium Yourself](/tools/usdt-premium-calculator/)
 - [Stablecoins Explained: USDT, USDC, and Beyond](/blog/stablecoins-explained)
 - [What Is a Stablecoin Depeg? Why Pegs Break Explained](/blog/what-is-a-stablecoin-depeg-india-guide)
 - [ED Crypto Searches in India: FEMA Rules Explained Simply](/blog/ed-crypto-searches-fema-india-guide)

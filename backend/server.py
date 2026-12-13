@@ -1494,6 +1494,7 @@ async def sitemap():
         ("/cookie-policy/", "0.2", "yearly"),
         ("/editorial-policy/", "0.2", "yearly"),
         ("/corrections/", "0.2", "yearly"),
+        ("/tools/usdt-premium-calculator/", "0.8", "monthly"),
     ]
 
     lessons = await db.lessons.find(

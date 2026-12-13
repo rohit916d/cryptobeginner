@@ -513,6 +513,72 @@ ${groups}
   }
   console.log("[prerender] static pages written");
 
+  /* ---------------- Tools: USDT premium calculator ---------------- */
+  writePage(tpl, "tools/usdt-premium-calculator", {
+    title: "USDT Premium Calculator India — Check the Real Cost — Crypto Beginner",
+    desc: "Free USDT premium calculator for India: enter the USDT price on your exchange and today's USD/INR rate to see the premium %, your effective cost per dollar, and how much extra you pay.",
+    url: `${ORIGIN}/tools/usdt-premium-calculator/`,
+    jsonLd: JSON.stringify({
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebApplication",
+          name: "USDT Premium Calculator India",
+          url: `${ORIGIN}/tools/usdt-premium-calculator/`,
+          applicationCategory: "FinanceApplication",
+          operatingSystem: "Any",
+          offers: { "@type": "Offer", price: "0", priceCurrency: "INR" },
+          description:
+            "Free calculator that shows the USDT premium in India from the exchange USDT price and the USD/INR rate, plus the extra rupees the premium adds to a purchase.",
+          publisher: { "@type": "Organization", name: "Crypto Beginner", url: `${ORIGIN}/` },
+        },
+        {
+          "@type": "FAQPage",
+          mainEntity: [
+            {
+              "@type": "Question",
+              name: "How do I calculate the USDT premium in India?",
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: "Divide the USDT price in rupees on your exchange by the USD/INR rate, subtract 1, and multiply by 100. If USDT costs ₹100.18 and a dollar costs ₹94.64, the premium is about 5.85%.",
+              },
+            },
+            {
+              "@type": "Question",
+              name: "Why does USDT cost more in India than a dollar?",
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: "Demand for USDT in India outruns the supply that reaches Indian exchanges. A 1% TDS on transfers, a 30% tax on gains and cautious banking channels keep supply tight, so buyers pay more rupees per token than the dollar rate implies.",
+              },
+            },
+            {
+              "@type": "Question",
+              name: "What USDT premium is normal in India?",
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: "Through July–October 2026 the premium mostly sat between about 2.5% and 7%. It was 5.97% on 5 November 2026 and spiked to +12.85% on 25 November 2026, so low single digits are unremarkable and double digits mean supply is under strain.",
+              },
+            },
+          ],
+        },
+      ],
+    }),
+    bodyHtml: `<main class="max-w-3xl mx-auto px-4 sm:px-6 py-14 md:py-20">
+<h1 class="text-4xl md:text-5xl font-normal text-white tracking-tight">USDT Premium Calculator for India</h1>
+<p class="text-zinc-400 mt-4 leading-relaxed">One USDT is designed to be worth one US dollar — but in India it usually costs more rupees than a dollar does. That gap is the <strong>USDT premium</strong>. Enter the USDT price on your exchange and today's USD/INR rate in the calculator on this page (JavaScript required) to see the premium percentage, your effective cost per dollar, and how much extra the premium takes out of a purchase.</p>
+<h2 class="text-2xl font-bold text-white mt-10">How the calculation works</h2>
+<p class="text-zinc-400 mt-3 leading-relaxed">The formula is simple: <strong>premium % = (USDT price ÷ USD/INR rate − 1) × 100</strong>. Worked example from 5 November 2026: USDT cost ₹100.18 on Indian exchanges while the dollar reference rate was ₹94.64, so the premium was (100.18 ÷ 94.64 − 1) × 100 ≈ 5.85% — an extra ₹5.54 for every USDT, before exchange fees or taxes. Spending ₹10,000 at that price bought about 99.82 USDT instead of the roughly 105.66 USDT the same money would buy at the dollar rate.</p>
+<h2 class="text-2xl font-bold text-white mt-10">Why India has a USDT premium</h2>
+<p class="text-zinc-400 mt-3 leading-relaxed">India buys more crypto than it sells, so demand for USDT consistently outruns the supply that reaches Indian exchanges. Three structural factors keep supply tight: a 1% tax deducted at source (TDS) on crypto transfers, a 30% tax on crypto gains, and cautious banking channels for crypto businesses. Enforcement actions that squeeze supply have pushed the premium past 8.5% within a weekend, and it stretched to +12.85% on 25 November 2026. (Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.) Read the full story in our guide: <a href="/blog/usdt-premium-india-guide/">Why USDT Costs More in India: The Premium Explained</a>.</p>
+<h2 class="text-2xl font-bold text-white mt-10">What range is normal?</h2>
+<p class="text-zinc-400 mt-3 leading-relaxed">There is no official "normal", but documented 2026 readings give a sense of scale: through July–October 2026 the premium mostly sat between about 2.5% and 7% (30-day average near 5%), it was 5.97% on 5 November 2026, and it spiked to +12.85% on 25 November 2026. Low single digits are unremarkable for India; double digits mean supply is under real strain. The premium also works in reverse when you sell — if it shrinks between your buy and sell, part of your return disappears even if USDT stays at $1 globally.</p>
+<h2 class="text-2xl font-bold text-white mt-10">Red flags to watch for</h2>
+<p class="text-zinc-400 mt-3 leading-relaxed">If every exchange shows a 6% premium and someone offers you USDT at the dollar rate or below, it is almost certainly a scam or a frozen-funds trap. Informal routes that promise to "avoid" the premium run into India's foreign-exchange rules (FEMA and the Liberalised Remittance Scheme), and offshore buying does not remove Indian tax on gains. Prices also differ between platforms by a rupee or more, so compare two or three FIU-registered exchanges before judging the premium.</p>
+<p class="text-zinc-500 mt-10 text-sm leading-relaxed"><strong>Educational content only.</strong> This calculator explains a market price gap; it is not financial advice and does not recommend any coin, exchange, trade or investment. It uses only the numbers you type — it does not fetch live prices, and it does not include exchange fees, spreads, TDS or taxes. Crypto markets are volatile — never invest money you can't afford to lose.</p>
+</main>`,
+  });
+  console.log("[prerender] USDT premium calculator written");
+
   /* ---------------- Homepage ---------------- */
   const homeBody = `<main class="max-w-6xl mx-auto px-4 sm:px-6 py-10 md:py-16">
 <section class="hero-shell">
