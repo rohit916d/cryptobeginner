@@ -139,3 +139,6 @@ If you found this guide useful, these related guides will help you go deeper:
 - [The Hardest Part of Crypto Trading Isn't Finding a Trade](https://cryptobeginner.in/blog/the-hardest-part-of-crypto-trading-isn-t-finding-a-trade)
 - [What Is a TWAP Order? Crypto Orders Explained India](/blog/what-is-a-twap-order-in-crypto-india-guide/)
 - [What Is a VWAP Order? Volume-Weighted Price Explained](/blog/what-is-a-vwap-order-in-crypto-india-guide/)
+- [What Is a Bid-Ask Spread? The Hidden Cost in Every Trade](/blog/what-is-a-bid-ask-spread-india-guide/)
+- [What Is a Crypto Trading Bot? Automated Trading Risks India](/blog/what-is-a-crypto-trading-bot-india-guide/)
+- [What Is a Moving Average in Crypto? A Beginner's Guide](/blog/what-is-a-moving-average-in-crypto-india-guide/)

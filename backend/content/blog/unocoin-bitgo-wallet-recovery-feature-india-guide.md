@@ -112,3 +112,5 @@ On Friday 13 November 2026, Unocoin said BitGo froze its enterprise account on 6
 - [Unocoin Security Breach: Services Suspended in India](/blog/unocoin-security-breach-services-suspended-india-guide) — the incident itself: what happened on 6 and 9 November, the server rebuild, and what was known on 12 November.
 - [South Korea Lets Exchanges Freeze Funds on Hack Fears](/blog/south-korea-fsc-freeze-withdrawals-suspicion-india-guide) — the other side of the freeze question: South Korea's decision to let exchanges block withdrawals on suspicion alone, and why India has no equivalent rule.
 - [CERT-In: CRAFTY FALCON AI Attacks Target India Crypto](/blog/cert-in-crafty-falcon-ai-crypto-warning-india-guide) — India's cybersecurity agency warning about AI-assisted attacks on crypto exchanges, issued on 5 November.
+- [What is a Crypto Seed Phrase? Backup & Recovery Explained](/blog/what-is-a-crypto-seed-phrase-backup-recovery-explained/)
+- [What Is a Social Recovery Wallet? A Beginner's Guide](/blog/what-is-a-social-recovery-wallet-india-guide/)

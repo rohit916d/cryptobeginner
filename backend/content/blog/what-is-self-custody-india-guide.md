@@ -116,3 +116,6 @@ If you found this guide useful, these related guides will help you go deeper:
 - [Bitcoin UTXO Consolidation Hits Record 175,000 BTC](/blog/bitcoin-utxo-consolidation-record-india-guide/)
 - [Crypto Recovery Services: Legit Help or Another Scam?](/blog/crypto-recovery-services-india-guide/)
 - [What Is a Block Reward? How Miners & Validators Get Paid](/blog/what-is-a-block-reward-india-guide/)
+- [Bitcoin Address Types: Legacy, SegWit, Taproot Guide](/blog/bitcoin-address-types-legacy-segwit-taproot-guide/)
+- [Bitcoin-Backed Loans in India: How Unocoin's Pledge Works](/blog/bitcoin-backed-loans-india-guide/)
+- [Bitcoin's Eighth Straight Weekly Loss: India Guide](/blog/bitcoin-eighth-straight-weekly-loss-india-guide/)

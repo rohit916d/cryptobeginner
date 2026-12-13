@@ -128,3 +128,4 @@ The practical lesson is the same one this site has repeated through every securi
 - [What is a Crypto Hot Wallet vs Cold Wallet?](/blog/what-is-a-crypto-hot-wallet-vs-cold-wallet)
 - [What Is the SAFU Fund? Binance Safety Net Explained](/blog/what-is-safu-fund-binance-safety-net-india-guide)
 - [How to Store Crypto Safely: The Complete Safety Playbook for Indians](/blog/how-to-store-crypto-safely-india-beginners-guide)
+- [What Is the Lightning Network? Faster Bitcoin Payments](/blog/what-is-the-lightning-network-india-guide/)

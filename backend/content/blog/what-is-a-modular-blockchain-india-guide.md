@@ -135,3 +135,9 @@ Neither design is universally better — they make different trade-offs. Modular
 ### Do modular blockchains change how I buy crypto in India?
 
 Not directly. You still buy crypto on a FIU-IND registered Indian exchange using UPI or a bank transfer, and India's 30% tax on crypto gains plus 1% TDS still apply the same way. Modular design mainly affects the fees and speed you experience when you move tokens between networks, and it changes how you check whether a project is genuine — which is why the safety checklist in this guide matters.
+
+## Keep Learning
+
+- [What is Crypto Hashing? The Math Behind Blockchain](/blog/what-is-crypto-hashing-the-math-behind-blockchain/)
+- [What Is Sharding? How Blockchains Split to Scale Faster](/blog/what-is-sharding-blockchain-scaling-explained/)
+- [What Is the Blockchain Trilemma? A Beginner's Guide](/blog/what-is-the-blockchain-trilemma-india-guide/)

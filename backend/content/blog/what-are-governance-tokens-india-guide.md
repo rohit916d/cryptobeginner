@@ -129,3 +129,6 @@ If you found this guide useful, these related guides will help you go deeper:
 - [What Is Impermanent Loss? Liquidity Risk Explained](https://cryptobeginner.in/blog/what-is-impermanent-loss-india-guide)
 - [What Is a Crypto Snapshot? Airdrop Snapshots Explained](/blog/what-is-a-crypto-snapshot-india-guide/)
 - [What is Crypto Dominance? A Beginner's Guide](/blog/what-is-crypto-dominance-a-beginner-s-guide/)
+- [What Is a Crypto Whale? How Large Holders Move Markets](/blog/what-is-a-crypto-whale-india-guide/)
+- [What Is a Governance Attack? Crypto Voting Hijack Explained](/blog/what-is-a-governance-attack-india-guide/)
+- [What Is an Atomic Swap? Cross-Chain Trades Explained](/blog/what-is-an-atomic-swap-india-guide/)

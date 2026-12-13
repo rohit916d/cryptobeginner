@@ -162,3 +162,8 @@ Not really. VWAP is designed for a single trading day and resets at the start of
 VWAP is a simple idea with a fancy name: the average price of the day, weighted by how much actually traded at each price. As a benchmark, it is genuinely useful — especially for large traders who need to judge whether they bought or sold at a fair price. As a chart line, it gives beginners a quick sense of where the day's real business happened. But it is not a signal, not a prediction, and not a strategy. It resets every day, lags in fast markets, and says nothing about fees, taxes or the future.
 
 For Indian beginners, the sensible way to use VWAP is as a learning tool: switch it on, watch how it behaves, and notice its limits for yourself. Combine that understanding with the basics that actually protect you — a FIU-IND-registered exchange, a small position size you can afford, careful records for tax filing, and a healthy suspicion of anyone selling a "guaranteed" VWAP system. The market's average price is interesting information. It is never a promise.
+
+## Keep Learning
+
+- [What Is a TWAP Order? Crypto Orders Explained India](/blog/what-is-a-twap-order-in-crypto-india-guide/)
+- [What Is an OCO Order? One-Cancels-the-Other Explained](/blog/what-is-an-oco-order-india-guide/)

@@ -86,3 +86,5 @@ Run the five-minute peg check on any stablecoin you already hold — before a cr
 - [What Is Airdrop Farming? Free Tokens and the Risks](/blog/what-is-airdrop-farming-india-guide/) — explains what airdrop farming is and why it matters
 - [Why USDT Costs More in India: The Premium Explained](/blog/usdt-premium-india-guide/) — why USDT trades above the dollar rate in India, and how the gap is measured
 - [What Is a Stablecoin Run? Redemption Panic Explained](/blog/what-is-a-stablecoin-run-india-guide/)
+- [What Is a Flash Loan? DeFi Borrowing Explained Simply](/blog/what-is-a-flash-loan-india-guide/)
+- [What is Crypto Arbitrage? A Beginner's Guide](/blog/what-is-crypto-arbitrage-a-beginner-s-guide/)

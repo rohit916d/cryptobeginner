@@ -124,3 +124,4 @@ Your next step is simple: open a spreadsheet today, list every crypto transactio
 - [Crypto Portfolio for Beginners: How to Think About It](/blog/crypto-portfolio-for-beginners-how-much-to-invest/) — a beginner-friendly guide to crypto portfolio for beginners
 - [How to Exit Crypto in India: Sell Safely & Withdraw INR](/blog/how-to-exit-crypto-in-india-sell-safely-withdraw-inr/) — shows you how to exit crypto in india, step by step
 - [How to Create a Crypto Trading Plan (Even as a Beginner)](/blog/how-to-create-a-crypto-trading-plan-beginners-guide/) — shows you how to create a crypto trading plan (even as a beginner), step by step
+- [Crypto Portfolio Rebalancing Explained for Indians](/blog/crypto-portfolio-rebalancing-explained-india/)

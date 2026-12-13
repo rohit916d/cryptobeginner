@@ -116,3 +116,4 @@ If you found this guide useful, these related guides will help you go deeper:
 - [What Is Self-Custody? Taking Crypto Off Exchanges Safely](https://cryptobeginner.in/blog/what-is-self-custody-india-guide)
 - [How to Store Crypto Safely: The Complete Safety Playbook for Indians](https://cryptobeginner.in/blog/how-to-store-crypto-safely-india-beginners-guide)
 - [What is a Crypto Seed Phrase? A Beginner's Guide](https://cryptobeginner.in/blog/what-is-a-crypto-seed-phrase-a-beginner-s-guide)
+- [What is Crypto Satoshis? Small Bitcoin Units Explained](/blog/what-is-crypto-satoshis-small-bitcoin-units-explained/)

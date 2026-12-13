@@ -120,3 +120,6 @@ If you found this guide useful, these related guides will help you go deeper:
 - [What Is Web3? The Internet's Next Chapter Explained Simply](https://cryptobeginner.in/blog/what-is-web3-internets-next-chapter-explained)
 - [Layer 2 Networks Explained: Faster, Cheaper Crypto](https://cryptobeginner.in/blog/layer-2-networks-explained-india-guide)
 - [What Is a Nonce in Crypto? A Beginner's Guide for India](/blog/what-is-a-nonce-in-crypto-india-guide/)
+- [Bitcoin Mining Difficulty Falls 9.13%: India Guide](/blog/bitcoin-mining-difficulty-falls-9-percent-india-guide/)
+- [What Is a Sybil Attack? Fake Identities Explained in Crypto](/blog/what-is-a-sybil-attack-india-guide/)
+- [What is Gas Fee in Crypto? Fees Explained Simply](/blog/what-is-gas-fee-in-crypto-fees-explained-simply/)

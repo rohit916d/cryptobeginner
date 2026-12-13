@@ -142,3 +142,7 @@ No. If you buy and hold crypto on an Indian exchange, the exchange runs the node
 A light client is how crypto stays usable on the device in your pocket. Instead of downloading hundreds of gigabytes, it checks block headers and Merkle proofs — a few kilobytes of maths that confirm a payment really is recorded on the chain. It is not as independent as a full node, and it cannot protect you from typing the wrong address or downloading a fake wallet, but for everyday use it is the technology that makes self-custody practical.
 
 The next time your wallet shows a balance in seconds, you will know what happened behind that screen: headers checked, a proof verified, and a payment confirmed without downloading the whole blockchain. Keep the small habits — official apps, test transfers, waiting for confirmations, and good records — and the light client does the rest.
+
+## Keep Learning
+
+- [What Is a Merkle Tree? Blockchain Data Explained Simply](/blog/what-is-a-merkle-tree-india-guide/)

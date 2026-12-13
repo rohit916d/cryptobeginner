@@ -122,3 +122,5 @@ For an Indian investor, the Russian story is not a signal to buy or sell anythin
 - [Crypto Cards in India: RBI and FIU Scrutiny Explained](/blog/crypto-cards-india-rbi-scrutiny-guide)
 - [Why Indians Pay a Premium for USDT: The Full Explainer](/blog/usdt-premium-india-guide)
 - [Crypto Tax in India: 30% Tax and 1% TDS Explained](/blog/crypto-tax-india-30-percent-1-percent-tds)
+- [What Is a Crypto Whitelist? Early Access and Risks](/blog/what-is-a-crypto-whitelist-india-guide/)
+- [What Is Crypto Market Cap? Why Price Alone Misleads](/blog/what-is-crypto-market-cap-india-guide/)

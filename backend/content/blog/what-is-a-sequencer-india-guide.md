@@ -146,3 +146,7 @@ Before you use a rollup you have not used before, a short check can save you tro
 A sequencer is the part of a rollup that puts your transaction in line. It is the reason rollups are fast, and it is also the reason rollups still carry centralisation risk. A single sequencer can go down, can censor, and can in principle reorder transactions for its own benefit — and the main chain behind it is what keeps those risks bounded.
 
 You do not need to become an expert in sequencer design to use Layer 2 networks safely. But knowing that a sequencer exists, what it does, and what happens when it stops will help you read the news about rollups with clearer eyes, recognise sequencer scams instantly, and stay calm when a chain pauses. The next time a rollup feels instant, you will know whose queue you just joined — and why the order you were given matters.
+
+## Keep Learning
+
+- [What Is a ZK-Rollup? Zero-Knowledge Scaling Explained](/blog/what-is-a-zk-rollup-india-guide/)

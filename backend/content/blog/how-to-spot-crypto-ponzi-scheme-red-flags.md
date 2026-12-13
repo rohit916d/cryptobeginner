@@ -145,3 +145,6 @@ If you found this guide useful, these related guides will help you go deeper:
 - [Fake Crypto Apps & Telegram Scams: How Indians Stay Safe](https://cryptobeginner.in/blog/fake-crypto-apps-telegram-scams-india-guide)
 - [What Is a Rug Pull? Red Flags Every Beginner Must Know](https://cryptobeginner.in/blog/what-is-a-rug-pull-red-flags-india-guide)
 - [Are Crypto Faucets Legit? How Indians Can Tell Real vs Scam](https://cryptobeginner.in/blog/are-crypto-faucets-legit-real-vs-scam)
+- [What Is a Pump and Dump Scheme? Beginner Guide India](/blog/what-is-a-pump-and-dump-scheme-india-guide/)
+- [What is Crypto Arbitrage? A Beginner's Guide](/blog/what-is-crypto-arbitrage-a-beginner-s-guide/)
+- [What Is Learn-and-Earn Crypto? A Beginner's Guide India](/blog/what-is-learn-and-earn-crypto-india-guide/)

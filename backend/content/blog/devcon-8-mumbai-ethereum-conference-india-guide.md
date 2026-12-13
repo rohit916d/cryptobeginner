@@ -110,6 +110,7 @@ Nobody can say, and this guide makes no prediction. Most Devcon sessions discuss
 - [Ethereum Explained: More Than Just a Cryptocurrency](/blog/ethereum-explained-beyond-cryptocurrency-india-guide)
 - [What Is a Smart Contract? DeFi Code Explained Simply](/blog/what-is-a-smart-contract-defi-explained-india-guide)
 - [What is Crypto Staking? Earning Rewards Explained](/blog/what-is-crypto-staking-earning-rewards-explained)
+- [What Is a Mainnet? When a Crypto Project Goes Live](/blog/what-is-a-mainnet-india-guide/)
 
 ## The Bottom Line
 

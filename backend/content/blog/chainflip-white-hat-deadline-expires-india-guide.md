@@ -105,3 +105,4 @@ For the protocol's liquidity providers, the questions that matter now are the on
 - [Chainflip Vault Drain: $12M Stolen in Cross-Chain Hack — India Guide](/blog/chainflip-hack-vault-drain-india-guide) — the original 21 November incident, the stolen amounts, and the white-hat offer while its deadline was still open.
 - [THORChain Halts Swaps After 10 ETH Refund Bug — India Guide](/blog/thorchain-halts-swaps-10-eth-bug-india-guide) — how a one-block reorganisation froze a cross-chain protocol, and what a halt means for users waiting on swaps.
 - [How Stolen Crypto Is Traced: Chainalysis, Arkham and the Binance Trail — India Guide](/blog/how-stolen-crypto-traced-india-guide) — how investigators follow stolen funds across chains, and why tracing is not the same as recovery.
+- [What Is a Nonce in Crypto? A Beginner's Guide for India](/blog/what-is-a-nonce-in-crypto-india-guide/)

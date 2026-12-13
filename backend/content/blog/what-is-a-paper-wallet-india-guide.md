@@ -109,3 +109,4 @@ Paper wallets were an honest early answer to a real problem, and they deserve re
 - [What Is a Social Recovery Wallet? A Beginner's Guide](/blog/what-is-a-social-recovery-wallet-india-guide/) — explains what a social recovery wallet is and why it matters
 - [What Is a Watch-Only Wallet? Track Crypto Without Risk](/blog/what-is-a-watch-only-wallet-india-guide/) — explains what a watch-only wallet is and why it matters
 - [What Is a Multisig Wallet? Shared Security Explained](/blog/what-is-a-multisig-wallet-india-guide/) — explains what a multisig wallet is and why it matters
+- [What Is a Crypto Bounty Program? A Beginner's Guide](/blog/what-is-a-crypto-bounty-program-india-guide/)

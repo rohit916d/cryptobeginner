@@ -117,3 +117,5 @@ If you found this guide useful, these related guides will help you go deeper:
 - [Ethereum Explained: More Than Just a Cryptocurrency](https://cryptobeginner.in/blog/ethereum-explained-beyond-cryptocurrency-india-guide)
 - [What Is a Node in Crypto? Validators Explained Simply](https://cryptobeginner.in/blog/what-is-a-node-validators-india-guide)
 - [What Is a Smart Contract? DeFi Code Explained Simply](https://cryptobeginner.in/blog/what-is-a-smart-contract-defi-explained-india-guide)
+- [What Is a Modular Blockchain? Layers Explained Simply](/blog/what-is-a-modular-blockchain-india-guide/)
+- [What Is Sharding? How Blockchains Split to Scale Faster](/blog/what-is-sharding-blockchain-scaling-explained/)

@@ -162,3 +162,6 @@ A block explorer turns crypto from a mystery into something you can inspect your
 
 Your next step: pick a token you have heard of, open its contract page, and check its holders and verification status. The skill costs nothing to practise, and it is one of the most practical habits a crypto beginner in India can build.
 - [What Is Block Time? How Fast Crypto Transactions Confirm](/blog/what-is-block-time-india-guide/)
+- [How to Verify a Token Contract Address Before Buying](/blog/how-to-verify-token-contract-address-india-guide/)
+- [What is a Crypto Block Explorer? A Beginner's Guide](/blog/what-is-a-crypto-block-explorer-a-beginner-s-guide/)
+- [What Is a Genesis Block? Blockchain's First Block Explained](/blog/what-is-a-genesis-block-india-guide/)

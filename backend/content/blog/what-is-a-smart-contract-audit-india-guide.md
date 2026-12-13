@@ -120,3 +120,4 @@ For an Indian beginner, the habit that matters is simple: before you use a new p
 - [How to Verify a Token Contract Address Before Buying](/blog/how-to-verify-token-contract-address-india-guide/) — shows you how to verify a token contract address before buying, step by step
 - [What Is a Smart Contract? DeFi Code Explained Simply](/blog/what-is-a-smart-contract-defi-explained-india-guide/) — explains what a smart contract is and why it matters
 - [How to Use a Crypto Faucet Safely: Step-by-Step Guide](/blog/how-to-use-crypto-faucet-safely-india-guide/) — shows you how to use a crypto faucet safely, step by step
+- [What Is a Crypto Bounty Program? A Beginner's Guide](/blog/what-is-a-crypto-bounty-program-india-guide/)

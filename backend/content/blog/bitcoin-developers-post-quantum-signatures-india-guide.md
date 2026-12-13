@@ -106,5 +106,8 @@ None of that tells you what any token will do next, and no article should preten
 - [Solana's Post-Quantum Plan: Mainnet by March 2027](/blog/solana-post-quantum-plan-march-2027-india-guide) — the dated mainnet target, the Quantumglow consensus upgrade and the recovery-key programme, plus Ethereum's parallel end-2027 plan.
 - [What Is a Mainnet? When a Crypto Project Goes Live](/blog/what-is-a-mainnet-india-guide/)
 - [What Is a Merkle Tree? Blockchain Data Explained Simply](/blog/what-is-a-merkle-tree-india-guide/)
+- [Bitcoin Security Consortium Backs Post-Quantum Plan](/blog/bitcoin-security-consortium-post-quantum-india-guide/)
+- [Ethereum Post-Quantum Devnet Targets 65,536 Validators](/blog/ethereum-pq-devnet-2-post-quantum-india-guide/)
+- [What Is a Crypto Oracle? How Blockchains Get Real Data](/blog/what-is-a-crypto-oracle-india-guide/)
 
 Nine developers, signing as individuals, have told the world that post-quantum signatures are now their top priority — and given themselves until the end of January 2027 to show their work. For Indian holders, nothing needs to move, nothing needs to change, and the only action the week demands is the one that never changes: keep your seed phrase offline, ignore anyone who tells you to move your crypto, and let the engineers do the work.

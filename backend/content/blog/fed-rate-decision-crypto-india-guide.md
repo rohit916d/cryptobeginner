@@ -120,3 +120,5 @@ For Indian beginners, the most useful takeaway is not a prediction but a framewo
 - [Why Crypto Prices Swing So Much: A Beginner's Volatility Guide](/blog/why-crypto-prices-swing-so-much-volatility-guide)
 - [What Is a Crypto ETF? What Indian Beginners Must Know](/blog/what-is-a-crypto-etf-india-guide)
 - [What Is a Funding Rate? Crypto Perpetual Costs Explained](/blog/what-is-a-funding-rate-india-guide/)
+- [What Is Move-to-Earn Crypto? Walking for Tokens Guide](/blog/what-is-move-to-earn-crypto-india-guide/)
+- [Why Everyone Should Learn the Basics of Crypto](/blog/why-everyone-should-learn-crypto/)

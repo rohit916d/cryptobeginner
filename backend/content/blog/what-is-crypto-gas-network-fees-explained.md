@@ -155,3 +155,6 @@ If you found this guide useful, these related guides will help you go deeper:
 - [What Is a Node in Crypto? Validators Explained Simply](https://cryptobeginner.in/blog/what-is-a-node-validators-india-guide)
 - [Layer 2 Networks Explained: Faster, Cheaper Crypto](https://cryptobeginner.in/blog/layer-2-networks-explained-india-guide)
 - [What Is a Mainnet? When a Crypto Project Goes Live](/blog/what-is-a-mainnet-india-guide/)
+- [What Is a Gas Token? Paying Fees With Tokens Explained](/blog/what-is-a-gas-token-india-guide/)
+- [What Is an NFT Marketplace? A Beginner's Guide India](/blog/what-is-an-nft-marketplace-india-guide/)
+- [What Is Decentralised Identity (DID)? A Beginner's Guide](/blog/what-is-decentralised-identity-did-india-guide/)

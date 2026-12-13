@@ -92,3 +92,5 @@ If you remember one thing from this guide, make it this: in leveraged markets, p
 - [Crypto Liquidation Cascade Explained: How $356 Million Vanished](/blog/crypto-liquidation-cascade-explained-india-guide)
 - [Open Interest Explained for Crypto Beginners](/blog/open-interest-explained-crypto-beginners-india-guide)
 - [Fear and Greed Index Explained for Indian Crypto Users](/blog/fear-and-greed-index-explained-india-guide)
+- [What Is a Moving Average in Crypto? A Beginner's Guide](/blog/what-is-a-moving-average-in-crypto-india-guide/)
+- [What Is Data Availability? Why Blockchains Need It](/blog/what-is-data-availability-india-guide/)

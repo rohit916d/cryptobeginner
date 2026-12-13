@@ -116,3 +116,6 @@ If you found this guide useful, these related guides will help you go deeper:
 - [What Is DeFi? Decentralized Finance Explained Simply](https://cryptobeginner.in/blog/what-is-defi-explained-without-jargon-india-guide)
 - [What Is a DAO? Decentralized Organizations Explained](https://cryptobeginner.in/blog/what-is-a-dao-india-guide)
 - [What Is a Smart Contract? DeFi Code Explained Simply](https://cryptobeginner.in/blog/what-is-a-smart-contract-defi-explained-india-guide)
+- [How to Transfer Crypto Between Exchanges Safely in India](/blog/how-to-transfer-crypto-between-exchanges-india-guide/)
+- [What Is a DEX Aggregator? Best Swap Prices Explained](/blog/what-is-a-dex-aggregator-india-guide/)
+- [What Is an NFT Marketplace? A Beginner's Guide India](/blog/what-is-an-nft-marketplace-india-guide/)

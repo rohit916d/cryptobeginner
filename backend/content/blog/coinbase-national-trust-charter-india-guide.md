@@ -110,3 +110,4 @@ For Indian readers, the lesson is about the shape of regulation, not about a new
 - [What Is a Crypto Custodian? How Exchanges Store Your Crypto](/blog/what-is-a-crypto-custodian-india-guide)
 - [How to Check If a Crypto Exchange Is FIU-IND Registered in India](/blog/how-to-check-if-exchange-is-fiu-registered-india-guide)
 - [US Senate Crypto Investigation: What Indian Investors Should Know](/blog/blumenthal-crypto-investigation-jan-4-deadline-india-guide)
+- [What Is a Light Client? A Beginner's Guide for India](/blog/what-is-a-light-client-india-guide/)

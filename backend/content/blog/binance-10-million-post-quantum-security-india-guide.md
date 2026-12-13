@@ -137,3 +137,4 @@ No — not according to the agencies and companies involved. The US National Sec
 - [Post-Quantum Crypto Alert: What Indian Users Must Know](/blog/post-quantum-crypto-warning-india-guide)
 - [Bitcoin Core Developers Prioritise Post-Quantum Signatures](/blog/bitcoin-developers-post-quantum-signatures-india-guide)
 - [River Moves $1.4B Bitcoin to New Custody: India Guide](/blog/river-1-4-billion-bitcoin-custody-migration-india-guide)
+- [Bitcoin Security Consortium Backs Post-Quantum Plan](/blog/bitcoin-security-consortium-post-quantum-india-guide/)

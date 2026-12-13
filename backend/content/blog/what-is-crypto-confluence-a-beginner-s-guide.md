@@ -113,3 +113,4 @@ If you found this guide useful, these related guides will help you go deeper:
 - [What is Crypto Paper Trading? A Risk-Free Guide](https://cryptobeginner.in/blog/what-is-crypto-paper-trading-a-risk-free-guide)
 - [What is Crypto Order Book? The Trading Ledger Explained](https://cryptobeginner.in/blog/what-is-crypto-order-book-the-trading-ledger-explained)
 - [What is Crypto P2P Trading? A Beginner's Guide](https://cryptobeginner.in/blog/what-is-crypto-p2p-trading-a-beginner-s-guide)
+- [What Is RSI in Crypto? Relative Strength Index Guide](/blog/what-is-rsi-in-crypto-india-guide/)

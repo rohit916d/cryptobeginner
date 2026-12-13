@@ -132,3 +132,7 @@ A TWAP order is a simple, honest tool: it breaks a big trade into small, evenly 
 It will not make you a better trader, it will not predict prices, and it will not protect you from a falling market. What it does is give you control over one specific cost — the price impact of your own size. For most Indian beginners, understanding TWAP is more valuable than using it. Once you know how it works, you will recognise when a large order needs patience, when a simple order is enough, and when a stranger selling a "TWAP bot" is selling you a scam.
 
 Start with the basics: small orders, deep pairs, limit orders when price matters, and records for every trade. Add advanced tools like TWAP only when your order size genuinely demands them — and only on a registered exchange you already trust.
+
+## Keep Learning
+
+- [What Is a VWAP Order? Volume-Weighted Price Explained](/blog/what-is-a-vwap-order-in-crypto-india-guide/)

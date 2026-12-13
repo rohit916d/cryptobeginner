@@ -128,3 +128,7 @@ Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here
 The genesis block is the first block of a blockchain — block zero, with no parent, written by the chain's creators before anyone else could join. Bitcoin's genesis block, created on 3 January 2009 with a newspaper headline about bank bailouts inside it, is the most famous example, but every blockchain has one.
 
 You do not need to memorise the technical details. Remember the idea: a blockchain starts with one fixed block, and every block after it points back to that beginning. That is what gives the chain its order, its history, and its resistance to being quietly rewritten. The next time you hear about a new chain launching, you will know exactly where it starts — and what to check before you believe anything about it.
+
+## Keep Learning
+
+- [What Is Block Time? How Fast Crypto Transactions Confirm](/blog/what-is-block-time-india-guide/)

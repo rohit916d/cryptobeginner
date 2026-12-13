@@ -155,3 +155,9 @@ Crypto futures are contracts that let you bet on where crypto prices will go —
 Understanding futures is genuinely useful knowledge — it helps you read market news, understand what "liquidations" headlines mean, and recognise why experienced traders keep warning beginners away. Just keep that knowledge theoretical until you have deep experience, strict risk rules, and money you are fully prepared to lose.
 
 **Next steps:** If this is your first encounter with derivatives, go back to the basics first — learn how [spot trading and order types](/blog/market-order-vs-limit-order-india-guide) work, understand [why leverage is dangerous for beginners](/blog/crypto-leverage-explained-why-beginners-should-avoid-it), and build your foundation with [Bitcoin and Ethereum guides](/blog/how-to-buy-your-first-bitcoin-in-india) before even thinking about contracts.
+
+## Keep Learning
+
+- [What Is Data Availability? Why Blockchains Need It](/blog/what-is-data-availability-india-guide/)
+- [What Is the Metaverse? Virtual Worlds Guide for India](/blog/what-is-the-metaverse-virtual-worlds-india-guide/)
+- [What Is Total Value Locked (TVL)? A DeFi Guide for Beginners](/blog/what-is-total-value-locked-tvl-india-guide/)

@@ -122,3 +122,6 @@ A market order trades price certainty for speed; a limit order trades speed for 
 - [What Is Crypto Slippage? A Beginner's Guide](https://cryptobeginner.in/blog/what-is-crypto-slippage-a-beginner-s-guide)
 - [Crypto Exchange Fees Explained: How Exchanges Earn Money](https://cryptobeginner.in/blog/crypto-exchange-fees-explained-india)
 - [How to Create a Crypto Trading Plan (Even as a Beginner)](https://cryptobeginner.in/blog/how-to-create-a-crypto-trading-plan-beginners-guide)
+- [What Is a Crypto Market Maker? Liquidity Explained](/blog/what-is-a-crypto-market-maker-india-guide/)
+- [What Is a TWAP Order? Crypto Orders Explained India](/blog/what-is-a-twap-order-in-crypto-india-guide/)
+- [What Is a VWAP Order? Volume-Weighted Price Explained](/blog/what-is-a-vwap-order-in-crypto-india-guide/)

@@ -106,3 +106,4 @@ But it is a tool, not a safety net: the same risks as any DeFi interaction — c
 - [What Is a DEX? Decentralized Exchanges Explained Simply](/blog/what-is-a-dex-decentralized-exchanges-india-guide/) — explains what a dex is and why it matters
 - [What is Crypto Staking? Earning Rewards Explained](/blog/what-is-crypto-staking-earning-rewards-explained/) — explains what crypto staking is and why it matters
 - [What Is a Smart Contract? DeFi Code Explained Simply](/blog/what-is-a-smart-contract-defi-explained-india-guide/) — explains what a smart contract is and why it matters
+- [What Is a Yield Aggregator? Auto-Compounding DeFi Explained](/blog/what-is-a-yield-aggregator-india-guide/)

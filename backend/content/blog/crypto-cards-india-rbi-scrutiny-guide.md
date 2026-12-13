@@ -151,6 +151,8 @@ Spending crypto is generally treated as disposing of it, which can trigger tax o
 - [ED Crypto Searches and FEMA: What Indian Users Should Know](/blog/ed-crypto-searches-fema-india-guide)
 - [Crypto Tax in India: The 30% Rule and 1% TDS Explained](/blog/crypto-tax-india-30-percent-1-percent-tds)
 - [NRI Crypto Rules: Indian Accounts, Tax, and FEMA Explained](/blog/nri-crypto-rules-india-accounts-tax-fema-guide)
+- [What Is Decentralised Identity (DID)? A Beginner's Guide](/blog/what-is-decentralised-identity-did-india-guide/)
+- [What Is the Metaverse? Virtual Worlds Guide for India](/blog/what-is-the-metaverse-virtual-worlds-india-guide/)
 
 ## The Bottom Line
 

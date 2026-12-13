@@ -93,3 +93,4 @@ On 13 November 2026, the US House Oversight Committee released a memorandum conc
 - [US Midterm Results 2026: What They Mean for Crypto in India](/blog/us-midterm-results-crypto-india-guide) — where prediction markets first appeared on this site: the odds that called the election, and what the results mean for the CLARITY Act.
 - [ED Searches CoinDCX and Delta Exchange: FEMA Explained](/blog/ed-coindcx-delta-exchange-fema-searches-india-guide) — the Indian rules that matter here: why sending money abroad for offshore trading can breach foreign exchange law.
 - [Across Domain Hijack: $350K Stolen in Phishing Attack](/blog/across-protocol-domain-hijack-india-guide) — the same trust problem from a different angle: how attackers compromise something users trust instead of attacking users directly.
+- [What Is a Prediction Market? Beginner's Guide India](/blog/what-is-a-prediction-market-india-guide/)

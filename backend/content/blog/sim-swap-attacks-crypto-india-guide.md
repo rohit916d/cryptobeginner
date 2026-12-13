@@ -126,3 +126,4 @@ A SIM swap attack is really an identity attack on your phone number, and in Indi
 - [Fake Crypto Apps & Telegram Scams: How Indians Stay Safe](https://cryptobeginner.in/blog/fake-crypto-apps-telegram-scams-india-guide)
 - [How to Store Crypto Safely: The Complete Safety Playbook for Indians](https://cryptobeginner.in/blog/how-to-store-crypto-safely-india-beginners-guide)
 - [What Is a Multisig Wallet? Shared Security Explained](https://cryptobeginner.in/blog/what-is-a-multisig-wallet-india-guide)
+- [What Is an Atomic Swap? Cross-Chain Trades Explained](/blog/what-is-an-atomic-swap-india-guide/)

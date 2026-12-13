@@ -95,3 +95,4 @@ A careful first setup takes under an hour: buy officially, verify the device, se
 - [What Is a Watch-Only Wallet? Track Crypto Without Risk](/blog/what-is-a-watch-only-wallet-india-guide/) — explains what a watch-only wallet is and why it matters
 - [How to Buy Your First Bitcoin in India: A Step-by-Step Guide](/blog/how-to-buy-your-first-bitcoin-in-india/) — the step-by-step buying guide that comes before setting up cold storage
 - [How to Store Crypto Safely: The Complete Safety Playbook for Indians](/blog/how-to-store-crypto-safely-india-beginners-guide/) — the 3-bucket storage system this cold wallet fits into
+- [What Is a Social Recovery Wallet? A Beginner's Guide](/blog/what-is-a-social-recovery-wallet-india-guide/)

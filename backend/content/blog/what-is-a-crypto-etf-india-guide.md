@@ -116,3 +116,6 @@ If you found this guide useful, these related guides will help you go deeper:
 - [Crypto Adoption in India: Statistics & Key Facts 2026](/blog/crypto-adoption-in-india-statistics-facts/)
 - [Crypto Risk Management for Beginners: A Simple Guide](/blog/crypto-risk-management-beginners-india-guide/)
 - [How to Keep a Crypto Trading Journal in India: A Guide](/blog/how-to-keep-a-crypto-trading-journal-in-india-guide/)
+- [Bitcoin Hashrate Hijacking: How Miners' Work Gets Stolen](/blog/bitcoin-hashrate-hijacking-bgp-stratum-india-guide/)
+- [Bitcoin Treasury Firms Sell BTC to Repay Loans in Crash](/blog/bitcoin-treasury-firms-sell-btc-repay-loans-india-guide/)
+- [Bitcoin UTXO Consolidation Hits Record 175,000 BTC](/blog/bitcoin-utxo-consolidation-record-india-guide/)

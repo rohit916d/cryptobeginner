@@ -155,3 +155,6 @@ If you found this guide useful, these related guides will help you go deeper:
 - [Crypto Portfolio Rebalancing Explained for Indians](/blog/crypto-portfolio-rebalancing-explained-india/)
 - [How to Keep a Crypto Trading Journal in India: A Guide](/blog/how-to-keep-a-crypto-trading-journal-in-india-guide/)
 - [What Is a Crypto Trading Bot? Automated Trading Risks India](/blog/what-is-a-crypto-trading-bot-india-guide/)
+- [Crypto Risk Management for Beginners: A Simple Guide](/blog/crypto-risk-management-beginners-india-guide/)
+- [What Is a Dead Coin? Failed Crypto Projects Explained](/blog/what-is-a-dead-coin-india-guide/)
+- [What Is an OCO Order? One-Cancels-the-Other Explained](/blog/what-is-an-oco-order-india-guide/)

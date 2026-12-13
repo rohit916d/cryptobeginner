@@ -185,3 +185,6 @@ If you found this guide useful, these related guides will help you go deeper:
 - [Bitcoin Hashrate Hijacking: How Miners' Work Gets Stolen](/blog/bitcoin-hashrate-hijacking-bgp-stratum-india-guide/)
 - [Bitcoin UTXO Consolidation Hits Record 175,000 BTC](/blog/bitcoin-utxo-consolidation-record-india-guide/)
 - [Crypto Exchange Licensing Ranking: Crypto.com Leads](/blog/crypto-exchange-licensing-ranking-india-guide/)
+- [Bitcoin Capitulation in India: Realized Losses at Cycle Lows](/blog/bitcoin-capitulation-realized-losses-glassnode-india-guide/)
+- [Bitcoin's Eighth Straight Weekly Loss: India Guide](/blog/bitcoin-eighth-straight-weekly-loss-india-guide/)
+- [Bitcoin Losses Hit FTX-Era High: What It Means in India](/blog/bitcoin-losses-ftx-era-high-glassnode-india-guide/)

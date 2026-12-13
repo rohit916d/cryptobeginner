@@ -107,3 +107,6 @@ If you found this guide useful, these related guides will help you go deeper:
 - [What Is Web3? The Internet's Next Chapter Explained Simply](https://cryptobeginner.in/blog/what-is-web3-internets-next-chapter-explained)
 - [What Is a Crypto Bounty Program? A Beginner's Guide](/blog/what-is-a-crypto-bounty-program-india-guide/)
 - [What Is a Yield Aggregator? Auto-Compounding DeFi Explained](/blog/what-is-a-yield-aggregator-india-guide/)
+- [How to Verify a Token Contract Address Before Buying](/blog/how-to-verify-token-contract-address-india-guide/)
+- [What Is a Crypto OTC Desk? Large Trades Explained India](/blog/what-is-a-crypto-otc-desk-india-guide/)
+- [What Is a Smart Contract Audit? How Projects Get Checked](/blog/what-is-a-smart-contract-audit-india-guide/)

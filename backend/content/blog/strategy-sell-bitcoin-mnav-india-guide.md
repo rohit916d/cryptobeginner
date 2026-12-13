@@ -125,3 +125,4 @@ Indian residents can buy US-listed shares such as Strategy through global invest
 - [MSCI Drops Strategy (MSTR): What It Means for Bitcoin](/blog/msci-removes-strategy-mstr-index-india-guide)
 - [Bitcoin-Backed Loan Margin Calls Hit After $42,000 Crash](/blog/bitcoin-backed-loan-margin-calls-india-guide)
 - [Bitcoin Crashes to $42,000: What It Means for India](/blog/bitcoin-crashes-to-42000-india-guide)
+- [Bitcoin Treasury Firms Sell BTC to Repay Loans in Crash](/blog/bitcoin-treasury-firms-sell-btc-repay-loans-india-guide/)

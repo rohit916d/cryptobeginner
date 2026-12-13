@@ -121,3 +121,6 @@ For Indian users, the case is a useful lesson in a rule that is easy to forget: 
 - [Crypto Cards in India: RBI Scrutiny Explained for Beginners](/blog/crypto-cards-india-rbi-scrutiny-guide/)
 - [Crypto Exchange Licensing Ranking: Crypto.com Leads](/blog/crypto-exchange-licensing-ranking-india-guide/)
 - [Crypto Risk Management for Beginners: A Simple Guide](/blog/crypto-risk-management-beginners-india-guide/)
+- [Crypto Options Explained: A Beginner's Guide India](/blog/crypto-options-explained-beginners-india-guide/)
+- [How to Exit Crypto in India: Sell Safely & Withdraw INR](/blog/how-to-exit-crypto-in-india-sell-safely-withdraw-inr/)
+- [How to Read a Crypto Chart (Beginner's Guide)](/blog/how-to-read-a-crypto-chart/)

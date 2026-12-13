@@ -130,3 +130,4 @@ Not directly, and not if you hold Bitcoin with your own money. A forced sale can
 - [Bitcoin-Backed Loan Margin Calls Hit After $42,000 Crash](/blog/bitcoin-backed-loan-margin-calls-india-guide) — the Trump Media $25 million margin call that showed how a Bitcoin-backed loan turns into a forced sale, and the loan-to-value maths behind it.
 - [Will Strategy Sell Its Bitcoin? mNAV Explained for India](/blog/strategy-sell-bitcoin-mnav-india-guide) — why the largest corporate holder's shares trade below the value of its Bitcoin, and why its unpledged treasury does not face the same forced-sale risk.
 - [Metaplanet May Sell 15% of Its Bitcoin: India Guide](/blog/metaplanet-may-sell-15-percent-bitcoin-india-guide) — the Tokyo-listed firm that changed its policy to allow Bitcoin sales, moved 19,041 BTC between wallets, and has still not confirmed a sale.
+- [What Is a Crypto ATM? Are There Crypto ATMs in India?](/blog/what-is-a-crypto-atm-india-guide/)

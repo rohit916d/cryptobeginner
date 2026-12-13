@@ -131,3 +131,4 @@ The defence is unglamorous but effective. Understand what slippage means, respec
 - [What is a Crypto Mempool? The Waiting Room Explained](/blog/what-is-a-crypto-mempool-the-waiting-room-explained/) — where pending transactions sit in public view before they are confirmed
 - [What is Crypto Slippage? A Beginner's Guide](/blog/what-is-crypto-slippage-a-beginner-s-guide/) — why the price you actually get can differ from the price you saw
 - [What Is a DEX? Decentralized Exchanges Explained Simply](/blog/what-is-a-dex-decentralized-exchanges-india-guide/) — how on-chain swaps work, which is exactly where MEV happens
+- [What Is Transaction Finality? Crypto Payments Explained](/blog/what-is-transaction-finality-india-guide/)

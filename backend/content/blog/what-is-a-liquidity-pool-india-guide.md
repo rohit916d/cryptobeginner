@@ -152,3 +152,4 @@ If this guide helped, the natural next reads are our explainers on decentralised
 - [What Is a Smart Contract? DeFi Code Explained Simply](/blog/what-is-a-smart-contract-defi-explained-india-guide/) — explains what a smart contract is and why it matters
 - [What Is a Flash Loan? DeFi Borrowing Explained Simply](/blog/what-is-a-flash-loan-india-guide/) — explains what a flash loan is and why it matters
 - [What Is Airdrop Farming? Free Tokens and the Risks](/blog/what-is-airdrop-farming-india-guide/) — explains what airdrop farming is and why it matters
+- [What is Crypto Liquidity? A Beginner's Guide](/blog/what-is-crypto-liquidity-a-beginner-s-guide/)

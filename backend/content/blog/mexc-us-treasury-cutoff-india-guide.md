@@ -101,3 +101,4 @@ For Indian users, the order does not change the law — but it is a reminder of 
 - [ED Searches at CoinDCX and Delta Exchange: FEMA Explained](/blog/ed-coindcx-delta-exchange-fema-searches-india-guide)
 - [Crypto Cards in India: RBI and FIU Scrutiny Explained](/blog/crypto-cards-india-rbi-scrutiny-guide)
 - [Why Indians Pay a Premium for USDT: The Full Explainer](/blog/usdt-premium-india-guide)
+- [What Is a DAO Treasury? How Crypto Projects Manage Funds](/blog/what-is-a-dao-treasury-india-guide/)

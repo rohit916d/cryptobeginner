@@ -134,3 +134,6 @@ For Indian users, the premium is not a mystery and not a scam. It is a visible, 
 - [What Is a Crypto Snapshot? Airdrop Snapshots Explained](/blog/what-is-a-crypto-snapshot-india-guide/)
 - [What Is a Moving Average in Crypto? A Beginner's Guide](/blog/what-is-a-moving-average-in-crypto-india-guide/)
 - [What Is Move-to-Earn Crypto? Walking for Tokens Guide](/blog/what-is-move-to-earn-crypto-india-guide/)
+- [How to Transfer Crypto Between Exchanges Safely in India](/blog/how-to-transfer-crypto-between-exchanges-india-guide/)
+- [What Is a Crypto Tax Calculator? A Guide for Indians](/blog/what-is-a-crypto-tax-calculator-india-guide/)
+- [What is a Crypto Token vs a Coin? The Difference Explained](/blog/what-is-a-crypto-token-vs-a-coin-the-difference-explained/)

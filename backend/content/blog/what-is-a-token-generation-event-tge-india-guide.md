@@ -129,3 +129,5 @@ A token generation event is the day a project's tokens come into existence — a
 - [What Is a Crypto Token Buyback? A Beginner's Guide](/blog/what-is-a-crypto-token-buyback-india-guide/) — explains what a crypto token buyback is and why it matters
 - [Token Unlocks and Vesting Schedules Explained Simply](/blog/token-unlocks-vesting-schedules-india-guide/) — a beginner-friendly guide to token unlocks and vesting schedules explained simply
 - [What Is Tokenomics? How to Read Supply and Distribution](/blog/what-is-tokenomics-supply-distribution-india-guide/) — explains what tokenomics is and why it matters
+- [What Is a Crypto Whitelist? Early Access and Risks](/blog/what-is-a-crypto-whitelist-india-guide/)
+- [What Is a Gas Token? Paying Fees With Tokens Explained](/blog/what-is-a-gas-token-india-guide/)

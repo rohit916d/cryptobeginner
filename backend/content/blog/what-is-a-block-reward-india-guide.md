@@ -143,3 +143,7 @@ A block reward is the payment that keeps a public blockchain alive: new coins pl
 The reward shrinks over time on most chains, fees gradually take over, and the exact schedule is one of the most important facts about any cryptocurrency. For you as a beginner in India, the block reward is not something you need to chase. It is something you need to understand — so that you can read a project's supply honestly, spot fake mining schemes quickly, and know why the network you use keeps running at all.
 
 Next, you could read our guides on [what a hash rate is](/blog/what-is-a-hash-rate-mining-power-explained), [how Bitcoin halving works](/blog/bitcoin-halving-meaning-beginners-india), and [Proof of Work vs Proof of Stake](/blog/proof-of-work-vs-proof-of-stake-india-guide) to build the full picture.
+
+## Keep Learning
+
+- [What Is Block Time? How Fast Crypto Transactions Confirm](/blog/what-is-block-time-india-guide/)

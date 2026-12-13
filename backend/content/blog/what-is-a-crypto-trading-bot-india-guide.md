@@ -148,3 +148,7 @@ A crypto trading bot is a useful tool for one narrow job: carrying out a simple 
 If you are a beginner in India, the sensible order is this: first understand how exchanges, orders and fees work; then, if you want, try a small, simple bot on an FIU-IND registered exchange with trading-only API keys and an amount you can afford to lose. Keep records for tax, watch it closely, and be ready to stop it. And if anyone promises you guaranteed profits from a bot, walk away — that promise is the scam, not the product.
 
 Want to keep learning? Read our guides on market orders vs limit orders, how to spot crypto Ponzi schemes, and how to keep crypto tax records for filing in India — they cover the basics every bot user should know before automating anything.
+
+## Keep Learning
+
+- [What Is Copy Trading in Crypto? A Beginner's Guide](/blog/what-is-copy-trading-crypto-india-guide/)

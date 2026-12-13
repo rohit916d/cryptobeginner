@@ -107,3 +107,4 @@ For Indian readers, the takeaway is narrow and practical: borrowing against a vo
 - [Bitcoin-Backed Loans in India: How They Work](/blog/bitcoin-backed-loans-india-guide)
 - [Crypto Short Squeeze Explained: What Happened When Bitcoin Reclaimed $80,000](/blog/crypto-short-squeeze-explained-india-guide)
 - [Bitcoin Crashes to $42,000: What It Means for India](/blog/bitcoin-crashes-to-42000-india-guide)
+- [What Is a Flash Loan? DeFi Borrowing Explained Simply](/blog/what-is-a-flash-loan-india-guide/)

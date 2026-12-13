@@ -127,3 +127,4 @@ Securing your account is not advanced trading knowledge — it is basic hygiene 
 - [What Is a Wallet Drainer? How One Click Empties Crypto](/blog/what-is-a-wallet-drainer-india-guide/) — explains what a wallet drainer is and why it matters
 - [What Is a Crypto Airdrop? Free Tokens & Scam Warnings](/blog/what-is-a-crypto-airdrop-free-tokens-scam-warnings/) — explains what a crypto airdrop is and why it matters
 - [What Is a Crypto Whitelist? Early Access and Risks](/blog/what-is-a-crypto-whitelist-india-guide/)
+- [What Is Account Abstraction? Simpler Wallets Explained](/blog/what-is-account-abstraction-wallets-india-guide/)

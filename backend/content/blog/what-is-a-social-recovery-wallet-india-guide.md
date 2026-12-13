@@ -116,3 +116,5 @@ A social recovery wallet replaces the lonely responsibility of a seed phrase wit
 - [How to Store Crypto Safely: The Complete Safety Playbook for Indians](https://cryptobeginner.in/blog/how-to-store-crypto-safely-india-beginners-guide)
 - [What Is Self-Custody? Taking Crypto Off Exchanges Safely](https://cryptobeginner.in/blog/what-is-self-custody-india-guide)
 - [What Is a Paper Wallet? Storing Crypto on Paper Explained](https://cryptobeginner.in/blog/what-is-a-paper-wallet-india-guide)
+- [Crypto Inheritance in India: What Happens After You?](/blog/crypto-inheritance-india-guide/)
+- [What is a Crypto Seed Phrase? Backup & Recovery Explained](/blog/what-is-a-crypto-seed-phrase-backup-recovery-explained/)

@@ -166,3 +166,4 @@ For beginners, the practical lesson is simple. Before trusting a project with yo
 - [What Are Governance Tokens? Voting Rights Explained](/blog/what-are-governance-tokens-india-guide/) — explains what governance tokens are and why they matter
 - [What Is a Honeypot Token? The Buy-Only Trap Explained](/blog/what-is-a-honeypot-token-india-guide/) — explains what a honeypot token is and why it matters
 - [What Is Airdrop Farming? Free Tokens and the Risks](/blog/what-is-airdrop-farming-india-guide/) — explains what airdrop farming is and why it matters
+- [What Is a Sybil Attack? Fake Identities Explained in Crypto](/blog/what-is-a-sybil-attack-india-guide/)

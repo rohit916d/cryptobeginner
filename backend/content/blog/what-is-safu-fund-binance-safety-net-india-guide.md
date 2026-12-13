@@ -124,3 +124,6 @@ For Indian users, the lesson of 30 October 2026 is not "find an exchange with a 
 - [Binance Security Incident: What Indian Users Should Know](/blog/binance-security-incident-india-guide)
 - [What Is Proof of Reserves? How Exchanges Prove Funds](/blog/what-is-proof-of-reserves-india-guide)
 - [What is a Crypto Hot Wallet vs Cold Wallet?](/blog/what-is-a-crypto-hot-wallet-vs-cold-wallet)
+- [What Is a Crypto OTC Desk? Large Trades Explained India](/blog/what-is-a-crypto-otc-desk-india-guide/)
+- [What Is a Crypto Snapshot? Airdrop Snapshots Explained](/blog/what-is-a-crypto-snapshot-india-guide/)
+- [What Is MEV? How Transaction Ordering Affects Indians](/blog/what-is-mev-transaction-ordering-india-guide/)

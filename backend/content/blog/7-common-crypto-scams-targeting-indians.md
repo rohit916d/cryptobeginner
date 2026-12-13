@@ -176,3 +176,6 @@ If you found this guide useful, these related guides will help you go deeper:
 - [Crypto Cards in India: RBI Scrutiny Explained for Beginners](/blog/crypto-cards-india-rbi-scrutiny-guide/)
 - [Crypto Recovery Services: Legit Help or Another Scam?](/blog/crypto-recovery-services-india-guide/)
 - [How to Read a Crypto Project Roadmap: A Beginner's Guide](/blog/how-to-read-a-crypto-project-roadmap-india-guide/)
+- [Bitcoin Hashrate Hijacking: How Miners' Work Gets Stolen](/blog/bitcoin-hashrate-hijacking-bgp-stratum-india-guide/)
+- [Crypto Exchange Licensing Ranking: Crypto.com Leads](/blog/crypto-exchange-licensing-ranking-india-guide/)
+- [Crypto Job Scams in India: Fake Work-From-Home Offers](/blog/crypto-job-scams-fake-work-from-home-india-guide/)

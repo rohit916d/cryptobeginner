@@ -126,3 +126,6 @@ If you found this guide useful, these related guides will help you go deeper:
 - [What Is Yield Farming? DeFi Rewards and Risks Explained](https://cryptobeginner.in/blog/what-is-yield-farming-defi-rewards-india-guide)
 - [What Are Governance Tokens? Voting Rights Explained](https://cryptobeginner.in/blog/what-are-governance-tokens-india-guide)
 - [What Is Impermanent Loss? Liquidity Risk Explained](https://cryptobeginner.in/blog/what-is-impermanent-loss-india-guide)
+- [What is Crypto Hashing? The Math Behind Blockchain](/blog/what-is-crypto-hashing-the-math-behind-blockchain/)
+- [What is Crypto Inflation? Supply Mechanics Explained](/blog/what-is-crypto-inflation-supply-mechanics-explained/)
+- [What Is Move-to-Earn Crypto? Walking for Tokens Guide](/blog/what-is-move-to-earn-crypto-india-guide/)

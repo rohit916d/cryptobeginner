@@ -144,3 +144,5 @@ Use stablecoins for what they are good at — moving value between exchanges, ho
 - [What Is Proof of Reserves? How Exchanges Prove Funds](/blog/what-is-proof-of-reserves-india-guide/) — explains what proof of reserves is and why it matters
 - [Why USDT Costs 6% More in India: The Premium Explained](/blog/usdt-premium-india-guide/) — explains the USDT premium in India and why P2P prices sit above the global rate
 - [What Is a Stablecoin Run? Redemption Panic Explained](/blog/what-is-a-stablecoin-run-india-guide/)
+- [What Is a Crypto Snapshot? Airdrop Snapshots Explained](/blog/what-is-a-crypto-snapshot-india-guide/)
+- [Why Everyone Should Learn the Basics of Crypto](/blog/why-everyone-should-learn-crypto/)

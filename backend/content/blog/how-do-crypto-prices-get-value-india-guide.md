@@ -135,3 +135,4 @@ If you found this guide useful, these related guides will help you go deeper:
 - [Why Crypto Prices Swing So Much: Volatility Explained](https://cryptobeginner.in/blog/why-crypto-prices-swing-so-much-volatility-guide)
 - [What Is Tokenomics? How to Read Supply and Distribution](https://cryptobeginner.in/blog/what-is-tokenomics-supply-distribution-india-guide)
 - [Crypto Leverage Explained: Why Beginners Should Avoid It](https://cryptobeginner.in/blog/crypto-leverage-explained-why-beginners-should-avoid-it)
+- [What Is Total Value Locked (TVL)? A DeFi Guide for Beginners](/blog/what-is-total-value-locked-tvl-india-guide/)

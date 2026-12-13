@@ -130,3 +130,4 @@ If you found this guide useful, these related guides will help you go deeper:
 - [Best Crypto Exchange for Beginners: What to Compare (India)](https://cryptobeginner.in/blog/best-crypto-exchange-for-beginners-india-guide)
 - [UPI to Crypto: How Indians Deposit INR on Exchanges](https://cryptobeginner.in/blog/upi-to-crypto-how-indians-deposit-inr-on-exchanges)
 - [CoinDCX vs WazirX vs ZebPay: Best Crypto Exchange for Indian Beginners](https://cryptobeginner.in/blog/coindcx-vs-wazirx-vs-zebpay-india)
+- [What is Gas Fee in Crypto? Fees Explained Simply](/blog/what-is-gas-fee-in-crypto-fees-explained-simply/)

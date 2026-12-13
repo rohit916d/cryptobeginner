@@ -138,3 +138,5 @@ If you found this guide useful, these related guides will help you go deeper:
 - [What Is DeFi? Decentralized Finance Explained Simply](https://cryptobeginner.in/blog/what-is-defi-explained-without-jargon-india-guide)
 - [What Are Governance Tokens? Voting Rights Explained](https://cryptobeginner.in/blog/what-are-governance-tokens-india-guide)
 - [What Is Web3? The Internet's Next Chapter Explained Simply](https://cryptobeginner.in/blog/what-is-web3-internets-next-chapter-explained)
+- [What Is a Crypto Whale? How Large Holders Move Markets](/blog/what-is-a-crypto-whale-india-guide/)
+- [What Is a DAO Treasury? How Crypto Projects Manage Funds](/blog/what-is-a-dao-treasury-india-guide/)

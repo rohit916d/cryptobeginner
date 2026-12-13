@@ -112,6 +112,7 @@ The practical lesson is the same as for any decentralised service: check the off
 - [What Is a Crypto Reorg? Chain Reorganisation Explained](/blog/what-is-a-crypto-reorg-chain-reorganization-explained)
 - [How Stolen Crypto Is Traced: Automated Laundering Explained for India](/blog/how-stolen-crypto-traced-india-guide)
 - [What Is a DEX? Decentralised Exchanges Explained for India](/blog/what-is-a-dex-decentralized-exchanges-india-guide)
+- [What Is a Nonce in Crypto? A Beginner's Guide for India](/blog/what-is-a-nonce-in-crypto-india-guide/)
 
 ## The Bottom Line
 

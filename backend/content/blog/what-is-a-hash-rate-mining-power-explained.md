@@ -137,3 +137,4 @@ If you found this guide useful, the natural next step is learning how mining its
 - [What is Crypto Mining? Proof of Work Explained Simply](/blog/what-is-crypto-mining-proof-of-work-explained-simply/) — explains what crypto mining is and why it matters
 - [What is a Crypto Whitepaper? A Beginner's Guide](/blog/what-is-a-crypto-whitepaper-a-beginner-s-guide/) — explains what a crypto whitepaper is and why it matters
 - [What Is a Crypto Mining Pool? Shared Mining Explained](/blog/what-is-a-crypto-mining-pool-india-guide/) — explains what a crypto mining pool is and why it matters
+- [What Is a Funding Rate? Crypto Perpetual Costs Explained](/blog/what-is-a-funding-rate-india-guide/)

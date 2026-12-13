@@ -132,3 +132,5 @@ For a beginner in India, the sensible approach is to learn first and act slowly.
 - [Before Trading Any Altcoin, Look at Bitcoin First](/blog/before-trading-any-altcoin-look-at-bitcoin-first/) — a beginner-friendly guide to before trading any altcoin, look at bitcoin first
 - [What Are Bitcoin Ordinals? NFTs on Bitcoin Explained](/blog/what-are-bitcoin-ordinals-india-guide/) — explains what bitcoin ordinals are and why they matter
 - [What Is a Bitcoin Bridge? How BTC Moves to Other Networks](/blog/what-is-a-bitcoin-bridge/) — explains what a bitcoin bridge is and why it matters
+- [What Is a DAO? Decentralized Organizations Explained](/blog/what-is-a-dao-india-guide/)
+- [What is Crypto Dominance? A Beginner's Guide](/blog/what-is-crypto-dominance-a-beginner-s-guide/)

@@ -127,3 +127,6 @@ If you found this guide useful, these related guides will help you go deeper:
 - [What Is a Crypto Tax Calculator? A Guide for Indians](/blog/what-is-a-crypto-tax-calculator-india-guide/)
 - [What Is a Genesis Block? Blockchain's First Block Explained](/blog/what-is-a-genesis-block-india-guide/)
 - [What Is an Atomic Swap? Cross-Chain Trades Explained](/blog/what-is-an-atomic-swap-india-guide/)
+- [Crypto Options Explained: A Beginner's Guide India](/blog/crypto-options-explained-beginners-india-guide/)
+- [How to Keep a Crypto Trading Journal in India: A Guide](/blog/how-to-keep-a-crypto-trading-journal-in-india-guide/)
+- [What Is a Block Reward? How Miners & Validators Get Paid](/blog/what-is-a-block-reward-india-guide/)

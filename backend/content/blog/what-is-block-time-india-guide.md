@@ -116,3 +116,7 @@ If a transaction has no confirmations after several multiples of the usual block
 Block time is the heartbeat of a blockchain. Bitcoin's slow, steady 10-minute rhythm buys security and decentralisation. Ethereum's 12-second slots and faster chains trade some of that caution for speed. Neither choice is right or wrong — each fits a different job.
 
 For you as a beginner in India, the practical lesson is simple: know the block time of the network you are using, expect the exchange to wait for several confirmations, and never confuse "sent" with "settled". A little patience, a test transfer, and a quick check on a block explorer will save you far more worry than any shortcut ever will.
+
+## Keep Learning
+
+- [What Is a Genesis Block? Blockchain's First Block Explained](/blog/what-is-a-genesis-block-india-guide/)

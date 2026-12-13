@@ -123,3 +123,6 @@ If you found this guide useful, these related guides will help you go deeper:
 - [What is Crypto Halving? Bitcoin Halving Explained](https://cryptobeginner.in/blog/what-is-crypto-halving-bitcoin-halving-explained)
 - [Bitcoin vs Digital Gold in India: A Beginner Guide](https://cryptobeginner.in/blog/bitcoin-vs-digital-gold-india-guide)
 - [What Is a Bitcoin Bridge? How BTC Moves to Other Networks](https://cryptobeginner.in/blog/what-is-a-bitcoin-bridge)
+- [Crypto SIP: Does Rupee-Cost Averaging Work for Bitcoin?](/blog/crypto-sip-rupee-cost-averaging-bitcoin-india/)
+- [Is Bitcoin Going to Zero? The Truth Behind 'Dead' Searches](/blog/is-bitcoin-going-to-zero-india-guide/)
+- [What Is Crypto Market Cap? Why Price Alone Misleads](/blog/what-is-crypto-market-cap-india-guide/)

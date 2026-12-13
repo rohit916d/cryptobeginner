@@ -134,3 +134,7 @@ On most public blockchains, a transaction with enough confirmations is practical
 Transaction finality is the quiet rule that makes crypto payments trustworthy: a payment is only truly done when the network has agreed, irreversibly, that it happened. Confirmations are the visible sign of that agreement — each new block is another layer of certainty. On Bitcoin, that takes about an hour for full confidence; on faster chains, minutes or less.
 
 For Indian users, the practical rules are simple. Wait for confirmations before trusting a payment, check the transaction on a block explorer instead of trusting a screenshot, match the network exactly, and keep records of every transfer for tax filing. Finality is not something you need to think about every day — but the one time it matters, knowing it can save you from a costly mistake. Next time you send or receive crypto, give the chain a few minutes to finish the job.
+
+## Keep Learning
+
+- [What Is MEV? How Transaction Ordering Affects Indians](/blog/what-is-mev-transaction-ordering-india-guide/)

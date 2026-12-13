@@ -128,3 +128,4 @@ In crypto, the most expensive lesson is usually the one you learn after losing m
 - [What Is a Crypto Airdrop? Free Tokens & Scam Warnings](/blog/what-is-a-crypto-airdrop-free-tokens-scam-warnings/) — explains what a crypto airdrop is and why it matters
 - [Are Crypto Faucets Legit? How Indians Can Tell Real vs Scam](/blog/are-crypto-faucets-legit-real-vs-scam/) — a beginner-friendly guide to are crypto faucets legit
 - [NFT Scams Explained: Fake Collections and Wash Trading](/blog/nft-scams-fake-collections-wash-trading-india-guide/) — a beginner-friendly guide to nft scams explained
+- [What is a Crypto Token vs a Coin? The Difference Explained](/blog/what-is-a-crypto-token-vs-a-coin-the-difference-explained/)

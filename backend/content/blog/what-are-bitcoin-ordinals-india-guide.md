@@ -141,3 +141,4 @@ Your next step is simple: open a Bitcoin block explorer, look up any recent insc
 - [What is Crypto Satoshis? Small Bitcoin Units Explained](/blog/what-is-crypto-satoshis-small-bitcoin-units-explained/) — explains what crypto satoshis is and why it matters
 - [What Is a Bitcoin Bridge? How BTC Moves to Other Networks](/blog/what-is-a-bitcoin-bridge/) — explains what a bitcoin bridge is and why it matters
 - [What is Crypto Halving? Bitcoin Halving Explained](/blog/what-is-crypto-halving-bitcoin-halving-explained/) — explains what crypto halving is and why it matters
+- [What Is Double Spending? The Problem Bitcoin Solved](/blog/what-is-double-spending-bitcoin-india-guide/)

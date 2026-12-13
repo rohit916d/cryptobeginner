@@ -151,3 +151,5 @@ If you found this guide useful, these related guides will help you go deeper:
 - [What Is a Crypto ETF? What Indian Beginners Must Know](https://cryptobeginner.in/blog/what-is-a-crypto-etf-india-guide)
 - [Why Crypto Prices Swing So Much: Volatility Explained](https://cryptobeginner.in/blog/why-crypto-prices-swing-so-much-volatility-guide)
 - [What Is Copy Trading in Crypto? A Beginner's Guide](/blog/what-is-copy-trading-crypto-india-guide/)
+- [How to Keep a Crypto Trading Journal in India: A Guide](/blog/how-to-keep-a-crypto-trading-journal-in-india-guide/)
+- [What Is a Crypto Trading Bot? Automated Trading Risks India](/blog/what-is-a-crypto-trading-bot-india-guide/)

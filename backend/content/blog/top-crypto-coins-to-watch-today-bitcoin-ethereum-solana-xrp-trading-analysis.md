@@ -123,3 +123,6 @@ If you found this guide useful, these related guides will help you go deeper:
 - [Bitcoin vs Digital Gold in India: A Beginner Guide](https://cryptobeginner.in/blog/bitcoin-vs-digital-gold-india-guide)
 - [Bitcoin Halving Meaning: A Simple Guide for Indian Beginners](https://cryptobeginner.in/blog/bitcoin-halving-meaning-beginners-india)
 - [What Is a Crypto Watchlist? Track Coins Safely in India](/blog/what-is-crypto-watchlist-india-guide/)
+- [What Is an Altcoin? Beyond Bitcoin, Explained Simply](/blog/what-is-an-altcoin-india-guide/)
+- [What Is Crypto Correlation? Why Coins Move Together](/blog/what-is-crypto-correlation-india-guide/)
+- [What is Crypto Dominance? A Beginner's Guide](/blog/what-is-crypto-dominance-a-beginner-s-guide/)

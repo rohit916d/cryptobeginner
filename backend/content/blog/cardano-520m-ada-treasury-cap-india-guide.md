@@ -122,3 +122,4 @@ Nothing changes automatically for your holdings: no new coins are created for yo
 - [What Is a DAO Treasury? India Guide](/blog/what-is-a-dao-treasury-india-guide) — how decentralised communities hold and spend shared funds.
 - [What Are Governance Tokens? India Guide](/blog/what-are-governance-tokens-india-guide) — how token-based voting works, and its limits.
 - [What Is Crypto Staking? Earning Rewards Explained](/blog/what-is-crypto-staking-earning-rewards-explained) — how staking works on proof-of-stake networks like Cardano.
+- [Crypto Donations in India: How Giving Crypto Works](/blog/crypto-donations-in-india-guide/)

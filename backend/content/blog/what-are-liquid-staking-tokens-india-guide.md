@@ -145,3 +145,4 @@ For Indian beginners, the sensible approach is to learn the basics first: unders
 - [What Is Airdrop Farming? Free Tokens and the Risks](/blog/what-is-airdrop-farming-india-guide/) — explains what airdrop farming is and why it matters
 - [What Are Governance Tokens? Voting Rights Explained](/blog/what-are-governance-tokens-india-guide/) — explains what governance tokens are and why they matter
 - [What is a Crypto Faucet? Free Tokens Explained](/blog/what-is-a-crypto-faucet-free-tokens-explained/) — explains what a crypto faucet is and why it matters
+- [What Is Crypto Restaking? Reusing Staked Assets Explained](/blog/what-is-crypto-restaking-india-guide/)

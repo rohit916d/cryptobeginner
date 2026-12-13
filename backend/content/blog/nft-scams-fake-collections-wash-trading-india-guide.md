@@ -104,3 +104,4 @@ NFT scams succeed because they borrow trust: the trust of a famous name, the tru
 - [Fake Crypto Apps & Telegram Scams: How Indians Stay Safe](/blog/fake-crypto-apps-telegram-scams-india-guide/) — a beginner-friendly guide to fake crypto apps & telegram scams
 - [7 Common Crypto Scams in India (And How to Avoid Them)](/blog/7-common-crypto-scams-targeting-indians/) — the wider scam patterns behind fake collections and other traps
 - [What Is an NFT Marketplace? A Beginner's Guide India](/blog/what-is-an-nft-marketplace-india-guide/)
+- [What Is Copy Trading in Crypto? A Beginner's Guide](/blog/what-is-copy-trading-crypto-india-guide/)

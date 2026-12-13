@@ -188,3 +188,6 @@ If you found this guide useful, these related guides will help you go deeper:
 - [What Is a Crypto Tax Calculator? A Guide for Indians](/blog/what-is-a-crypto-tax-calculator-india-guide/)
 - [What Is an Altcoin? Beyond Bitcoin, Explained Simply](/blog/what-is-an-altcoin-india-guide/)
 - [What Is an Atomic Swap? Cross-Chain Trades Explained](/blog/what-is-an-atomic-swap-india-guide/)
+- [Bitcoin Mining Difficulty Falls 9.13%: India Guide](/blog/bitcoin-mining-difficulty-falls-9-percent-india-guide/)
+- [How to Read Crypto News Without FUD and FOMO Traps](/blog/how-to-read-crypto-news-without-fud-fomo-india-guide/)
+- [What Is a Crypto Market Maker? Liquidity Explained](/blog/what-is-a-crypto-market-maker-india-guide/)

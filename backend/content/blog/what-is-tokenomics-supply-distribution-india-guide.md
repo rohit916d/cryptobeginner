@@ -131,3 +131,5 @@ If you found this guide useful, these related guides will help you go deeper:
 - [How Do Crypto Prices Get Value? Supply and Demand Basics](https://cryptobeginner.in/blog/how-do-crypto-prices-get-value-india-guide)
 - [Crypto Leverage Explained: Why Beginners Should Avoid It](https://cryptobeginner.in/blog/crypto-leverage-explained-why-beginners-should-avoid-it)
 - [What Is a Crypto ETF? What Indian Beginners Must Know](https://cryptobeginner.in/blog/what-is-a-crypto-etf-india-guide)
+- [What is a Crypto Whitepaper? A Beginner's Guide](/blog/what-is-a-crypto-whitepaper-a-beginner-s-guide/)
+- [What is Crypto Inflation? Supply Mechanics Explained](/blog/what-is-crypto-inflation-supply-mechanics-explained/)

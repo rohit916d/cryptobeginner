@@ -104,3 +104,4 @@ If you found this guide useful, these related guides will help you go deeper:
 - [Bitcoin Halving Meaning: A Simple Guide for Indian Beginners](https://cryptobeginner.in/blog/bitcoin-halving-meaning-beginners-india)
 - [What Is a Bitcoin Bridge? How BTC Moves to Other Networks](https://cryptobeginner.in/blog/what-is-a-bitcoin-bridge)
 - [What Is an Altcoin? Beyond Bitcoin, Explained Simply](/blog/what-is-an-altcoin-india-guide/)
+- [What Is Crypto Correlation? Why Coins Move Together](/blog/what-is-crypto-correlation-india-guide/)

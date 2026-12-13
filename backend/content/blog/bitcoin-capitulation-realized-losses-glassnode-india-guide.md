@@ -117,3 +117,4 @@ First, an unrealised loss is not the same as a realized one: you only lock in th
 - [Bitcoin Retail Capitulation: 109,000 Wallets Lost Since October](/blog/bitcoin-109000-wallets-retail-capitulation-india-guide)
 - [Bitcoin Below $65,000: $63,320 Low and $1.9B Liquidations](/blog/bitcoin-below-65000-63k-liquidations-india-guide)
 - [Stablecoin Supply Falls $14.2B in 30 Days: Bitcoin Guide](/blog/stablecoin-supply-14-billion-drop-bitcoin-india-guide)
+- [Bitcoin Losses Hit FTX-Era High: What It Means in India](/blog/bitcoin-losses-ftx-era-high-glassnode-india-guide/)

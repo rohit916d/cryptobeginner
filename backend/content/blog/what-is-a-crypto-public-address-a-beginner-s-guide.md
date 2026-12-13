@@ -119,3 +119,4 @@ If you found this guide useful, these related guides will help you go deeper:
 - [What is a Crypto Wallet Address? A Beginner's Guide](https://cryptobeginner.in/blog/what-is-a-crypto-wallet-address-a-beginner-s-guide)
 - [What Is Self-Custody? Taking Crypto Off Exchanges Safely](https://cryptobeginner.in/blog/what-is-self-custody-india-guide)
 - [How to Store Crypto Safely: The Complete Safety Playbook for Indians](https://cryptobeginner.in/blog/how-to-store-crypto-safely-india-beginners-guide)
+- [What Is a Public Key? How Crypto Addresses Are Made](/blog/what-is-a-public-key-india-guide/)

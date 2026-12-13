@@ -117,3 +117,8 @@ Your next steps:
 3. Revisit the safety basics in [What Is a Node?](/blog/what-is-a-node-validators-india-guide) to understand what those shard validators are actually doing.
 
 Technology improves; the rules of staying safe don't. Understand the idea, ignore the hype, and keep your crypto education — and your records — up to date.
+
+## Keep Learning
+
+- [What Is an Optimistic Rollup? Fraud Proofs Explained](/blog/what-is-an-optimistic-rollup-india-guide/)
+- [What Is the Blockchain Trilemma? A Beginner's Guide](/blog/what-is-the-blockchain-trilemma-india-guide/)

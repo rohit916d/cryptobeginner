@@ -108,3 +108,6 @@ If you found this guide useful, these related guides will help you go deeper:
 - [How to Read a Crypto Project Roadmap: A Beginner's Guide](/blog/how-to-read-a-crypto-project-roadmap-india-guide/)
 - [What Is a Block Reward? How Miners & Validators Get Paid](/blog/what-is-a-block-reward-india-guide/)
 - [What Is a Blockchain Parachain? Shared Security Explained](/blog/what-is-a-blockchain-parachain-india-guide/)
+- [Crypto Portfolio for Beginners: How to Think About It](/blog/crypto-portfolio-for-beginners-how-much-to-invest/)
+- [Crypto Recovery Services: Legit Help or Another Scam?](/blog/crypto-recovery-services-india-guide/)
+- [Crypto Risk Management for Beginners: A Simple Guide](/blog/crypto-risk-management-beginners-india-guide/)

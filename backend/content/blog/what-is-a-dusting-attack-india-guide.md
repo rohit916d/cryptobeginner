@@ -109,3 +109,6 @@ If you found this guide useful, these related guides will help you go deeper:
 - [Fake Crypto Apps & Telegram Scams: How Indians Stay Safe](https://cryptobeginner.in/blog/fake-crypto-apps-telegram-scams-india-guide)
 - [What Is a Rug Pull? Red Flags Every Beginner Must Know](https://cryptobeginner.in/blog/what-is-a-rug-pull-red-flags-india-guide)
 - [Crypto Faucets vs Airdrops: Which Is Worth Your Time?](https://cryptobeginner.in/blog/crypto-faucets-vs-airdrops-india-guide)
+- [What Is a Dead Coin? Failed Crypto Projects Explained](/blog/what-is-a-dead-coin-india-guide/)
+- [What Is a Governance Attack? Crypto Voting Hijack Explained](/blog/what-is-a-governance-attack-india-guide/)
+- [What Is a Modular Blockchain? Layers Explained Simply](/blog/what-is-a-modular-blockchain-india-guide/)

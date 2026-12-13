@@ -137,3 +137,6 @@ If you found this guide useful, these related guides will help you go deeper:
 - [What Is a Dead Coin? Failed Crypto Projects Explained](/blog/what-is-a-dead-coin-india-guide/)
 - [What Is a VWAP Order? Volume-Weighted Price Explained](/blog/what-is-a-vwap-order-in-crypto-india-guide/)
 - [What Is Move-to-Earn Crypto? Walking for Tokens Guide](/blog/what-is-move-to-earn-crypto-india-guide/)
+- [What Is a Funding Rate? Crypto Perpetual Costs Explained](/blog/what-is-a-funding-rate-india-guide/)
+- [What Is a Liquidity Pool? How AMM Pools Work in India](/blog/what-is-a-liquidity-pool-india-guide/)
+- [What Is a Prediction Market? Beginner's Guide India](/blog/what-is-a-prediction-market-india-guide/)

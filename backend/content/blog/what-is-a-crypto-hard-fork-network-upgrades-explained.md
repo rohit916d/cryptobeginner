@@ -128,3 +128,4 @@ If you found this guide useful, these related guides will help you go deeper:
 - [What is Crypto Gas? Network Fees Explained](https://cryptobeginner.in/blog/what-is-crypto-gas-network-fees-explained)
 - [What Is a Node in Crypto? Validators Explained Simply](https://cryptobeginner.in/blog/what-is-a-node-validators-india-guide)
 - [Layer 2 Networks Explained: Faster, Cheaper Crypto](https://cryptobeginner.in/blog/layer-2-networks-explained-india-guide)
+- [What Is the Lightning Network? Faster Bitcoin Payments](/blog/what-is-the-lightning-network-india-guide/)

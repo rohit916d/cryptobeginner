@@ -99,3 +99,5 @@ Data availability is the rule that the data behind a blockchain must be publishe
 - [What is a Crypto Hard Fork? Network Upgrades Explained](/blog/what-is-a-crypto-hard-fork-network-upgrades-explained/) — explains what a crypto hard fork is and why it matters
 - [What is a Crypto Reorg? Chain Reorganization Explained](/blog/what-is-a-crypto-reorg-chain-reorganization-explained/) — explains what a crypto reorg is and why it matters
 - [What Are Sidechains? How Blockchains Scale, Explained](/blog/what-are-sidechains-india-guide/) — explains what sidechains are and why they matter
+- [What Is a ZK-Rollup? Zero-Knowledge Scaling Explained](/blog/what-is-a-zk-rollup-india-guide/)
+- [What Is an Optimistic Rollup? Fraud Proofs Explained](/blog/what-is-an-optimistic-rollup-india-guide/)
