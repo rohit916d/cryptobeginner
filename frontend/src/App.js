@@ -64,6 +64,10 @@ function App() {
                 element={<LegalPage slug="editorial-policy" />}
               />
               <Route
+                path="/corrections"
+                element={<LegalPage slug="corrections" />}
+              />
+              <Route
                 path="/cookie-policy"
                 element={<CookiePolicy />}
               />

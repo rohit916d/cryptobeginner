@@ -1493,6 +1493,7 @@ async def sitemap():
         ("/disclaimer/", "0.2", "yearly"),
         ("/cookie-policy/", "0.2", "yearly"),
         ("/editorial-policy/", "0.2", "yearly"),
+        ("/corrections/", "0.2", "yearly"),
     ]
 
     lessons = await db.lessons.find(

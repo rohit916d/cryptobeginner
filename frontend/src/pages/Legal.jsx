@@ -39,6 +39,20 @@ const CONTENT = {
       ["Corrections", "If we make a mistake, we fix it in the article itself. Reader corrections are always welcome at hello@cryptobeginner.in."],
     ],
   },
+  corrections: {
+    title: "Corrections Policy",
+    description: "How Crypto Beginner handles errors: how to report one, how we review it, and how corrections are marked on the article.",
+    updated: "December 2026",
+    sections: [
+      ["Our commitment", "Crypto rules, tax rates and platform details change often, and despite our fact-checking we will occasionally get something wrong. When that happens, we correct the article openly rather than quietly rewriting history. Accuracy matters more to us than appearances."],
+      ["How to report an error", "If you spot a mistake in any guide — a wrong figure, an outdated rule, a broken claim — email hello@cryptobeginner.in with the article link and what you believe is incorrect. A source for the correct information helps us verify it faster, but it is not required."],
+      ["How we review reports", "Every correction report is reviewed by our editor against primary sources: regulator and government notices, official documentation, and exchange announcements. If the report is right, we fix the article. If the original was right, we keep it as is — and where a point is genuinely disputed, we say so in the article instead of picking a side silently."],
+      ["Material corrections", "A material correction changes a fact a reader might act on — a tax rate, a fee, a security step, a deadline. These are corrected in the article itself and marked with a dated correction note explaining what changed and when. The article's updated date changes only when the content genuinely changes."],
+      ["Minor corrections", "Typos, formatting fixes and wording clarifications that do not change meaning are fixed without a correction note. We never use a minor edit to slip in a change to facts, figures or conclusions."],
+      ["No silent edits to facts", "We do not silently alter facts, numbers or recommendations in published articles. If the facts change because the world changed — a new tax rule, a platform policy update — the article is updated and the change is dated, so readers can see what was true when."],
+      ["Corrections and our editorial standards", "This policy works alongside our Editorial Policy, which explains how we research and fact-check before publishing. Corrections are part of that same standard: research carefully, admit mistakes quickly, and show your work."],
+    ],
+  },
   disclaimer: {
     title: "Disclaimer",
     description: "Important: Crypto Beginner provides educational content only, not financial advice.",
@@ -63,10 +77,10 @@ export default function LegalPage({ slug }) {
 
   return (
     <div className="max-w-3xl mx-auto px-4 sm:px-6 py-14 md:py-20" data-testid={`legal-${slug}`}>
-      <div className="label-eyebrow">{slug === "editorial-policy" ? "About" : "Legal"}</div>
+      <div className="label-eyebrow">{slug === "editorial-policy" || slug === "corrections" ? "About" : "Legal"}</div>
       <h1 className="mt-3 text-4xl md:text-5xl font-normal text-white tracking-tight">{data.title}</h1>
       <p className="mt-4 text-zinc-400">{data.description}</p>
-      <p className="mt-2 text-xs text-zinc-400 font-mono">Last updated: September 2026</p>
+      <p className="mt-2 text-xs text-zinc-400 font-mono">Last updated: {data.updated || "September 2026"}</p>
 
       <div className="mt-10 space-y-8">
         {data.sections.map(([h, p]) => (

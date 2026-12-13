@@ -220,7 +220,7 @@ function main() {
 <p><a href="/blog" class="text-sm text-zinc-400">← Back to all guides</a></p>
 <div class="text-xs font-bold uppercase tracking-[0.15em] text-[#C8F169]">${esc(p.fm.category || "")}</div>
 <h1 class="mt-3 text-4xl md:text-5xl font-normal text-white tracking-tight leading-tight">${esc(p.fm.title)}</h1>
-<div class="mt-4 flex flex-wrap items-center gap-4 text-xs text-zinc-500"><span>${esc(p.fm.read_time || "")} min read</span><span>${esc(p.fm.author || "Crypto Beginner Editorial Team")}</span><span>${esc(fmtDate(p.fm.created_at))}</span></div>
+<div class="mt-4 flex flex-wrap items-center gap-4 text-xs text-zinc-500"><span>${esc(p.fm.read_time || "")} min read</span><span>By <a href="/about/" class="text-zinc-300 hover:text-[#C8F169]">Rohit Prajapati</a>, Founder &amp; Editor</span><span>Published ${esc(fmtDate(p.fm.created_at))}</span>${p.fm.updated_at && fmtDate(p.fm.updated_at) !== fmtDate(p.fm.created_at) ? `<span>Updated ${esc(fmtDate(p.fm.updated_at))}</span>` : ""}</div>
 ${
   p.fm.cover_image
     ? `<div class="mt-8 rounded-2xl overflow-hidden border border-white/5"><img src="${esc(p.fm.cover_image)}" alt="${esc(p.fm.title)}" class="w-full aspect-[16/9] object-cover" /></div>`
@@ -228,6 +228,7 @@ ${
 }
 <div class="prose-amber mt-10">${contentHtml}</div>
 ${faqHtml}
+<div class="card-base p-6 mt-12"><div class="text-[11px] uppercase tracking-[0.15em] text-zinc-500 font-bold">Written by</div><div class="text-white font-semibold mt-0.5"><a href="/about/" class="hover:text-[#C8F169]">Rohit Prajapati</a></div><div class="text-xs text-zinc-500 mt-0.5">Founder &amp; Editor, Crypto Beginner</div><p class="text-sm text-zinc-400 mt-2 leading-relaxed">Rohit founded Crypto Beginner to explain crypto in plain language for Indian beginners. Every guide is researched and fact-checked by our editorial team under his direction before publishing. We never give financial advice, and we update articles when the facts change. See our <a href="/editorial-policy/">Editorial Policy</a> and <a href="/corrections/">Corrections Policy</a> for how we work.${p.fm.created_at ? ` This article was published on <span class="text-zinc-300">${esc(fmtDate(p.fm.created_at))}</span>.` : ""}</p></div>
 ${relatedHtml}
 </article>`;
     const jsonLd = JSON.stringify({
@@ -239,6 +240,7 @@ ${relatedHtml}
           description: p.fm.excerpt || "",
           author: { "@type": "Person", name: "Rohit Prajapati", jobTitle: "Founder & Editor", url: `${ORIGIN}/about/` },
           datePublished: p.fm.created_at || undefined,
+          dateModified: p.fm.updated_at || p.fm.created_at || undefined,
           image: p.fm.cover_image ? ORIGIN + p.fm.cover_image : undefined,
           mainEntityOfPage: url,
         },
@@ -382,6 +384,20 @@ ${groups}
         ["No financial advice", "Our content explains how things work; it never tells you what to buy or sell. We do not publish price predictions, coin picks, or guaranteed-return claims. Crypto is a high-risk asset class — always do your own research and consult a qualified professional before investing."],
         ["Affiliate and sponsored content", "Some services listed on our Recommendations page are affiliate partners. Those links carry a clear disclosure on the page and are marked as sponsored links; partners never pay to influence our guides, and educational articles are never paid placements."],
         ["Corrections", "If we make a mistake, we fix it in the article itself. Reader corrections are always welcome at hello@cryptobeginner.in."],
+      ],
+    },
+    corrections: {
+      title: "Corrections Policy",
+      description: "How Crypto Beginner handles errors: how to report one, how we review it, and how corrections are marked on the article.",
+      updated: "December 2026",
+      sections: [
+        ["Our commitment", "Crypto rules, tax rates and platform details change often, and despite our fact-checking we will occasionally get something wrong. When that happens, we correct the article openly rather than quietly rewriting history. Accuracy matters more to us than appearances."],
+        ["How to report an error", "If you spot a mistake in any guide — a wrong figure, an outdated rule, a broken claim — email hello@cryptobeginner.in with the article link and what you believe is incorrect. A source for the correct information helps us verify it faster, but it is not required."],
+        ["How we review reports", "Every correction report is reviewed by our editor against primary sources: regulator and government notices, official documentation, and exchange announcements. If the report is right, we fix the article. If the original was right, we keep it as is — and where a point is genuinely disputed, we say so in the article instead of picking a side silently."],
+        ["Material corrections", "A material correction changes a fact a reader might act on — a tax rate, a fee, a security step, a deadline. These are corrected in the article itself and marked with a dated correction note explaining what changed and when. The article's updated date changes only when the content genuinely changes."],
+        ["Minor corrections", "Typos, formatting fixes and wording clarifications that do not change meaning are fixed without a correction note. We never use a minor edit to slip in a change to facts, figures or conclusions."],
+        ["No silent edits to facts", "We do not silently alter facts, numbers or recommendations in published articles. If the facts change because the world changed — a new tax rule, a platform policy update — the article is updated and the change is dated, so readers can see what was true when."],
+        ["Corrections and our editorial standards", "This policy works alongside our Editorial Policy, which explains how we research and fact-check before publishing. Corrections are part of that same standard: research carefully, admit mistakes quickly, and show your work."],
       ],
     },
     disclaimer: {

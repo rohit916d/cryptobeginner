@@ -147,9 +147,12 @@ export default function BlogDetail() {
       <h1 className="mt-3 text-4xl md:text-5xl font-normal text-white tracking-tight leading-tight">{post.title}</h1>
       <div className="mt-4 flex flex-wrap items-center gap-4 text-xs text-zinc-500 font-mono">
         <span className="inline-flex items-center gap-1"><Clock size={12} /> {post.read_time} min</span>
-        <span className="inline-flex items-center gap-1"><User size={12} /> {post.author}</span>
+        <span className="inline-flex items-center gap-1"><User size={12} /> By <Link to="/about" className="text-zinc-300 hover:text-[#C8F169] transition-colors">Rohit Prajapati</Link>, Founder &amp; Editor</span>
         {post.created_at && (
-          <span className="inline-flex items-center gap-1"><CalendarDays size={12} /> {formatDate(post.created_at)}</span>
+          <span className="inline-flex items-center gap-1"><CalendarDays size={12} /> Published {formatDate(post.created_at)}</span>
+        )}
+        {post.updated_at && formatDate(post.updated_at) !== formatDate(post.created_at) && (
+          <span className="inline-flex items-center gap-1">Updated {formatDate(post.updated_at)}</span>
         )}
       </div>
 
