@@ -142,3 +142,8 @@ RSI is one of the most useful — and most misused — tools in crypto. It measu
 The sensible way to use RSI is as context: one piece of evidence alongside trend, volume and your own research, reviewed on a daily chart, recorded in a notebook, and never traded on alone. Learn what it can and cannot do, practise reading it without risking money, and be deeply suspicious of anyone who sells RSI as a shortcut to profits. In crypto, there are no shortcuts — only tools, discipline and patience.
 
 If this guide helped you understand RSI, your next step is to open a daily chart, add the 14-period RSI, and practise the five-minute routine above. Watch how the indicator behaves over a few weeks before you let it influence any decision. Education first, always.
+
+## Keep Learning
+
+- [What Is Crypto Confluence? A Beginner's Guide](https://cryptobeginner.in/blog/what-is-crypto-confluence-a-beginner-s-guide/)
+- [What Is a Crypto Screener? Filter Coins Without Hype](https://cryptobeginner.in/blog/what-is-a-crypto-screener-india-guide/)

@@ -118,3 +118,6 @@ If you found this guide useful, these related guides will help you go deeper:
 - [Why Everyone Should Learn the Basics of Crypto](https://cryptobeginner.in/blog/why-everyone-should-learn-crypto)
 - [What Is Tokenomics? How to Read Supply and Distribution](https://cryptobeginner.in/blog/what-is-tokenomics-supply-distribution-india-guide)
 - [How to Read a Crypto Market Day: A Beginner's Guide to Market Structure](https://cryptobeginner.in/blog/crypto-market-today-bitcoin-holds-64k-as-solana-takes-the-lead-what-traders-shou)
+- [Support and Resistance in Crypto: A Beginner's Guide](https://cryptobeginner.in/blog/support-and-resistance-in-crypto-india-guide/)
+- [What Is Crypto Confluence? A Beginner's Guide](https://cryptobeginner.in/blog/what-is-crypto-confluence-a-beginner-s-guide/)
+- [What Is a Crypto Screener? Filter Coins Without Hype](https://cryptobeginner.in/blog/what-is-a-crypto-screener-india-guide/)

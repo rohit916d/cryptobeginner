@@ -125,3 +125,7 @@ A moving average can help you understand the trend, but it cannot tell you when 
 ## The Bottom Line
 
 A moving average is a simple, honest tool: it takes a noisy price history and draws one smooth line through it. That line can help you see whether a trend is up, down or absent, and it can help you understand what market commentators mean by golden crosses and death crosses. What it cannot do is predict prices, time entries, or replace research and risk management. Used as a lens for understanding the market — not as a machine for generating signals — it is one of the most useful things a beginner can learn to read. Learn it slowly, practise on charts you are only watching, and remember that in India every trade also carries a 30% tax on gains and 1% TDS, so the cost of acting on a signal is always part of the decision.
+
+## Keep Learning
+
+- [Support and Resistance in Crypto: A Beginner's Guide](https://cryptobeginner.in/blog/support-and-resistance-in-crypto-india-guide/)

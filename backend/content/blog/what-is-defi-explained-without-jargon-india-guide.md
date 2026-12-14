@@ -156,3 +156,4 @@ If you found this guide useful, these related guides will help you go deeper:
 - [Crypto Savings Accounts in India: Lending Risks Explained](/blog/crypto-savings-accounts-lending-risks-india-guide/)
 - [How to Exit Crypto in India: Sell Safely & Withdraw INR](/blog/how-to-exit-crypto-in-india-sell-safely-withdraw-inr/)
 - [How to Read a Crypto Chart (Beginner's Guide)](/blog/how-to-read-a-crypto-chart/)
+- [What Is DePIN? Decentralised Physical Infrastructure Guide](https://cryptobeginner.in/blog/what-is-depin-india-guide/)

@@ -194,3 +194,4 @@ If you found this guide useful, these related guides will help you go deeper:
 - [Crypto Savings Accounts in India: Lending Risks Explained](/blog/crypto-savings-accounts-lending-risks-india-guide/)
 - [How to Read a Crypto Project Roadmap: A Beginner's Guide](/blog/how-to-read-a-crypto-project-roadmap-india-guide/)
 - [How to Use a Crypto Faucet Safely: Step-by-Step Guide](/blog/how-to-use-crypto-faucet-safely-india-guide/)
+- [What Is DePIN? Decentralised Physical Infrastructure Guide](https://cryptobeginner.in/blog/what-is-depin-india-guide/)
