@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "XRP Ledger Lending Launch Scrapped: What India Must Know"
 category: "DeFi"
 excerpt: "Ripple pulled its XRP Ledger lending votes on 1 December after a final check found issues. The December launch is off — what Indian XRP holders must know."

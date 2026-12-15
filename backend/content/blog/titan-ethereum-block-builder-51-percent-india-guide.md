@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Titan Built 51% of Ethereum Blocks: Why It Matters"
 category: "Ethereum"
 excerpt: "One builder, Titan, built 51% of Ethereum blocks in 30 days and kept 93% of builder profit. What block builders do and why Indian users should care."

@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Initia Hacked Again: $615K Lost as Blockchain Halts"
 category: "Security"
 excerpt: "Initia halted its blockchain on 10 November after a second hack in 18 days drained about $615,000. What happened, why the token surged, and the India angle."

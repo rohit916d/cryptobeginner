@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "CBI ₹26 Crore Fintech Hack: Crypto Wallet Frozen, India"
 category: "Security"
 excerpt: "CBI arrested three people over an alleged ₹26 crore AI-enabled fintech hack and froze a crypto wallet. What mule accounts mean for Indian users."

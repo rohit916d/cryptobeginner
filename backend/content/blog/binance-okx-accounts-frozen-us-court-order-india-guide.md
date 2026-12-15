@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Binance Accounts Frozen by US Court Order: India Guide"
 category: "Regulation"
 excerpt: "A US court extended a freeze on 27,304 crypto wallets at Binance and OKX — including accounts of people accused of nothing. What Indian users need to know."

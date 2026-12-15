@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Coinbase Delists 10 Tokens: What Indian Holders Must Know"
 category: "Trading"
 excerpt: "Coinbase will suspend trading in 10 tokens on 4 and 7 January 2027. What the delisting means, and what Indian holders should check before the deadline."

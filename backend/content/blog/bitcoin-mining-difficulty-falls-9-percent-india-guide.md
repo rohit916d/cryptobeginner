@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Bitcoin Mining Difficulty Falls 9.13%: India Guide"
 category: "Bitcoin"
 excerpt: "Bitcoin's mining difficulty fell 9.13% on 14 November 2026, the biggest cut since June. Here is what the retarget means for miners — and for India."

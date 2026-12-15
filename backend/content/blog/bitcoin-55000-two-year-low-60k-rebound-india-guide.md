@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Bitcoin's $55K Two-Year Low and $60K Rebound: India Guide"
 category: "Bitcoin"
 excerpt: "Bitcoin fell to $55,106 on 21 November, its lowest since September 2024, then surged back above $60,000. Why the whipsaw happened and what it means in India."

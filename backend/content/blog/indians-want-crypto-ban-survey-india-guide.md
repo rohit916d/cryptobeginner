@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "59% of Indians Want a Crypto Ban: Survey — India Guide"
 category: "Regulation"
 excerpt: "LocalCircles surveyed 43,000+ Indians: 59% favour a complete crypto ban and 82% have little or no trust in crypto. What it means for Indian users."

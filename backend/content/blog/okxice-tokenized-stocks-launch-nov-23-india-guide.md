@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "OKXICE Tokenized Stock Trading Starts 23 Nov: India Guide"
 category: "Regulation"
 excerpt: "OKX and ICE launch 24/7 tokenized US stock trading Nov 23, but 67 companies opted out and Indians can't use it. What it is and what it means for India."

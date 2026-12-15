@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Bitcoin Crashes Below $51,000: What Indians Must Know"
 category: "Bitcoin"
 excerpt: "Bitcoin fell below $51,000, lowest since February 2024, as quantum fears and $2 billion in liquidations hit. What drove the fall, and what it means for India."

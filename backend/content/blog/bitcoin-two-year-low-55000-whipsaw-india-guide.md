@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Bitcoin's Two-Year Low Near $55,000: The Whipsaw in India"
 category: "Bitcoin"
 excerpt: "Bitcoin fell to a two-year low near $55,000 on 21 November, then rebounded above $60,000 within hours. What caused the whipsaw — and what it means in India."

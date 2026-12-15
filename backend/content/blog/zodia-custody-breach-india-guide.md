@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Zodia Custody Breach: What Indian Crypto Users Must Know"
 category: "Security"
 excerpt: "Zodia Custody said an intruder accessed limited client data on 24 November. What was exposed, what was not, and what Indian users should do now."

@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Bittensor Quantum Upgrade: Dec 17 Key Switch Explained"
 category: "Security"
 excerpt: "Bittensor's quantum upgrade reaches its final step on 17 December, when block keys switch. What changes, who must act, and what Indian TAO holders should know."

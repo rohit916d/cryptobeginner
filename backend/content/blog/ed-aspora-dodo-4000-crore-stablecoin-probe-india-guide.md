@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "ED Aspora Stablecoin Probe: ₹4,000 Crore FEMA Case Explained"
 category: "Regulation"
 excerpt: "ED searched Aspora and Dodo Payments over an alleged ₹4,000 crore stablecoin remittance route. What the probe found, what FEMA says, and what it means for you."

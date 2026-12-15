@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "ED Busts HashPe Crypto Ponzi: ₹113 Crore Fraud Explained"
 category: "Security"
 excerpt: "ED has attached ₹14.16 crore in the HashPe Ponzi case — fake tokens, 1% daily-return promises and ₹112.91 crore collected. How it worked, and the red flags."

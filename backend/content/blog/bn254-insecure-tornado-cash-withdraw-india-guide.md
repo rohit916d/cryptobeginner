@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "BN254 Declared Insecure: Tornado Cash Users Told to Withdraw"
 category: "Security"
 excerpt: "The Ethereum Foundation says BN254, the curve behind Tornado Cash's privacy proofs, is now insecure. What it means for Indian users, and how to withdraw safely."

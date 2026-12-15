@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "South Korea Lets Exchanges Freeze Funds on Hack Fears"
 category: "Regulation"
 excerpt: "South Korea's regulator will let crypto exchanges freeze withdrawals when a hack is merely suspected — not only once it is confirmed. What changed, why, and what it means for Indian users."

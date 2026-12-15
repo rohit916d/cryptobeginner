@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "River Moves $1.4B Bitcoin to New Custody: India Guide"
 category: "Bitcoin"
 excerpt: "River moved 32,231 BTC (~$1.4B) into a new in-house custody system on 5 Dec. What a custody migration is, why it is not a sale, and what it means for India."

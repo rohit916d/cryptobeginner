@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "How to Read a Crypto Market Day: A Beginner's Guide to Market Structure"
 category: "Trading Basics"
 excerpt: "Learn to read any crypto market day like a student: Bitcoin's anchor role, relative strength, key levels — and how to avoid overtrading."

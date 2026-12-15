@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Predict.fun Outage Payout: 175,000 USDT Explained"
 category: "DeFi"
 excerpt: "Predict.fun will pay about 175,000 USDT after a data-feed outage hit 35 rounds. How settlement feeds work and what Indian users should learn."

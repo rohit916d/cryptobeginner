@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Bamboo Crypto App Freeze: $18.5M Locked, India Guide"
 category: "Security"
 excerpt: "Australia's Bamboo crypto app froze about $18.5M for 10,579 users. Why legal title made them unsecured creditors, and the custody lesson for India."

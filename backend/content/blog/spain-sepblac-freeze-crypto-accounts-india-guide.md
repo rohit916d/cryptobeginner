@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Spain's Sepblac Can Freeze Crypto Accounts: India Guide"
 category: "Regulation"
 excerpt: "Spain's watchdog Sepblac can now freeze crypto accounts for five days without a judge. Here is what the new decree means for Indians living in Spain."

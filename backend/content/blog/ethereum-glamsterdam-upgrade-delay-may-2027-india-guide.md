@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Ethereum Glamsterdam Delay: What May 2027 Means in India"
 category: "Ethereum"
 excerpt: "Ethereum's Glamsterdam upgrade could slip to May 2027 after developers flagged smart-contract risks. What the three timelines mean for Indian ETH users."

@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Bitcoin's Sixth Straight Weekly Loss: $62,000 Low Explained"
 category: "Bitcoin"
 excerpt: "Bitcoin fell to $62,006, a four-month low, on its way to a sixth straight weekly loss. What the Fed warned, and what it means for Indian readers."

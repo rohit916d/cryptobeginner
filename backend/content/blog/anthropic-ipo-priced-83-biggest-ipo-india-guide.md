@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Anthropic IPO at $83: World's Biggest Listing, India Guide"
 category: "Trading"
 excerpt: "Anthropic priced its IPO at $83, above its $70–$78 range, raising a record $81.3 billion. It lists on the Nasdaq today — here's the crypto angle for India."

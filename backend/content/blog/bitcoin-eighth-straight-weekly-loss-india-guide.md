@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Bitcoin's Eighth Straight Weekly Loss: India Guide"
 category: "Bitcoin"
 excerpt: "Bitcoin has now closed eight weeks in a row lower — its second-longest losing streak ever. What the streak means, what drove it, and what it means for India."

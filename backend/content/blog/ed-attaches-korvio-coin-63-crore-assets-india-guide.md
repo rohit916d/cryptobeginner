@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "ED Attaches ₹63.79 Crore in Korvio Coin Crypto Fraud Case"
 category: "Regulation"
 excerpt: "The ED has attached 26 properties worth ₹63.79 crore in the Korvio Coin fraud case. What a provisional attachment means and how the alleged Ponzi worked."

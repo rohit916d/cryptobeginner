@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Stablecoin Supply Falls $14.2B: Bitcoin's Liquidity Squeeze"
 category: "Bitcoin"
 excerpt: "Stablecoin supply fell $14.2 billion in 30 days — the fastest drain since June 2022. What it means for Bitcoin and Indian investors, explained simply."

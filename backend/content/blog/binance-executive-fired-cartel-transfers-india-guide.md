@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Binance Fired Executive Over Cartel-Linked Transfers"
 category: "Regulation"
 excerpt: "Binance knew for over a year that a Latin America executive traded with cartel-linked wallets before firing him. What Indian users should check."

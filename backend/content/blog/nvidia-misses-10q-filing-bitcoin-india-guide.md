@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Nvidia Misses 10-Q Filing: What It Means for Bitcoin"
 category: "Bitcoin"
 excerpt: "Nvidia missed its 10-Q filing, first time since 2006, and OpenAI's revenue came in flat — the AI shock behind Bitcoin's fall to $42,000, explained for India."

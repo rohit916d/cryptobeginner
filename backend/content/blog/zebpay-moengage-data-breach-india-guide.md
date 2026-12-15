@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "ZebPay MoEngage Data Breach: What Indian Users Must Know"
 category: "Security"
 excerpt: "ZebPay warned users on 21 Nov 2026 that a breach at its messaging provider MoEngage exposed contact details. Funds are safe — but the phishing risk is real."

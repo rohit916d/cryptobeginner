@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Unocoin Admits $200,000 Crypto Theft: An India Guide"
 category: "Security"
 excerpt: "Unocoin confirmed about $200,000 was stolen from three hot wallets, reversing its 'no funds lost' assurance. What happened, and what Indian users should do."

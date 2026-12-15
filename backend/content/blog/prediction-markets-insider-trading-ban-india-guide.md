@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "US May Ban Officials From Prediction Markets: Explained"
 category: "Regulation"
 excerpt: "The US House Oversight Committee says officials may be banned from prediction markets after insider-trading cases on Polymarket and Kalshi today."

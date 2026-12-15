@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Bitcoin ETF Inflows Return: $632M Ends 6-Week Outflow Streak"
 category: "Bitcoin"
 excerpt: "US spot Bitcoin ETFs took in $632 million in two days, ending a six-week outflow streak. What the reversal means — and what it doesn't — for Indian investors."

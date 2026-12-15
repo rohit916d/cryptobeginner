@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "FIU Fines Kraken ₹8.64 Crore: What Indian Users Must Know"
 category: "Regulation"
 excerpt: "India's Financial Intelligence Unit fined exchange Kraken ₹8.64 crore for anti-money-laundering violations. What happened and what Indian users should check."

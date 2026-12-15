@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Chainflip Hack: $12M Vault Drain Explained — India Guide"
 category: "Security"
 excerpt: "Chainflip lost about $12 million on 21 November 2026 — with a valid signature, not a broken contract. How it happened, and what Indian users should do."

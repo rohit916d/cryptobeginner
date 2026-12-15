@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Bitcoin Falls Below $50,000: What It Means for India"
 category: "Bitcoin"
 excerpt: "Bitcoin fell below $50,000 on 4 December for the first time since August 2024, with fear at record lows. What happened, why, and what it means for India."

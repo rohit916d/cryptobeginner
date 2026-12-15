@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "BlackRock IBIT's $541M Record Outflow: India Guide"
 category: "Bitcoin"
 excerpt: "BlackRock's IBIT saw a record $541 million outflow on 19 November — its biggest single day since launch. What ETF outflows mean for Indian investors."

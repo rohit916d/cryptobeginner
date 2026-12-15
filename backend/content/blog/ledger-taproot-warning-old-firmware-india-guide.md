@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Ledger Taproot Warning: Old Firmware Risk for India"
 category: "Security"
 excerpt: "A researcher warns Ledger devices below OS 2.6.0 may expose Taproot Bitcoin keys. What Indian users should check, update and move — and what is unconfirmed."

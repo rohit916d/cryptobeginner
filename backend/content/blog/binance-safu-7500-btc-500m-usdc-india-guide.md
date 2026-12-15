@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Binance Moves 7,500 BTC Out of SAFU Fund for $500M USDC"
 category: "Security"
 excerpt: "Binance is moving 7,500 BTC out of its SAFU emergency fund and adding $500 million in USDC. What changed, why, and what it means for Indian users."

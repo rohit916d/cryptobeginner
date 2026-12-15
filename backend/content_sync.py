@@ -115,6 +115,7 @@ async def _sync_collection(db, collection_name, kind, logger=None):
                     "excerpt": meta.get("excerpt") or "",
                     "cover_image": meta.get("cover_image") or "/covers/crypto.jpg",
                     "faqs": meta.get("faqs") or [],
+                    "noindex": bool(meta.get("noindex")),
                     "ai_generated": False,
                 }
             )

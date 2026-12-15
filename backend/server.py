@@ -1503,7 +1503,7 @@ async def sitemap():
     ).sort("created_at", -1).to_list(5000)
 
     blogs = await db.blog.find(
-        {},
+        {"noindex": {"$ne": True}},
         {"slug": 1, "updated_at": 1, "created_at": 1}
     ).sort("created_at", -1).to_list(5000)
 

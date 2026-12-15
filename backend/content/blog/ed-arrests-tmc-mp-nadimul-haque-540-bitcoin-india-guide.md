@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "ED Arrests TMC MP Nadimul Haque in 540-Bitcoin Case"
 category: "Regulation"
 excerpt: "The ED arrested TMC MP Nadimul Haque on 7 December and says it traced 540 Bitcoins moved to unknown wallets — here is what the case is, and is not, about."

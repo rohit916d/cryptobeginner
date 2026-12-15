@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Bitcoin Whales Flood Exchanges With $1.2B: India Guide"
 category: "Bitcoin"
 excerpt: "Large Bitcoin holders moved ~40,000 BTC in a week while exchange balances rose ~20,505 BTC. What whale inflows mean — and don't mean — for readers in India."

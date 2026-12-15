@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Bithumb Data Breach Widened: 15 Days, Passports Exposed"
 category: "Security"
 excerpt: "Bithumb now says its October breach lasted 15 days, not one hour, and exposed passports, bank details and wallet addresses. What changed, and what to check."

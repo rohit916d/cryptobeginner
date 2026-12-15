@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Binance Dusts 23,500 Bitcoin Addresses With Court Order"
 category: "Regulation"
 excerpt: "Binance's lawyers served a $6.5B court order by sending tiny Bitcoin payments to 23,500 wallets. How on-chain service works and what Indian users should know."

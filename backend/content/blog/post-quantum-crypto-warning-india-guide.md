@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Post-Quantum Crypto Alert: What Indian Users Must Know"
 category: "Security"
 excerpt: "Big Tech and the NSA urged faster post-quantum migration after an AI found a new lattice attack. Nothing is broken — but crypto fell. What it means for India."

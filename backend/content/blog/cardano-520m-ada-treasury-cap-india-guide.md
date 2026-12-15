@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Cardano Proposes 520M ADA Treasury Cap: India Guide"
 category: "Blockchain"
 excerpt: "Cardano delegates are voting on a 520 million ADA treasury cap for 2027. What the limit means, how DRep voting works, and the India angle explained."

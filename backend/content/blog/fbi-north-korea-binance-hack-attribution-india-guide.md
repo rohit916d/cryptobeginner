@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "FBI Blames North Korea for Binance $6.3B Hack: India Guide"
 category: "Security"
 excerpt: "The FBI has formally blamed North Korea's TraderTraitor for Binance's $6.3B hack. What the attribution changes, and what Indian users should check next."

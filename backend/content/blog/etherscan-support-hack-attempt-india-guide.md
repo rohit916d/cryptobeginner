@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Etherscan Support Hack Attempt: What Indian Users Must Know"
 category: "Security"
 excerpt: "Etherscan says attackers tried to break into its Freshworks support system on 18 November. No breach is confirmed — but fake-support phishing is the real risk."

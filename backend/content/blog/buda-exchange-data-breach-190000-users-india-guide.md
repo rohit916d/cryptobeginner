@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Buda Data Breach: 190,000 Users Exposed — India Guide"
 category: "Security"
 excerpt: "Buda says a guessed password exposed billing data for 190,000 users. What was taken, what stayed safe, and what Indian crypto users should check now."

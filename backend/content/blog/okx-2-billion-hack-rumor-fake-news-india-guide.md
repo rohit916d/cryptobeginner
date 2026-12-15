@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "OKX $2 Billion Hack Rumour Is Fake News: India Guide"
 category: "Security"
 excerpt: "A viral post claimed OKX lost over $2 billion. CEO Star Xu called it fake news, and on-chain checks found no drains. How to verify the next claim."

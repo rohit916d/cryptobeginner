@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "FinCEN Breach: US Crypto Watchdog Hacked — India Guide"
 category: "Regulation"
 excerpt: "FinCEN, the bureau policing crypto money laundering, confirmed unauthorised access to its systems on 24 November. What happened, and what it means for India."

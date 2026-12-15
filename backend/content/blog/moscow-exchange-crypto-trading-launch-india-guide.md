@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Moscow Exchange Launches Regulated Crypto Trading in Russia"
 category: "Regulation"
 excerpt: "Moscow Exchange opened Russia's first regulated crypto market on 1 Dec 2026 — BTC, ETH and USDT trade, but USDT carries a 22% VAT. What it means for India."

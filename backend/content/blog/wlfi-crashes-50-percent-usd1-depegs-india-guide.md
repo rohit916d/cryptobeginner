@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "WLFI Crashes 50% as USD1 Stablecoin Depegs: India Guide"
 category: "DeFi"
 excerpt: "WLFI fell over 50% in a day to record lows and USD1 slipped below $1 as Justin Sun alleged fraud. What happened, and what Indian holders should know."

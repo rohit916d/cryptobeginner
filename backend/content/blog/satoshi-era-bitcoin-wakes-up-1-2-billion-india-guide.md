@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Satoshi-Era Bitcoin Wakes Up: $1.2B Moves After 7 Years"
 category: "Bitcoin"
 excerpt: "Over 1,200 wallets silent for seven years moved ~28,000 Bitcoin worth $1.2 billion in three days, including Satoshi-era coins. What it means for India."

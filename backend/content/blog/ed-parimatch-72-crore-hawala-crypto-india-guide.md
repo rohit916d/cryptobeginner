@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "ED Attaches ₹72 Crore in Parimatch Hawala-Crypto Probe"
 category: "Regulation"
 excerpt: "ED attached ₹72 crore in the Parimatch probe after tracing ₹300 crore through hawala operators into USDT sent overseas. How the trail worked."

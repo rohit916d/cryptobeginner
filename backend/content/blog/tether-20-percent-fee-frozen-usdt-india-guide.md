@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Tether Sought 20% Fee From Hack Victims: India Guide"
 category: "Regulation"
 excerpt: "Bloomberg reported Tether sought a 20% fee from some hack victims before returning frozen USDT. What it found, and what it means for Indian USDT holders."

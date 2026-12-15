@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Tether Excess Reserves Fall to $6B: USDT Safety Guide"
 category: "Regulation"
 excerpt: "Tether says its excess reserves fell to just over $6 billion from $7.95 billion in September. What that means for USDT holders in India, explained simply."

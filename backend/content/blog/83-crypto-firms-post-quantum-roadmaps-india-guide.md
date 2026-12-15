@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "83 Crypto Firms Pledge Post-Quantum Security Roadmaps"
 category: "Security"
 excerpt: "Coinbase, PayPal, Ripple and 80 other crypto firms pledged to publish post-quantum security roadmaps. What the promise means — and does not — for India."

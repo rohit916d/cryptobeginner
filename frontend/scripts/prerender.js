@@ -102,6 +102,7 @@ function buildPage(tpl, opts) {
   h = setMeta(h, "property", "og:title", opts.title);
   h = setMeta(h, "property", "og:description", opts.desc);
   h = setMeta(h, "property", "og:url", opts.url);
+  if (opts.robots) h = setMeta(h, "name", "robots", opts.robots);
   if (opts.ogType) h = setMeta(h, "property", "og:type", opts.ogType);
   if (opts.ogImage) h = setMeta(h, "property", "og:image", opts.ogImage);
   h = setCanonical(h, opts.url);
@@ -266,6 +267,9 @@ ${relatedHtml}
       jsonLd,
       ogType: "article",
       ogImage: p.fm.cover_image ? ORIGIN + p.fm.cover_image : undefined,
+      // Frontmatter `noindex: true` (dated-news tranche, 2026-12-15):
+      // page stays live, links still followed, Google drops it from index.
+      robots: p.fm.noindex ? "noindex,follow" : undefined,
     });
   }
   console.log("[prerender] post pages written");

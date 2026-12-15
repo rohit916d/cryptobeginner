@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "How U.S. Inflation Reports Move Bitcoin's Price: A Beginner's Explainer"
 category: "Bitcoin"
 excerpt: "Why an inflation report from Washington can shake Bitcoin's price — and how beginners should think about macro news without getting played."

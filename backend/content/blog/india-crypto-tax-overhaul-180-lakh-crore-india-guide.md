@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "India Crypto Tax Overhaul Could Unlock ₹1.80 Lakh Crore"
 category: "Regulation"
 excerpt: "A TIOL report says reforming India's crypto tax could raise ₹1.80 lakh crore, as 95% of trading moved offshore. What changes, and what does not."

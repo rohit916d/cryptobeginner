@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "What Is a Fair Launch in Crypto? A Beginner's Guide"
 category: "Trading"
 excerpt: "No presale, no insider allocation — a fair launch gives every buyer the same chance. Learn how it works, the risks, and how Indian beginners can spot one."

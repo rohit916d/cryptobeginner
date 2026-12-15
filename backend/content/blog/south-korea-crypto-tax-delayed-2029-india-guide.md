@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "South Korea Delays Crypto Tax to 2029: India Guide"
 category: "Regulation"
 excerpt: "South Korea's parliament voted on 2 December to delay its 22% crypto tax to 2029 — the fourth delay — and added a 3-year loss carryforward for investors."

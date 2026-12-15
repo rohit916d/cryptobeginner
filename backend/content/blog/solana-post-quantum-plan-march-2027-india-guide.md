@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Solana Goes Post-Quantum: March 2027 Mainnet Target"
 category: "Security"
 excerpt: "Solana set March 31, 2027 to bring post-quantum asset security to mainnet, with consensus following by end-2027. What it means for Indian SOL holders."

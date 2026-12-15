@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "ED Searches 10 Tamil Nadu Sites in ₹400 Crore Crypto Fraud"
 category: "Regulation"
 excerpt: "The ED searched 10 Tamil Nadu locations on 9 December in the ₹400 crore crypto-fraud probe. What the searches targeted and what Indian users should know."

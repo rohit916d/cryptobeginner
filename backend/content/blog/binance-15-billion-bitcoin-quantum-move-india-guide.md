@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Binance Moved $15B of Bitcoin to Quantum-Safe Addresses"
 category: "Security"
 excerpt: "Binance moved 340,525 BTC — about $15 billion — into eight hashed SegWit addresses. Galaxy Research says quantum-exposed Bitcoin fell below 7 million coins."

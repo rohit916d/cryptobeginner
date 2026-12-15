@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Metaplanet May Sell 15% of Its Bitcoin: India Guide"
 category: "Bitcoin"
 excerpt: "Metaplanet may sell 15% of its Bitcoin and moved $912M of coins in five hours. What the second-largest corporate holder's U-turn means for Indian investors."

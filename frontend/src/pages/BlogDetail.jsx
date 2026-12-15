@@ -81,7 +81,7 @@ export default function BlogDetail() {
     canonical: typeof window !== "undefined" ? SITE_ORIGIN + window.location.pathname : undefined,
     image: absImage(post?.cover_image),
     type: "article",
-    robots: notFound ? "noindex,follow" : "index,follow",
+    robots: notFound || post?.noindex ? "noindex,follow" : "index,follow",
     jsonLd: post ? [
       {
         "@type": "BlogPosting",

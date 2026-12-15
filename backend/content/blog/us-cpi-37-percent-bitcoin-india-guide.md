@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "US CPI Holds at 3.7%: What It Means for Crypto in India"
 category: "Bitcoin"
 excerpt: "US CPI inflation held at 3.7% in November, exactly as forecast, a day after the Fed raised rates. What the print means for crypto beginners in India."

@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Bitcoin Below $65,000: $1.9B Liquidations Explained"
 category: "Bitcoin"
 excerpt: "Bitcoin fell to $63,320 on 14 November 2026 — below $65,000 for the first time since August — as $1.9 billion in leveraged positions was wiped out in 24 hours."

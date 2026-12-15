@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Why Nvidia CEO's Resignation Pushed Bitcoin Below $72,000"
 category: "Bitcoin"
 excerpt: "Nvidia's Jensen Huang resigned on 12 November, AI stocks sold off, and Bitcoin fell below $72,000 for the first time since August. What happened, and why."

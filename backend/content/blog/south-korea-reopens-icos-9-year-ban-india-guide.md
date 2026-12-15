@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "South Korea Reopens ICOs After 9-Year Ban: India Guide"
 category: "Regulation"
 excerpt: "South Korea tabled a bill to end its nine-year ICO ban, with disclosure rules and bank-led won stablecoins. Here is what the draft means for Indian users."

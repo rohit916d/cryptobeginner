@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "US 401(k) Crypto Rule: What India's Investors Must Know"
 category: "Regulation"
 excerpt: "The US finalized a rule letting 401(k) retirement plans offer crypto funds. What it actually allows, what it doesn't, and what it means for Indian investors."

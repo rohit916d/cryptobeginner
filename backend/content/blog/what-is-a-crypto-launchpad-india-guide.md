@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "What Is a Crypto Launchpad? New Token Sales Explained"
 category: "Trading"
 excerpt: "A crypto launchpad is where new tokens first go on sale. Learn how launchpads work, their risks, and what Indian beginners must check before joining one."

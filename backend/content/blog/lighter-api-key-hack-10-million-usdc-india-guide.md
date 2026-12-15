@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Lighter API Key Hack: $10M USDC Stolen, India Guide"
 category: "Security"
 excerpt: "A leaked API key let an attacker move $10.4M in USDC out of Lighter via a public pool — no withdrawal needed. What API keys are, and how to lock yours down."

@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Ledger Nano Gen5 India Launch: Price, Features, Safety"
 category: "Wallets"
 excerpt: "Ledger Nano Gen5 has launched in India at ₹23,499 with an E Ink touchscreen. What it does, how hardware wallets work, and what beginners should check."

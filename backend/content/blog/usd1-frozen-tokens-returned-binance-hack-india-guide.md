@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Frozen USD1 Returns to Binance: How Stablecoin Freezes Work"
 category: "Security"
 excerpt: "World Liberty Financial returned 27.8 million frozen USD1 to Binance via admin privileges. How stablecoin freezes work — and what it means for Indian users."

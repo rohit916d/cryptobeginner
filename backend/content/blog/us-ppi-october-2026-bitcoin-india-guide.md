@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "US PPI Cooler Than Expected: Bitcoin Bounces Back in India"
 category: "Bitcoin"
 excerpt: "October US producer prices rose 0.3%, below the 0.4% forecast, and Bitcoin bounced above $70,000. What PPI is, why it moved crypto, and what it means in India."

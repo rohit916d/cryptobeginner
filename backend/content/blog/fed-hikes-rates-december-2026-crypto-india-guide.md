@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Fed Hikes Rates to 4.00%–4.25%: Crypto Impact in India"
 category: "Regulation"
 excerpt: "The Fed raised rates to 4.00%–4.25% 9 Dec 2026 and signalled two more hikes in 2027. Bitcoin reclaimed $50,000, then slipped — what it means for Indian users."

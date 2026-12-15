@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Binance Pledges $10M for Post-Quantum Security: India Guide"
 category: "Security"
 excerpt: "Binance has committed at least $10 million to post-quantum security and started moving cold-wallet funds to fresh addresses. What it means for Indian users."

@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "BWA Budget 2027 Crypto Tax Recommendations: India Guide"
 category: "Regulation"
 excerpt: "BWA asked the Finance Ministry to rethink India's crypto tax rules ahead of Budget 2027 — lower 1% TDS, loss set-off, and a review of the 30% tax."

@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "THORChain Halts Swaps After 10 ETH Bug: India Guide"
 category: "DeFi"
 excerpt: "A 10 ETH refund error after an Ethereum reorganisation halted THORChain swaps on 10 networks and delayed Binance-hack laundering. What happened, explained."

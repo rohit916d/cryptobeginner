@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "ED Raids ₹70 Crore Safe Investment Plan Fraud: India Guide"
 category: "Security"
 excerpt: "ED searched 8 locations in J&K and Punjab on 27 November over an alleged ₹70 crore 'Safe Investment Plan' fraud. What happened — and the red flags."

@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Bitcoin Crashes to $42,000: What It Means for India"
 category: "Bitcoin"
 excerpt: "Bitcoin crashed to $42,000 — its lowest since February 2024 — as $3.62 billion in leveraged positions was wiped out. What happened and what it means for India."

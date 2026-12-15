@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Saylor Rejects Bitcoin Coin Freeze in Quantum Debate"
 category: "Bitcoin"
 excerpt: "Michael Saylor rejects any Bitcoin coin freeze and backs optional post-quantum signatures instead. What his 'Quantum Transition' means for Indian holders."

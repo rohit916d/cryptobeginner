@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Abu Dhabi Court Sets 6-Week Deadline for Binance Hack Funds"
 category: "Regulation"
 excerpt: "Abu Dhabi's ADGM court kept a six-week deadline for companies holding Binance hack funds to hand them over. What the ruling means for Indian users."

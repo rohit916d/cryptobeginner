@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Liquid Network Hackers Move 598.5 BTC After 3 Months"
 category: "Security"
 excerpt: "Liquid Network's hackers moved 598.5 BTC on 28 November after three months of silence. What happened, and what Indian users should take from it."
