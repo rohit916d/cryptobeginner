@@ -15,6 +15,8 @@ faqs:
     answer: "Only download exchange apps from the official Google Play Store or Apple App Store listing linked from the exchange's own website — never from links sent on WhatsApp or Telegram. Check that the URL matches the official domain exactly (watch for lookalike spellings). A real exchange will never call you asking for your password, OTP, or seed phrase. When in doubt, contact support through the official website or app only."
 ---
 
+**Short answer:** the seven crypto scams that target Indians most often are (1) fake exchange customer support, (2) Telegram "doubling" and guaranteed-return schemes, (3) fake UPI payment proofs in P2P trading, (4) fake crypto and "mining" apps, (5) KYC and regulatory impersonation, (6) pig-butchering (romance plus investment), and (7) fake airdrops and seed-phrase phishing. Every one of them depends on rushing you — a genuine exchange, bank or government office will never ask for your seed phrase, OTP or a "verification" payment.
+
 Every week, thousands of Indians learn about crypto the painful way — through a scam. The stories repeat like clockwork: a "customer care executive" calls about a stuck withdrawal, a Telegram guru promises to double your money in a week, or a WhatsApp message from a stranger turns into a romance that ends with an empty wallet. India's crypto boom has created millions of first-time investors, and scammers have built an entire industry around them.
 
 This guide walks you through the seven scams that target Indian crypto users most often, why they work, and the concrete steps that keep you safe. No hype, no jargon — just a practical shield.

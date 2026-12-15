@@ -15,8 +15,6 @@ faqs:
     answer: "Yes, transfers should still be reported correctly in Schedule VDA with their dates, cost, and consideration, even when the result is a loss. Complete records also help you match 1% TDS credits in Form 26AS and the Annual Information Statement."
 ---
 
-# Can You Set Off Crypto Losses in India? Rules Explained
-
 Many Indian beginners ask the same question at tax time: can you set off crypto losses against your crypto gains, the way losses sometimes work elsewhere in tax filing? The short answer is no, and that single rule surprises people more than the 30% tax itself. This guide explains what set off means, how India's rules for virtual digital assets treat losses, and why a year that felt like a net loss overall can still produce a tax bill.
 
 > **Educational content only.** This is not financial advice. Crypto markets are volatile — never invest money you can't afford to lose. Tax rules change — consider consulting a qualified tax professional for your own filing.

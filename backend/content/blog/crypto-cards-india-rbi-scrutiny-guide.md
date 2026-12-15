@@ -15,6 +15,8 @@ faqs:
     answer: "Spending crypto is generally treated as disposing of it, which can trigger tax on any gain, and India's crypto tax framework applies a flat 30% rate on gains with 1% TDS on many transfers, with no set-off of losses. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing, and keep a record of every card payment."
 ---
 
+**Short answer:** there is no RBI-licensed crypto card issued in India. The cards some Indian residents use are offshore prepaid cards funded with crypto, and as of November 2026 the RBI and FIU are examining them closely — which means balances on such cards carry regulatory, tax-reporting and sudden-freeze risks that a normal Indian bank debit card does not.
+
 Crypto cards in India have gone from a quiet workaround used by a small group of tech-savvy users to a topic the country's financial regulators are now examining closely. According to a report published by The Economic Times on 2 November 2026, the Reserve Bank of India (RBI) and the Financial Intelligence Unit (FIU) are looking into offshore prepaid crypto cards that some Indian residents have been using for everyday spending — online shopping, mobile recharges, flight bookings, and even cash withdrawals from ATMs.
 
 If you have seen these cards mentioned online, or wondered whether you could simply load crypto onto a card and spend it like rupees, this guide explains what is actually happening, how the cards work, why regulators are concerned, and what the risks are for Indian users. It is an explainer, not a recommendation: nothing here encourages you to get or use such a card.

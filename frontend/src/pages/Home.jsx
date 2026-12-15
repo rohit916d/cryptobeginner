@@ -188,6 +188,12 @@ export default function Home() {
             <Link to="/blog/how-to-buy-your-first-bitcoin-in-india" className="text-[#C8F169] hover:underline">How to Buy Your First Bitcoin in India</Link>
             {" · "}
             <Link to="/blog/7-common-crypto-scams-targeting-indians" className="text-[#C8F169] hover:underline">7 Common Crypto Scams in India</Link>
+            {" · "}
+            <Link to="/blog/crypto-tax-india-30-percent-1-percent-tds" className="text-[#C8F169] hover:underline">Crypto Tax in India: 30% + 1% TDS</Link>
+            {" · "}
+            <Link to="/blog/usdt-premium-india-guide" className="text-[#C8F169] hover:underline">Why USDT Costs More in India</Link>
+            {" · "}
+            <Link to="/blog/can-you-set-off-crypto-losses-india-guide" className="text-[#C8F169] hover:underline">Can You Set Off Crypto Losses?</Link>
           </p>
         </div>
         </Reveal>
