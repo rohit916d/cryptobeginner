@@ -54,6 +54,8 @@ If set off were allowed, you would net the two results: ₹30,000 minus ₹20,00
 
 Notice also what the 1% TDS does here. TDS would have been deducted on the sale amounts of both transfers, including the one that ended in a loss, because TDS is charged on consideration, not on profit. Those TDS amounts are credits you claim in the return — they are not lost — but claiming them correctly depends on matching every credit to your PAN records.
 
+Put numbers on that TDS: 1% of the ₹80,000 sale is ₹800, and 1% of the ₹40,000 loss-making sale is ₹400 — ₹1,200 in total credited against your PAN. Your tax on the ₹30,000 gain is ₹9,000 plus 4% cess (₹360), so ₹9,360 before surcharge. The ₹1,200 TDS credit then reduces what you actually pay with the return to ₹8,160. The loss still gives no deduction, but the TDS taken on the loss-making sale is not wasted — it comes back to you as credit or refund, provided it appears in Form 26AS and you claim it. This is why selling at a loss still creates paperwork worth keeping: the sale record, the TDS entry and the Schedule VDA row all have to match. For the complete picture of how gains, losses and TDS combine across a year, see our main [crypto tax in India guide](/blog/crypto-tax-india-30-percent-1-percent-tds).
+
 ## Crypto Losses Compared With Shares
 
 The contrast with shares helps explain why the crypto rule catches people out. The table below is a simplified comparison of the general approach, not a complete statement of either tax regime.

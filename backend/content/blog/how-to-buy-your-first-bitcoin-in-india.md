@@ -126,6 +126,24 @@ Buying Bitcoin isn't free, but the costs are modest:
 
 Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
 
+### What a ₹1,000 first buy actually costs
+
+Percentages are abstract; rupees are not. Here is the same first purchase at beginner size, using typical Indian exchange ranges (your exchange's exact fees will differ — check its fee page before depositing):
+
+| Step | What happens | Typical cost on ₹1,000 |
+|---|---|---|
+| UPI deposit | ₹1,000 lands in your exchange wallet | Usually ₹0 |
+| Buy order | Trading fee of roughly 0.1%–0.5% | About ₹1–₹5 |
+| Spread | The buy price is slightly above the mid-market price | A few rupees, varies |
+| Holding | No tax while you simply hold | ₹0 |
+| Later sale | 1% TDS deducted from the sale amount; 30% tax only on any profit | ₹10 TDS on a ₹1,000 sale, credited against your tax |
+
+Two lessons hide in that table. First, at learning size the costs are tiny — the real risk is price movement and mistakes, not fees. Second, the 1% TDS on a sale is not an extra tax: it is an advance payment credited to your PAN and adjusted when you file, as our [crypto tax guide](/blog/crypto-tax-india-30-percent-1-percent-tds) explains with a full worked example.
+
+### KYC reality check for first-time buyers
+
+Account opening on an FIU-registered Indian exchange normally means PAN, Aadhaar-based verification and a selfie or liveness check, and the name on your bank account must match your exchange account — deposits from someone else's account are commonly rejected or frozen for review. Verification can take minutes, but mismatched names, blurry documents or an address that differs between PAN and Aadhaar can stretch it to days, so use the same spelling everywhere and keep the registered mobile number active for OTPs. If an app or agent offers to skip KYC for a fee, walk away: that is exactly the unregulated route enforcement agencies target, and our guide to [KYC on crypto exchanges in India](/blog/kyc-on-crypto-exchanges-india-guide) explains why the check exists.
+
 ## After You Buy: A Simple Safety Routine for the First Week
 
 The purchase itself takes a minute. What actually protects you is the short routine that follows it — most first-time losses in India happen after buying, not during it.

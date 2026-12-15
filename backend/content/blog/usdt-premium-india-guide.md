@@ -122,6 +122,21 @@ A daily index like the one published by The Crypto Times does this calculation e
 
 **Try it yourself:** our free [USDT Premium Calculator](/tools/usdt-premium-calculator/) does this maths for you — enter the USDT price on your exchange and today's USD/INR rate, and it shows the premium percentage, your effective cost per dollar, and how much extra the premium adds to a purchase of any size. It is an educational tool only: it uses the numbers you type, fetches no live prices, and recommends no exchange or trade.
 
+## The Premium in Rupees: What It Does to ₹10,000
+
+Percentages understate how the premium feels. Take a round ₹10,000 and a dollar reference rate of ₹94.64 (the 5 November 2026 reading used above) purely as an illustration:
+
+| Premium | USDT price | USDT you get for ₹10,000 | Shortfall vs dollar rate |
+|---|---|---|---|
+| 0% | ₹94.64 | About 105.7 USDT | None |
+| 3% | About ₹97.48 | About 102.6 USDT | About 3.1 USDT |
+| 6% | About ₹100.32 | About 99.7 USDT | About 6.0 USDT |
+| 9% | About ₹103.16 | About 96.9 USDT | About 8.7 USDT |
+
+At a 6% premium, roughly ₹570 of your ₹10,000 is absorbed by the gap before any exchange fee or tax. That does not automatically make buying wrong — if you later sell USDT at a similar premium, much of the gap comes back in rupees — but it does mean the premium's movement between your buy and your sell is part of your result, alongside the coin's own price. Beginners who compare only the dollar price of a coin miss this entirely.
+
+As a rough reading guide from 2026's experience in this article: a premium near 0–2% means onshore supply is comfortable; 3–6% has been India's elevated normal through much of late 2026; and spikes above 8% have coincided with enforcement actions or sudden demand surges, like June 2026. These bands describe what happened, not what will happen next — the premium is a market reading, not a forecast. To see where today's gap sits, run your exchange's USDT price through our [USDT Premium Calculator](/tools/usdt-premium-calculator/), and if stablecoins themselves are new to you, start with [stablecoins explained](/blog/stablecoins-explained).
+
 ## The Bottom Line
 
 USDT costs about 6% more in India than a dollar does, and the reason is structural. India buys more crypto than it sells, while a 30% tax on gains, 1% TDS on transfers and cautious banking make it harder for fresh USDT to flow in. When demand outruns supply, buyers pay more rupees per token than the dollar rate implies. Enforcement actions that tighten supply — like the ED's June 2026 searches in Bengaluru — can push the premium past 8.5% in a weekend, and through October and into November 2026 it has stayed elevated, between 5% and 7%.

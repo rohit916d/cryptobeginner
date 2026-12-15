@@ -19,6 +19,8 @@ Paying tax on your crypto profits is not the fun part of investing — but ignor
 
 > **Educational content only.** This is not financial advice or tax advice. Crypto tax rules in India are strict — consider consulting a qualified tax professional (CA) for your specific situation.
 
+*Updated 15 December 2026: added a full-year worked example combining a gain, a loss and TDS credits. The 30% rate and 1% TDS described here were current as of December 2026 — verify the latest rules before filing.*
+
 *Tax note: the 30% rate and 1% TDS described here were current as of September 2026. Tax rules can change — verify the latest rules before filing.*
 
 ## The Short Version: Two Things That Hit Your Wallet
@@ -160,6 +162,26 @@ For crypto traders, the practical challenge is estimation: you cannot know your 
 This is a summary of how the system works, not personal tax advice — the exact calculation depends on your full income picture. Our guide to [crypto advance tax](/blog/crypto-advance-tax-india-quarterly-payments-guide) walks through the quarterly schedule in detail, and a CA can confirm your instalments before each due date.
 
 *Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.*
+
+## A Full Year in One Example: Gain, Loss and TDS Together
+
+Single-trade examples hide the part that surprises beginners: how a gain, a loss and TDS credits combine across a full financial year. Imagine these three transfers (rounded teaching numbers, not real prices):
+
+| Transfer | Bought for | Sold for | Result | 1% TDS on sale |
+|---|---|---|---|---|
+| Bitcoin | ₹2,00,000 | ₹2,80,000 | Gain ₹80,000 | ₹2,800 |
+| Altcoin A | ₹60,000 | ₹35,000 | Loss ₹25,000 | ₹350 |
+| Altcoin B | ₹40,000 | ₹52,000 | Gain ₹12,000 | ₹520 |
+
+Now the tax maths, step by step:
+
+1. **Add only the gains.** ₹80,000 + ₹12,000 = ₹92,000. The ₹25,000 loss is ignored — [losses cannot be set off](/blog/can-you-set-off-crypto-losses-india-guide), even against gains in the same year.
+2. **Apply 30%.** 30% of ₹92,000 = ₹27,600. Add 4% health and education cess (₹1,104) and the tax is ₹28,704, before any surcharge that may apply at higher incomes.
+3. **Subtract TDS already deducted.** Total TDS across the three sales is ₹2,800 + ₹350 + ₹520 = ₹3,670. That amount is credited against your PAN, so the balance payable with your return is ₹28,704 − ₹3,670 = **₹25,034**.
+4. **Report every transfer.** All three rows — including the loss — go into Schedule VDA with acquisition and transfer dates, cost and consideration. Match the ₹3,670 against Form 26AS and your Annual Information Statement before filing.
+5. **Watch advance tax.** If your total tax liability for the year (crypto plus other income) crosses ₹10,000, advance tax instalments apply during the year, not just at filing time. Our [advance tax guide](/blog/crypto-advance-tax-india-quarterly-payments-guide) walks through the quarterly dates.
+
+Notice what this example shows: your combined trading result was ₹67,000 ahead (₹80,000 − ₹25,000 + ₹12,000), but tax was calculated on ₹92,000 of gains. That gap is the single most important thing to understand about crypto tax in India, and it is why frequent trading between many coins can produce a tax bill that feels larger than the profit.
 
 ## Next Steps
 
