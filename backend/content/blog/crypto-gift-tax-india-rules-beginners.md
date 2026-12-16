@@ -138,6 +138,8 @@ A genuine gift involves no payment in return, so it is generally not treated as 
 
 The 1% TDS under Section 194S applies to payments made for the transfer of a VDA — that is, when someone pays for crypto. A gift has no payment or consideration, so TDS generally does not apply to the gift itself. TDS typically enters the picture later, when the receiver sells the gifted crypto for consideration, usually through an Indian exchange. Record the gift's date and value so the later sale is easy to report.
 
+Gifting crypto directly is different from handing someone a prepaid card — [crypto gift cards in India](/blog/what-are-crypto-gift-cards-india-guide/) explains how the cards work and where the scams hide.
+
 ## Keep Learning
 
 - [NRI Crypto Rules in India: Accounts, Tax and FEMA Guide](/blog/nri-crypto-rules-india-accounts-tax-fema-guide/) — a beginner-friendly guide to nri crypto rules in india

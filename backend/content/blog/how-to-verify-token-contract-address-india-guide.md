@@ -137,6 +137,8 @@ On the project's official website, its official documentation, or its verified s
 
 No. Verification only proves you are looking at the genuine token, not a lookalike copy. The real project can still be risky, its price can still fall sharply, and its contract can still contain features you do not understand. Treat verification as a necessary first check, never as a safety certificate.
 
+Verifying a contract matters even more when bots trade it instantly — [crypto sniper bots](/blog/what-are-sniper-bots-in-crypto-india-guide/) covers the launch mechanics behind the hype.
+
 ## Keep Learning
 
 - [What Is Address Poisoning? Lookalike Address Scam Guide](/blog/what-is-address-poisoning-india-guide/) — explains what address poisoning is and why it matters

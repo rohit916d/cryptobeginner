@@ -142,6 +142,27 @@ DeFi takes jobs banks have done for centuries — exchanging, lending, borrowing
 **Next steps:** Read our side-by-side comparison in [DeFi vs Traditional Finance](/blog/defi-vs-traditional-finance), understand the platform most DeFi runs on in [Ethereum Explained](/blog/ethereum-explained-beyond-cryptocurrency-india-guide), and master [storing crypto safely](/blog/how-to-store-crypto-safely-india-beginners-guide) before moving any funds into a wallet of your own.
 
 
+If the DeFi side still feels abstract, start from the familiar end: [what CeFi means in India](/blog/what-is-cefi-india-guide/) explains the centralised model most Indian apps use.
+
+DeFi lending is also starting to touch off-chain collateral — [real-world assets (RWA) in crypto](/blog/what-are-real-world-assets-rwa-india-guide/) explains what that means and what can go wrong.
+
+One advanced DeFi idea beginners meet early is the token that tracks something else — [synthetic assets in crypto](/blog/what-are-synthetic-assets-india-guide/) explains the collateral behind the tracking.
+## What a Small DeFi Test Actually Costs in Rupees
+
+Gas-fee warnings stay abstract until you price a real round trip. Here is an illustrative example — the numbers are round figures to show the arithmetic, not live quotes, because network fees change minute to minute.
+
+| Step | Illustrative cost |
+|---|---|
+| Buy ₹5,000 of a stablecoin on an Indian exchange (spread + fee, roughly 1%) | ~₹50 |
+| Withdraw to your own wallet (network/withdrawal fee) | ~₹100–₹400 depending on network |
+| Approve + swap on a DeFi app (two transactions) | ~₹40–₹600 depending on network congestion |
+| Swap back and return to the exchange | another ~₹140–₹1,000 |
+| **Total friction on a ₹5,000 test** | **roughly ₹330–₹2,050 (about 7%–41%)** |
+
+Two lessons fall out of the table. First, fixed network fees punish small amounts: the same round trip on ₹50,000 costs roughly the same rupees in gas, so the percentage shrinks — which is exactly why beginners should learn DeFi by watching first, not by moving real money in small pieces. Second, the expensive step is rarely the swap itself; it is moving between the rupee world and the on-chain world. Anyone quoting you a DeFi return without showing this full round-trip cost is showing you half the maths. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described on this site were current as of September 2026. Verify the latest rules before filing, and remember DeFi swaps are still taxable transfers in India.
+
+
+
 ## Keep Learning
 
 If you found this guide useful, these related guides will help you go deeper:

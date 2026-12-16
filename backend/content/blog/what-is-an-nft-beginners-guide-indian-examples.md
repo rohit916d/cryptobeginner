@@ -128,6 +128,10 @@ Keep building your foundation with [our free beginner track](/learn) — wallets
 *Disclaimer: This article is for educational purposes only and does not constitute financial advice. Always do your own research before interacting with any NFT or cryptocurrency project.*
 
 
+Fan tokens sit next to NFTs in the collectibles corner of crypto — [how fan tokens work](/blog/what-are-fan-tokens-india-guide/) explains why a token tied to a team or creator is not the same as owning a share of it.
+
+Creators use both NFTs and social tokens to reach fans; [what social tokens are](/blog/what-are-social-tokens-india-guide/) covers the fungible-token version and its risks.
+
 ## Keep Learning
 
 If you found this guide useful, these related guides will help you go deeper:

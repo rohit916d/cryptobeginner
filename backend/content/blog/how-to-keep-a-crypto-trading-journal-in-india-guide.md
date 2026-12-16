@@ -187,3 +187,5 @@ No. A simple spreadsheet or even a notebook works perfectly. What matters is con
 ### Can my trading journal help with crypto tax filing in India?
 
 Yes, and this is one of its biggest benefits. Each journal row already holds the date, price, quantity and fees for a trade — exactly the details Schedule VDA of your income tax return asks for. Keep the journal for at least eight years, export your exchange statements too, and match the 1% TDS shown on your trades with Form 26AS or AIS before filing.
+
+Some journal tools connect through exchange APIs, so understand [crypto API keys and their risks](/blog/what-are-crypto-api-keys-india-guide/) before granting any tool access.

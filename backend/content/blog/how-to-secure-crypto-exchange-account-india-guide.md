@@ -121,6 +121,8 @@ If an INR transfer looks fraudulent, report it promptly through your bank and on
 
 Securing your account is not advanced trading knowledge — it is basic hygiene that takes less than an hour. A unique password, an authenticator app, safely stored backup codes, withdrawal locks and monthly session reviews will protect a beginner far better than any market tip. Work through the checklist today for every exchange and email account you use, test your login afterwards, and repeat the review every few months. Your future self, trying to file taxes or make a calm withdrawal, will be glad you did.
 
+Account security also means controlling programmatic access — [crypto API keys and their risks](/blog/what-are-crypto-api-keys-india-guide/) explains why a leaked key can drain an account without your password.
+
 ## Keep Learning
 
 - [Phishing Emails & Fake Exchange Sites: India Safety Guide](/blog/phishing-emails-fake-exchange-websites-india-guide/) — a beginner-friendly guide to phishing emails & fake exchange sites

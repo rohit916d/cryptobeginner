@@ -111,6 +111,10 @@ Charts stop being intimidating once you see them as organised history. Learn the
 Continue with [our free beginner track](/learn) to build on these basics — from wallets and exchanges to staying safe.
 
 
+Chart moves sometimes start with hidden orders being filled — [iceberg orders in crypto](/blog/what-are-iceberg-orders-in-crypto-india-guide/) explains the mechanism behind those sudden walls of buying or selling.
+
+Alerts work best when they mark levels you have already studied on the chart — [setting crypto price alerts](/blog/what-are-crypto-price-alerts-india-guide/) covers a calm, non-spammy setup.
+
 ## Keep Learning
 
 If you found this guide useful, these related guides will help you go deeper:

@@ -177,6 +177,10 @@ Most of the time, minutes. UPI transfers themselves are near-instant, and many e
 Once your INR is sitting in your exchange wallet, you're one step away from your first purchase — but don't rush it. Read our guide on [how to buy your first Bitcoin in India](/blog/how-to-buy-your-first-bitcoin-in-india) to understand order types before you place that first trade, and skim our [crypto exchange comparison](/blog/coindcx-vs-wazirx-vs-zebpay-india) if you haven't picked a platform yet. Start small, keep records, and let the learning compound.
 
 
+Gift cards are sometimes marketed as an alternative to depositing rupees, so read [crypto gift cards in India](/blog/what-are-crypto-gift-cards-india-guide/) before treating one as a shortcut around KYC.
+
+Businesses accepting crypto use a different rail from personal deposits — [crypto payment gateways](/blog/what-are-crypto-payment-gateways-india-guide/) explains how merchants convert payments to rupees.
+
 ## Keep Learning
 
 If you found this guide useful, these related guides will help you go deeper:

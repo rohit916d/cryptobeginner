@@ -117,6 +117,8 @@ No. The order type does not change the tax rule — tax is based on the complete
 
 A market order trades price certainty for speed; a limit order trades speed for price certainty. Once that one sentence is clear, the order screens on Indian exchanges stop being confusing: check which type you have selected, read the fee and estimated-receive figures, double-check any limit price digit by digit, and keep a record of every filled order for your tax file. Mastering execution basics like this will not remove crypto's volatility, but it removes a whole class of avoidable, self-inflicted costs.
 
+Large traders hide size with a third order type beyond market and limit — [iceberg orders in crypto](/blog/what-are-iceberg-orders-in-crypto-india-guide/) explains what you can and cannot see in the order book.
+
 ## Keep Learning
 
 - [What Is Crypto Slippage? A Beginner's Guide](https://cryptobeginner.in/blog/what-is-crypto-slippage-a-beginner-s-guide)

@@ -143,6 +143,10 @@ The market will still be there tomorrow. Your job is to make sure your capital �
 **Next reads:** our guides on [reading crypto charts](/blog/how-to-read-a-crypto-chart), [paper trading](/blog/what-is-crypto-paper-trading-a-risk-free-guide), and [common scams to avoid](/blog/7-common-crypto-scams-targeting-indians) pair well with this one.
 
 
+If automation ever enters your plan, read [crypto API keys and their risks](/blog/what-are-crypto-api-keys-india-guide/) first — permissions and IP restrictions decide how much damage a mistake can do.
+
+A plan should decide in advance which prices deserve your attention — [setting crypto price alerts](/blog/what-are-crypto-price-alerts-india-guide/) turns that into a practical routine.
+
 ## Keep Learning
 
 If you found this guide useful, these related guides will help you go deeper:

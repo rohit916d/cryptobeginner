@@ -167,6 +167,10 @@ Use the worksheet, run the test deposit, and revisit your choice once a year —
 **Next steps:** run our [2026 crypto beginner checklist](/blog/2026-crypto-beginner-checklist-15-things-before-investing) before your first real investment, and read how [crypto exchanges actually make money](/blog/crypto-exchange-fees-explained-india) so no fee ever surprises you again.
 
 
+Whichever app you shortlist, remember it is a centralised service holding your account — our explainer on [what CeFi means in India](/blog/what-is-cefi-india-guide/) covers what that does and does not protect.
+
+An exchange account and a merchant gateway solve different problems — [crypto payment gateways](/blog/what-are-crypto-payment-gateways-india-guide/) is the guide to read if you run a shop or freelance for foreign clients.
+
 ## Keep Learning
 
 If you found this guide useful, these related guides will help you go deeper:

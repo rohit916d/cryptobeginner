@@ -120,6 +120,12 @@ A governance token is a ballot, not a share certificate: it lets holders vote on
 **Are governance token rewards or airdrops taxed in India?** Tokens received for free, including many airdrops, are generally treated as income at their value when received, and later transfers fall under India's crypto tax framework. Keep the date, quantity, and rupee value of anything you receive. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
 
 
+Not every token that lets holders vote carries real control; [how fan tokens work](/blog/what-are-fan-tokens-india-guide/) is a useful contrast with governance tokens.
+
+Social tokens and governance tokens are often confused, so read [what social tokens are](/blog/what-are-social-tokens-india-guide/) alongside this guide to see where the value claim actually comes from.
+
+Governance only works if a real community shows up; [crypto communities in India](/blog/what-are-crypto-communities-india-guide/) covers how these groups form and how they get hijacked.
+
 ## Keep Learning
 
 If you found this guide useful, these related guides will help you go deeper:

@@ -88,6 +88,8 @@ Stablecoins are arguably crypto's most genuinely useful invention so far — the
 Continue with [our free beginner track](/learn) to learn how wallets, exchanges, and DeFi fit together.
 
 
+Not every token that targets a stable price works like a stablecoin — [rebase tokens explained](/blog/what-are-rebase-tokens-india-guide/) covers the supply-adjusting design and why your balance can change.
+
 ## Keep Learning
 
 If you found this guide useful, these related guides will help you go deeper:

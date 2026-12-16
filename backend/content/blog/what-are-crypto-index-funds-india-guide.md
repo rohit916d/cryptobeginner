@@ -126,3 +126,5 @@ A crypto index fund is a simple idea: one product, many coins, one set of rules.
 But simplicity is not safety. The basket still rises and falls with crypto markets, carries fees and platform risk, and sits outside India's regulated mutual-fund framework. Treat it as a tool to understand, not a shortcut to skip learning.
 
 Next, read our guide on [what a crypto ETF is](/blog/what-is-a-crypto-etf-india-guide/).
+
+Tokenised funds are one doorway into [real-world assets (RWA) in crypto](/blog/what-are-real-world-assets-rwa-india-guide/), where property, bonds or commodities are represented on-chain.

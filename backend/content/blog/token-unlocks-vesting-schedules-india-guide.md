@@ -124,6 +124,8 @@ For beginners, the habit matters more than any single unlock date. Before you bu
 
 Next, you may want to read our guides on tokenomics and how to read a crypto whitepaper, which cover the wider supply story and the documents where vesting schedules live. Understanding unlocks is one piece of doing your own research properly — and it is a piece you can now check for yourself, every time.
 
+Supply changes move prices in more than one way; [rebase tokens explained](/blog/what-are-rebase-tokens-india-guide/) covers the automatic-supply version of that story.
+
 ## Keep Learning
 
 - [What Is a Crypto Token Buyback? A Beginner's Guide](/blog/what-is-a-crypto-token-buyback-india-guide/) — explains what a crypto token buyback is and why it matters

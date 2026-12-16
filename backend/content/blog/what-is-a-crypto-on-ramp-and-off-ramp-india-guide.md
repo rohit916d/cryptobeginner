@@ -131,6 +131,10 @@ Before you deposit a single rupee anywhere, check the platform's FIU-IND registr
 
 Your next step is simple: pick one registered Indian exchange, complete your KYC, and make one small test deposit. Once you have seen the full loop — rupees in, crypto bought, crypto sold, rupees back in your bank — you will understand on-ramps and off-ramps far better than any article can teach you.
 
+A gift card is an unusual on-ramp with its own fees and expiry traps — [crypto gift cards in India](/blog/what-are-crypto-gift-cards-india-guide/) breaks down the trade-offs.
+
+Payment gateways are the merchant-facing side of the on-ramp world; [crypto payment gateways](/blog/what-are-crypto-payment-gateways-india-guide/) covers settlement, fees and the India rules.
+
 ## Keep Learning
 
 - [What Is Crypto Trading Volume in India? Full Guide](/blog/what-is-crypto-trading-volume-india-guide/) — explains what crypto trading volume in india is and why it matters

@@ -108,6 +108,8 @@ Abstract comparisons are hard to act on, so try one concrete test. Imagine you w
 
 Neither column declares a winner — they describe different responsibilities. A useful beginner question is not "which system is better?" but "am I ready to be my own bank for this amount?" If the honest answer is "not yet", learning through traditional products while studying how DeFi works is a perfectly sensible path. The same test works for payments, borrowing or trading — and the custody and recourse questions are always the ones that reveal the real difference.
 
+Most beginners actually start on the centralised side of this divide, so it helps to understand [what CeFi means in India](/blog/what-is-cefi-india-guide/) before comparing it with DeFi.
+
 ## Keep Learning
 
 If you found this guide useful, these related guides will help you go deeper:

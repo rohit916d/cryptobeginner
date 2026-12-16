@@ -140,6 +140,8 @@ Liquid staking tokens solve a real problem: they let you earn staking rewards wi
 
 For Indian beginners, the sensible approach is to learn the basics first: understand regular staking, use registered exchanges for buying and selling, keep careful tax records, and only explore LSTs with small amounts once you can explain the risks in your own words. Liquid does not mean risk-free — it just means you can exit faster when things go wrong, and that only helps if you are watching.
 
+Rebase mechanics also appear in some staking tokens, so [rebase tokens explained](/blog/what-are-rebase-tokens-india-guide/) is worth reading before a changing balance surprises you.
+
 ## Keep Learning
 
 - [What Is Airdrop Farming? Free Tokens and the Risks](/blog/what-is-airdrop-farming-india-guide/) — explains what airdrop farming is and why it matters

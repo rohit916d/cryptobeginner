@@ -97,6 +97,10 @@ Smart contracts sit in a grey area in India. The underlying agreement may be rec
 Using a contract itself is not a separate tax, but swapping, selling, or earning tokens through one is usually a taxable transfer of a virtual digital asset in India. Profits are generally taxed at 30% with 1% TDS on certain transactions, current as of September 2026. Keep records of every transaction.
 
 
+Smart contracts also coordinate real-world networks, not just finance — [what DePIN means](/blog/what-is-depin-india-guide/) explains how physical infrastructure gets token incentives.
+
+Synthetic assets are smart contracts doing price-tracking work — [synthetic assets in crypto](/blog/what-are-synthetic-assets-india-guide/) shows what happens when the collateral or price feed fails.
+
 ## Keep Learning
 
 If you found this guide useful, these related guides will help you go deeper:

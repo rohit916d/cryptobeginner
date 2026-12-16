@@ -146,6 +146,8 @@ The app you choose will hold the keys to your crypto. Ten careful minutes now is
 
 Start small, test everything, and keep learning. Your next step after choosing an app is to practise the backup and test-transfer routine with a tiny amount, so that when real money is involved, the process already feels familiar.
 
+If your wallet app offers a QR-based connection to websites, learn [how WalletConnect works](/blog/what-is-walletconnect-india-guide/) before you approve your first session.
+
 ## Keep Learning
 
 - [What is a Crypto Hot Wallet vs Cold Wallet?](/blog/what-is-a-crypto-hot-wallet-vs-cold-wallet/) — explains the difference between crypto hot wallet and cold wallet

@@ -106,6 +106,8 @@ Stop sending any more money, even if the app shows a balance or asks for a fee t
 Fake crypto apps succeed because the Telegram group around them feels social and reassuring — but that feeling is manufactured. Keep one rule: apps come from official stores and verified websites, never from chats, and no genuine platform blocks a withdrawal behind surprise fees. Run the five-minute check, treat guaranteed profits as a confession of fraud, and let any group that pressures you for quick UPI deposits lose you as a member.
 
 
+Fake groups are a favourite scam costume, so read [crypto communities in India](/blog/what-are-crypto-communities-india-guide/) for the checks that separate real communities from impersonators.
+
 ## Keep Learning
 
 If you found this guide useful, these related guides will help you go deeper:

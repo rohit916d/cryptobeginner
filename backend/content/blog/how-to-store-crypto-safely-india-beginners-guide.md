@@ -174,6 +174,8 @@ Good storage habits are not a one-time setup; they drift if nobody checks them. 
 
 Ten minutes, once a month. That small habit is what keeps the careful setup described in this guide actually working.
 
+Connection approvals are a storage-safety issue too: [how WalletConnect works](/blog/what-is-walletconnect-india-guide/) shows how to check what a site is asking your wallet to sign.
+
 ## Keep Learning
 
 If you found this guide useful, these related guides will help you go deeper:

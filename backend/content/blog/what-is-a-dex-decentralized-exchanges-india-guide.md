@@ -109,6 +109,23 @@ The golden rules if you do try one: use a separate wallet with limited funds for
 **Next steps:** set up a self-custody wallet and learn how seed phrases work, then read our guide on gas fees so your first DEX swap doesn't surprise you with network costs. Decentralized trading rewards the prepared — and punishes the rushed.
 
 
+New-token launches on a DEX are where [crypto sniper bots](/blog/what-are-sniper-bots-in-crypto-india-guide/) operate, buying in the first seconds — this guide explains why beginners are usually the exit liquidity.
+## The Real Cost of One DEX Swap: A Worked Example
+
+DEX fees look tiny — often quoted around 0.3% — until you add the costs around the swap. Illustrative round figures again, not live quotes:
+
+| Cost piece | On a ₹10,000 swap (illustrative) |
+|---|---|
+| Pool fee (0.3% of ₹10,000) | ₹30 |
+| Slippage on a thin pool (say 0.5%) | ₹50 |
+| Network (gas) fee, quiet vs busy network | ₹40–₹600 |
+| Moving funds exchange → wallet → back | ₹200–₹800 |
+| **Total** | **roughly ₹320–₹1,480 (about 3%–15%)** |
+
+Compare that with a centralised exchange trade, where the same ₹10,000 might cost only the trading fee and spread because no on-chain transfers happen. The DEX is not "more expensive" in principle — it is charging you for self-custody and permissionless access, paid per transaction. For a beginner making small, occasional trades, that maths usually favours learning on a regulated Indian exchange first and treating a DEX as an advanced tool. And the tax does not disappear on-chain: Tax note: crypto tax rules can change — the 30% rate and 1% TDS described on this site were current as of September 2026. Verify the latest rules before filing.
+
+
+
 ## Keep Learning
 
 If you found this guide useful, these related guides will help you go deeper:

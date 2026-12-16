@@ -181,6 +181,12 @@ As an Indian beginner, your edge isn't betting early on the right token. It's un
 Your next steps: read our plain-language guide to [DeFi](/blog/what-is-defi-explained-without-jargon-india-guide) to see Web3's most working use case in action, learn [how crypto wallets actually keep your assets safe](/blog/how-to-store-crypto-safely-india-beginners-guide), and bookmark our [scam red-flags checklist](/blog/how-to-spot-crypto-ponzi-scheme-red-flags) before you connect your wallet to anything.
 
 
+Web3 communities also experiment with membership-style tokens — [how fan tokens work](/blog/what-are-fan-tokens-india-guide/) shows one simple version of that idea and its limits.
+
+One Web3 experiment worth understanding before anyone pitches it to you is the creator coin — [what social tokens are](/blog/what-are-social-tokens-india-guide/) explains the idea in plain terms.
+
+Web3 is as much about communities as technology — [crypto communities in India](/blog/what-are-crypto-communities-india-guide/) explains how to tell a genuine group from a pump channel.
+
 ## Keep Learning
 
 If you found this guide useful, these related guides will help you go deeper:

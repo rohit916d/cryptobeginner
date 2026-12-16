@@ -123,6 +123,10 @@ The Fear and Greed Index is best understood as a mirror, not a map. It shows you
 
 For Indian beginners, the sensible next step is simple: add the index to your routine as a five-second emotional check, keep building your understanding of how crypto works, and let research — not mood — drive your decisions.
 
+Sentiment tools and price alerts answer different questions; [setting crypto price alerts](/blog/what-are-crypto-price-alerts-india-guide/) helps you avoid checking prices all day.
+
+Screeners filter coins by numbers, sentiment tools summarise mood — [using a crypto screener](/blog/what-is-a-crypto-screener-india-guide/) explains how to filter without chasing whatever is pumping.
+
 ## Keep Learning
 
 - [What Are Crypto Index Funds? Basket Investing Explained](/blog/what-are-crypto-index-funds-india-guide/) — explains what crypto index funds are and why they matter

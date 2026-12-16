@@ -21,6 +21,8 @@ This guide explains, in plain language, how stolen crypto is traced, why some of
 
 > **Educational content only.** This is not financial advice. Crypto markets are volatile — never invest money you can't afford to lose. This article explains blockchain tracing and a developing investigation in general terms; it is not advice about any individual's funds, transactions, or legal position.
 
+**The short answer:** stolen crypto on a public blockchain can usually be *followed* — every hop is public — but following is not the same as getting it back. Recovery realistically happens only when funds reach a point where someone can freeze or seize them: a regulated exchange account, a freezable stablecoin address, or a court-backed seizure. That is why the first hours matter more than the following weeks, and why reporting fast in India (below) is worth more than hiring anyone who promises to "hack it back" — that promise itself is a common second scam.
+
 ## The Public Ledger: Why Stolen Crypto Leaves a Trail
 
 The most counter-intuitive fact for beginners is that a public blockchain is, in many ways, easier to investigate than a bank transfer. When money moves through banks, the records sit behind each bank's closed systems, and investigators need legal orders to follow the chain from one institution to the next. When crypto moves on a public blockchain such as Bitcoin or Ethereum, every transaction is recorded on a ledger that anyone can inspect: the sending address, the receiving address, the amount, and the time are all visible.
@@ -96,6 +98,26 @@ It comes down to who controls the token. Stablecoins such as USDT and USDC are i
 **What should I do if someone sends me crypto that turns out to be stolen?**
 
 Do not pass it on, do not try to swap it away quickly, and do not ignore it. Keep records of the transaction, including the sender's details, the wallet addresses, the amounts, and any messages around the payment, and contact the exchange or platform involved through its official support channel. If you believe you have received proceeds of a crime, consider reporting it to the police or the National Cybercrime Reporting Portal and seeking professional legal advice. Moving suspicious funds onward can make your own accounts look like part of the laundering chain, even if you were an innocent recipient.
+## If Your Crypto Is Stolen in India: The First 24 Hours
+
+This is the part most tracing explainers skip, so here is the practical sequence Indian victims actually face. It is general information, not legal advice for your case.
+
+1. **Freeze what you still control (first hour).** If an exchange account was drained, change the password, revoke API keys and active sessions, and contact the exchange's official support asking for a freeze review on withdrawals. If a self-custody wallet was compromised, move any *remaining* funds to a brand-new wallet created on a clean device — never reuse the compromised seed phrase.
+2. **Save the evidence before it scrolls away.** Transaction hashes, sending and receiving addresses, amounts, timestamps, screenshots of chats and emails, and the exact app or website involved. Tracing starts from hashes; without them, every later step is slower.
+3. **Report on the National Cybercrime Reporting Portal.** File at cybercrime.gov.in (or call the 1930 helpline for financial fraud) as early as you can — early reports are what let banks and exchanges flag destination accounts while money is still moving. Keep the acknowledgement number.
+4. **File an FIR at your local police station / cyber cell.** Carry the portal acknowledgement, your ID, and the evidence bundle. An FIR is often what an exchange or a foreign platform asks for before it will act on a freeze or disclosure request.
+5. **Ask the destination platform for a freeze — in writing.** If the trail lands on a known exchange, send its compliance/support channel the hashes, the FIR copy and the portal acknowledgement, and ask for the receiving account to be flagged pending law-enforcement contact. Exchanges generally freeze on law-enforcement requests, not on a victim's email alone, which is why steps 3–4 come first.
+6. **Do not pay a "recovery agent".** Anyone guaranteeing recovery for an upfront fee in crypto is running the second scam described in our [7 common crypto scams targeting Indians](/blog/7-common-crypto-scams-targeting-indians/) guide. Legitimate tracing firms work with law enforcement and do not promise outcomes.
+
+### A realistic timeline, worked through
+
+Suppose ₹2,00,000 of USDT is drained from an exchange account at 9:00 p.m. through a phishing login. By 9:20 p.m. you have changed the password and raised a support ticket; by 10:00 p.m. the portal complaint is filed with the withdrawal hash; next morning the FIR is registered and the destination exchange receives the freeze request with both documents. If the USDT is still sitting in the receiving account — or in a wallet Tether can blacklist — a freeze is genuinely possible. If instead it was swapped within minutes into a non-freezable asset and moved through several wallets, tracing can still map the route, but recovery then depends on the funds later touching a regulated platform and on legal process in that jurisdiction, which can take months or never complete. Same theft, same tracing — completely different outcome, decided mostly by speed and by which asset was taken.
+
+### Honest expectations
+
+Tracing is now strong; recovery is the hard part. Freezes work on stablecoins and on exchange balances. They do not work on Bitcoin or Ether sitting in a thief's own wallet. Indian victims also face a jurisdiction problem when the destination platform is abroad. None of that makes reporting pointless — reports create the paper trail every freeze, seizure and prosecution needs, and they protect the next victim — but anyone who tells you recovery is quick or guaranteed is selling something. For prevention, pair this with [how to store crypto safely](/blog/how-to-store-crypto-safely-india-beginners-guide/) and the step-by-step [how to report crypto fraud in India](/blog/how-to-report-crypto-fraud-india-guide/) guide.
+
+
 
 ## The Bottom Line
 

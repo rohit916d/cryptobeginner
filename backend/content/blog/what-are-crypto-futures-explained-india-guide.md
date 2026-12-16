@@ -156,6 +156,8 @@ Understanding futures is genuinely useful knowledge — it helps you read market
 
 **Next steps:** If this is your first encounter with derivatives, go back to the basics first — learn how [spot trading and order types](/blog/market-order-vs-limit-order-india-guide) work, understand [why leverage is dangerous for beginners](/blog/crypto-leverage-explained-why-beginners-should-avoid-it), and build your foundation with [Bitcoin and Ethereum guides](/blog/how-to-buy-your-first-bitcoin-in-india) before even thinking about contracts.
 
+Synthetics resemble derivatives in one key way: you hold exposure, not the asset. [Synthetic assets in crypto](/blog/what-are-synthetic-assets-india-guide/) explains how that differs from a futures contract.
+
 ## Keep Learning
 
 - [What Is Data Availability? Why Blockchains Need It](/blog/what-is-data-availability-india-guide/)
