@@ -404,6 +404,18 @@ ${groups}
         ["Corrections and our editorial standards", "This policy works alongside our Editorial Policy, which explains how we research and fact-check before publishing. Corrections are part of that same standard: research carefully, admit mistakes quickly, and show your work."],
       ],
     },
+    "affiliate-disclosure": {
+      title: "Affiliate Disclosure",
+      description: "How Crypto Beginner earns from affiliate links, and how that never influences our educational guides.",
+      updated: "December 2026",
+      sections: [
+        ["What this disclosure covers", "Crypto Beginner (cryptobeginner.in) is free to read. Some links on our Recommendations page — and only there — are affiliate or referral links to services such as crypto exchanges and wallets. If you sign up through one of those links, we may earn a commission or referral reward at no extra cost to you."],
+        ["Where affiliate links appear", "Affiliate links appear only on the Recommendations page, where they are disclosed on the page itself and marked as sponsored links. Our educational guides, lessons and dictionary entries never contain paid placements, and no company can pay to be mentioned, ranked or reviewed favourably in a guide."],
+        ["How recommendations are chosen", "Services are listed based on criteria that matter to Indian beginners: whether they serve Indian users, KYC and INR deposit options, fees, security practices and ease of use. A commission never decides whether a service is listed, and we remove listings when a service stops meeting those criteria."],
+        ["Not financial advice", "A listing on the Recommendations page is not financial advice and not a guarantee that a service is right for you. Cryptocurrency is a high-risk asset class. Always do your own research, check a platform's current fees and regulatory status yourself, and consult a qualified professional before investing."],
+        ["Questions", "If anything about how we earn money is unclear, email hello@cryptobeginner.in and we will explain it plainly."],
+      ],
+    },
     disclaimer: {
       title: "Disclaimer",
       description: "Important: Crypto Beginner provides educational content only, not financial advice.",

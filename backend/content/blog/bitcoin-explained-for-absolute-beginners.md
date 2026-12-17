@@ -131,3 +131,5 @@ If you found this guide useful, these related guides will help you go deeper:
 - [What Is a Bitcoin Bridge? How BTC Moves to Other Networks](https://cryptobeginner.in/blog/what-is-a-bitcoin-bridge)
 - [How to Buy Your First Bitcoin in India: A Step-by-Step Guide for 2026](https://cryptobeginner.in/blog/how-to-buy-your-first-bitcoin-in-india)
 - [What is Crypto Satoshis? Small Bitcoin Units Explained](/blog/what-is-crypto-satoshis-small-bitcoin-units-explained/)
+- [What Does HODL Mean in Crypto?](/blog/what-does-hodl-mean-in-crypto-india-guide/) — the famous typo that became crypto's hold-through-volatility slogan
+- [Public vs Permissioned Blockchains](/blog/public-vs-permissioned-blockchains-india-guide/) — who is allowed to join a blockchain network, and why it matters

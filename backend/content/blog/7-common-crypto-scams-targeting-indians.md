@@ -1,7 +1,7 @@
 ---
 title: "7 Common Crypto Scams in India (And How to Avoid Them)"
 category: "Security"
-excerpt: "Got a 'double your money' crypto offer on WhatsApp or Telegram? These 7 scams are targeting Indians right now — the red flags of each, in plain words."
+excerpt: "The 7 common crypto scams in India right now — red flags of each, plus exactly how to report fraud on cybercrime.gov.in or the 1930 helpline."
 read_time: 8
 author: Crypto Beginner Editorial Team
 cover_image: "/covers/security.jpg"
@@ -181,3 +181,4 @@ If you found this guide useful, these related guides will help you go deeper:
 - [Bitcoin Hashrate Hijacking: How Miners' Work Gets Stolen](/blog/bitcoin-hashrate-hijacking-bgp-stratum-india-guide/)
 - [Crypto Exchange Licensing Ranking: Crypto.com Leads](/blog/crypto-exchange-licensing-ranking-india-guide/)
 - [Crypto Job Scams in India: Fake Work-From-Home Offers](/blog/crypto-job-scams-fake-work-from-home-india-guide/)
+- [Fake Crypto Influencers in India](/blog/fake-crypto-influencers-india-paid-promotions/) — paid promotions dressed up as honest advice, and how to spot them

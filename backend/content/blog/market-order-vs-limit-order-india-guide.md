@@ -127,3 +127,4 @@ Large traders hide size with a third order type beyond market and limit — [ice
 - [What Is a Crypto Market Maker? Liquidity Explained](/blog/what-is-a-crypto-market-maker-india-guide/)
 - [What Is a TWAP Order? Crypto Orders Explained India](/blog/what-is-a-twap-order-in-crypto-india-guide/)
 - [What Is a VWAP Order? Volume-Weighted Price Explained](/blog/what-is-a-vwap-order-in-crypto-india-guide/)
+- [What Is a Stop-Limit Order? A Beginner's Guide India](/blog/what-is-a-stop-limit-order-india-guide/) — the third order type beginners confuse with plain limit orders

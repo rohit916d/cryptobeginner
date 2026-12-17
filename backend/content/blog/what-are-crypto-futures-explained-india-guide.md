@@ -163,3 +163,4 @@ Synthetics resemble derivatives in one key way: you hold exposure, not the asset
 - [What Is Data Availability? Why Blockchains Need It](/blog/what-is-data-availability-india-guide/)
 - [What Is the Metaverse? Virtual Worlds Guide for India](/blog/what-is-the-metaverse-virtual-worlds-india-guide/)
 - [What Is Total Value Locked (TVL)? A DeFi Guide for Beginners](/blog/what-is-total-value-locked-tvl-india-guide/)
+- [Cross Margin vs Isolated Margin](/blog/cross-margin-vs-isolated-margin-india-guide/) — the margin setting that controls liquidation risk on futures

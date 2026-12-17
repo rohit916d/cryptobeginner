@@ -201,3 +201,5 @@ If you found this guide useful, these related guides will help you go deeper:
 - [How to Read a Crypto Project Roadmap: A Beginner's Guide](/blog/how-to-read-a-crypto-project-roadmap-india-guide/)
 - [How to Use a Crypto Faucet Safely: Step-by-Step Guide](/blog/how-to-use-crypto-faucet-safely-india-guide/)
 - [What Is DePIN? Decentralised Physical Infrastructure Guide](https://cryptobeginner.in/blog/what-is-depin-india-guide/)
+- [GameFi and Play-to-Earn Explained](/blog/gamefi-play-to-earn-explained-india-guide/) — how blockchain games try to pay players, and the risks
+- [Public vs Permissioned Blockchains](/blog/public-vs-permissioned-blockchains-india-guide/) — open networks versus controlled ones, in plain words

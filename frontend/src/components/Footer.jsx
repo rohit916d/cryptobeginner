@@ -86,6 +86,7 @@ export default function Footer() {
               <li><Link to="/disclaimer" className="hover:text-[#C8F169] transition-colors">Disclaimer</Link></li>
               <li><Link to="/editorial-policy" className="hover:text-[#C8F169] transition-colors">Editorial Policy</Link></li>
               <li><Link to="/corrections" className="hover:text-[#C8F169] transition-colors">Corrections Policy</Link></li>
+              <li><Link to="/affiliate-disclosure" className="hover:text-[#C8F169] transition-colors">Affiliate Disclosure</Link></li>
             </ul>
           </div>
         </div>

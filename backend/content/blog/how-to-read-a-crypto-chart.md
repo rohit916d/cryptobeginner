@@ -125,3 +125,4 @@ If you found this guide useful, these related guides will help you go deeper:
 - [Support and Resistance in Crypto: A Beginner's Guide](https://cryptobeginner.in/blog/support-and-resistance-in-crypto-india-guide/)
 - [What Is Crypto Confluence? A Beginner's Guide](https://cryptobeginner.in/blog/what-is-crypto-confluence-a-beginner-s-guide/)
 - [What Is a Crypto Screener? Filter Coins Without Hype](https://cryptobeginner.in/blog/what-is-a-crypto-screener-india-guide/)
+- [Bull Trap vs Bear Trap Explained](/blog/bull-trap-bear-trap-explained-india-guide/) — false breakouts that trap chart readers on both sides

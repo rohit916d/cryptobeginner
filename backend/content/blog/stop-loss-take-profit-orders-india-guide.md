@@ -101,3 +101,5 @@ Start small, learn how the order types behave on your exchange, and treat every 
 - [What Is a Trailing Stop Order? Beginner's Guide India](/blog/what-is-a-trailing-stop-order-india-guide/) — explains what a trailing stop order is and why it matters
 - [What Are Crypto Futures? Contracts and Risks Explained](/blog/what-are-crypto-futures-explained-india-guide/) — explains what crypto futures are and why they matter
 - [How to Track a Crypto Portfolio in India: Apps & Safety](/blog/how-to-track-crypto-portfolio-india-apps-sheets-safety/) — shows you how to track a crypto portfolio in india, step by step
+- [What Is a Stop-Limit Order? A Beginner's Guide India](/blog/what-is-a-stop-limit-order-india-guide/) — how a stop price and limit price work together, and when the order may not fill
+- [Bull Trap vs Bear Trap Explained](/blog/bull-trap-bear-trap-explained-india-guide/) — why prices briefly break a level, trigger stops, then reverse

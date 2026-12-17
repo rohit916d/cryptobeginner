@@ -140,3 +140,4 @@ If you found this guide useful, these related guides will help you go deeper:
 - [What Is a Funding Rate? Crypto Perpetual Costs Explained](/blog/what-is-a-funding-rate-india-guide/)
 - [What Is a Liquidity Pool? How AMM Pools Work in India](/blog/what-is-a-liquidity-pool-india-guide/)
 - [What Is a Prediction Market? Beginner's Guide India](/blog/what-is-a-prediction-market-india-guide/)
+- [Cross Margin vs Isolated Margin](/blog/cross-margin-vs-isolated-margin-india-guide/) — how your margin mode decides how much of your balance one trade can lose
