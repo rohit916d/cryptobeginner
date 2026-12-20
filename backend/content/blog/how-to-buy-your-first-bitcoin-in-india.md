@@ -144,6 +144,32 @@ Two lessons hide in that table. First, at learning size the costs are tiny — t
 
 Account opening on an FIU-registered Indian exchange normally means PAN, Aadhaar-based verification and a selfie or liveness check, and the name on your bank account must match your exchange account — deposits from someone else's account are commonly rejected or frozen for review. Verification can take minutes, but mismatched names, blurry documents or an address that differs between PAN and Aadhaar can stretch it to days, so use the same spelling everywhere and keep the registered mobile number active for OTPs. If an app or agent offers to skip KYC for a fee, walk away: that is exactly the unregulated route enforcement agencies target, and our guide to [KYC on crypto exchanges in India](/blog/kyc-on-crypto-exchanges-india-guide) explains why the check exists.
 
+## How to Buy Bitcoin Safely in India: A Checklist
+
+Most first-time losses in India are not market losses — they are safety mistakes: the wrong app, a fake support agent, a payment to a stranger. Run through this checklist before you deposit a single rupee:
+
+- **Use an FIU-registered Indian exchange** and download the app only from the official app store listing or the exchange's own website. Fake lookalike apps are a common trap.
+- **Deposit only from your own bank account or UPI ID**, in the same name as your KYC. Third-party deposits get rejected or frozen.
+- **Turn on two-factor authentication (2FA)** before depositing, and use a password you use nowhere else.
+- **Never buy through Telegram, Instagram or WhatsApp "sellers".** Bitcoin offered below market price in a private chat, outside an exchange's escrow, is how beginners lose money outright. Our guide to [7 common crypto scams targeting Indians](/blog/7-common-crypto-scams-targeting-indians/) shows how these offers are structured.
+- **Ignore "customer care" numbers from Google search results and social media.** Scammers plant fake helpline numbers; real support is inside the app or on the official website. Nobody legitimate will ever ask for your password, OTP or seed phrase — and nobody can "fast-track" a withdrawal for a fee. If a withdrawal is slow, our explainer on [CoinDCX INR withdrawal delays](/blog/coindcx-inr-withdrawal-delays-india-guide/) shows what is normal and what to check.
+- **Start with a test amount** (₹500–₹1,000), confirm the full cycle works — deposit, buy, and a small test withdrawal — before adding more.
+- **Plan storage before you buy.** Small amounts can stay on the exchange while you learn; larger amounts belong in a wallet you control. Our [guide to storing crypto safely in India](/blog/how-to-store-crypto-safely-india-beginners-guide/) covers the options.
+
+## India Mein Bitcoin Ki INR Price Kaise Banti Hai
+
+Beginners often ask why the Bitcoin price in India looks higher than the price shown on global websites. There is no separate "Indian Bitcoin" — the rupee price is built from three parts:
+
+**Bitcoin price in INR ≈ global price in USD × USD/INR rate + India premium**
+
+1. **Global price (USD):** Bitcoin trades worldwide, mostly quoted in US dollars.
+2. **USD/INR rate:** that dollar price is converted into rupees at the current exchange rate.
+3. **India premium:** on Indian exchanges, Bitcoin often trades a few percent above the converted global price, because demand inside India outruns the supply that reaches Indian platforms — the same effect we document for stablecoins in our [USDT premium guide](/blog/usdt-premium-india-guide/) and measure with our free [USDT premium calculator](/tools/usdt-premium-calculator/).
+
+A worked example with round, illustrative numbers (not a live quote): suppose Bitcoin trades globally at $60,000 and the dollar is ₹94. The converted price is $60,000 × ₹94 = ₹56,40,000. If the India premium that day is 5%, the price on an Indian exchange would be about ₹56,40,000 × 1.05 = **₹59,22,000** — roughly ₹2,82,000 more for the same one Bitcoin. The premium is not fixed: it widens when Indian demand surges or supply is squeezed, and narrows when conditions calm down. In November 2026, for example, Bitcoin's India premium was documented above 11% on stressed days.
+
+Why this matters for a first buyer: you do not pay the global price, you pay the Indian price including the premium, plus the trading fee and spread. If the premium later shrinks, part of your return disappears even if the global price does not move. Comparing the BTC/INR price across two or three FIU-registered exchanges before buying — and understanding that a price far below every exchange is a scam signal, not a bargain — is part of buying safely. This section explains how the price is formed; it does not predict where the price will go.
+
 ## After You Buy: A Simple Safety Routine for the First Week
 
 The purchase itself takes a minute. What actually protects you is the short routine that follows it — most first-time losses in India happen after buying, not during it.

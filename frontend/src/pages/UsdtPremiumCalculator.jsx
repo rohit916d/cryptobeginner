@@ -266,6 +266,63 @@ export default function UsdtPremiumCalculator() {
         </li>
       </ul>
 
+      <h2 className="text-2xl font-bold text-white mt-10">USDT to INR: what the rate actually means</h2>
+      <p className="text-zinc-400 mt-3 leading-relaxed">
+        When people search "usdt to inr" or "usdt price in india", the number they find is
+        not an official exchange rate — it is the market price of one USDT in rupees on
+        Indian exchanges, and it moves through the day. It has two parts: the{" "}
+        <strong className="text-zinc-200">USD/INR rate</strong> (what one real dollar costs
+        in rupees) plus the <strong className="text-zinc-200">India premium</strong>{" "}
+        described above. So if the dollar is ₹94.64 and USDT trades at ₹100.18, the
+        "USDT to INR rate" is ₹100.18 — but only ₹94.64 of that is the dollar; the other
+        ₹5.54 is the premium. Converting in the other direction works the same way: to
+        find how many rupees a USDT amount is worth in India, multiply by the exchange's
+        USDT price; to find how many USDT a rupee amount buys, divide by that price — the
+        calculator at the top of this page does both. Remember that selling USDT back to
+        rupees is a crypto transfer: 1% TDS and tax on any gain can apply, as our{" "}
+        <Link to="/blog/crypto-tax-india-30-percent-1-percent-tds" className="text-[#C8F169] hover:underline">
+          crypto tax guide for India
+        </Link>{" "}
+        explains. If you are new to buying crypto with rupees, start with our step-by-step
+        guide on{" "}
+        <Link to="/blog/how-to-buy-your-first-bitcoin-in-india" className="text-[#C8F169] hover:underline">
+          how to buy your first Bitcoin in India safely
+        </Link>
+        .
+      </p>
+
+      <h2 className="text-2xl font-bold text-white mt-10">USDT price in India: common questions</h2>
+      <div className="text-zinc-400 mt-3 space-y-4 leading-relaxed">
+        <p>
+          <strong className="text-zinc-200">What is 1 USDT in INR?</strong> There is no
+          fixed rate. One USDT is designed to equal one US dollar, so its rupee value is
+          the USD/INR rate plus the India premium — for example, ₹100.18 when the dollar
+          was ₹94.64 on 5 November 2026. Check the live price on your exchange and run it
+          through the calculator above to see the premium you would pay.
+        </p>
+        <p>
+          <strong className="text-zinc-200">
+            Why is the USDT price in India higher than the dollar rate?
+          </strong>{" "}
+          Demand for USDT in India outruns the supply that reaches Indian exchanges, and
+          the 1% TDS, 30% gains tax and cautious banking channels keep that supply tight.
+          Buyers competing for a limited pool of tokens push the rupee price above what
+          the dollar exchange rate implies.
+        </p>
+        <p>
+          <strong className="text-zinc-200">How do I convert USDT to INR?</strong> Sell
+          the USDT for rupees on an FIU-registered Indian exchange, then withdraw the
+          rupees to your own bank account. Expect the exchange's trading fee, possible 1%
+          TDS on the transfer, and tax on any gain. Never convert through strangers in
+          private chats offering a better rate — that is a common scam pattern covered in
+          our{" "}
+          <Link to="/blog/7-common-crypto-scams-targeting-indians" className="text-[#C8F169] hover:underline">
+            guide to common crypto scams targeting Indians
+          </Link>
+          .
+        </p>
+      </div>
+
       <div className="card-base p-5 mt-12 text-sm text-zinc-400 leading-relaxed">
         <strong className="text-zinc-200">Educational content only.</strong> This calculator
         explains a market price gap; it is not financial advice and does not recommend any

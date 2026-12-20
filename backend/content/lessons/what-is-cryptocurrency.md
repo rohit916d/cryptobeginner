@@ -2,13 +2,15 @@
 title: What is Cryptocurrency?
 level: beginner
 order: 3
-summary: Cryptocurrency is digital money secured by cryptography. Learn the basics and types.
+summary: "What is cryptocurrency? A beginner's guide for India — how crypto works, the main types (Bitcoin, Ethereum, stablecoins), whether it is legal in India, the 30% tax and 1% TDS, and how to start safely."
 read_time: 6
 author: Crypto Beginner Editorial Team
 created_at: 2026-08-05T10:00:00+00:00
 ---
 
 ## Money for the Internet Age
+
+**Short answer:** Cryptocurrency is digital money secured by cryptography and recorded on a blockchain, so it can be sent person-to-person without a bank. In India, buying, selling and holding crypto is legal (it is not legal tender like the rupee), profits are taxed at a flat 30% with 1% TDS on transfers, and most beginners start on an FIU-registered Indian exchange with UPI after KYC. This lesson explains what cryptocurrency is, the main types, and the India rules that matter before you spend a rupee.
 
 In the first two lessons, you learned about Bitcoin and the blockchain beneath it. Now let's step back and look at the whole category: **cryptocurrency**.
 
@@ -82,6 +84,17 @@ So treat this space the way you would any powerful, high-risk technology — wit
 - Main types: Bitcoin (digital scarcity), Ethereum (programmable platform), stablecoins (steady value), altcoins (everything else — research carefully).
 - Coins have their own blockchains; tokens live on someone else's.
 - You acquire crypto on exchanges and hold the keys in wallets — both covered in upcoming lessons.
+
+## Cryptocurrency in India: The Rules in One Place
+
+If you are reading from India, four facts frame everything else:
+
+- **Legal, but not legal tender.** You may buy, sell and hold crypto; you cannot use it as official currency the way you use rupees. Exchanges serving Indians are expected to register with India's Financial Intelligence Unit (FIU-IND) and run KYC checks — a platform that skips KYC is a red flag.
+- **Tax is strict.** Gains are taxed at a flat **30%** (plus surcharge and cess), **1% TDS** applies on transfers, and losses on one crypto cannot be set off against gains on another. Our [crypto tax guide for India](/blog/crypto-tax-india-30-percent-1-percent-tds/) walks through a full worked example. (Tax note: rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.)
+- **Prices carry an India premium.** Crypto often costs a few percent more in rupees than the global price converted at the dollar rate, because Indian demand outruns local supply. You can measure the gap for stablecoins with our free [USDT premium calculator](/tools/usdt-premium-calculator/).
+- **Scams target beginners.** Fake support numbers, "double your crypto" schemes and below-market offers in private chats are the common traps — see [7 common crypto scams targeting Indians](/blog/7-common-crypto-scams-targeting-indians/) before you buy anything.
+
+When you are ready to see the process end to end, our step-by-step guide on [how to buy your first Bitcoin in India](/blog/how-to-buy-your-first-bitcoin-in-india/) covers exchange choice, KYC, UPI deposit and a safety checklist — start small, and treat the first purchase as tuition.
 
 Next up: the single most misunderstood idea in all of crypto — **what a wallet actually is**.
 
