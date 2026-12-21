@@ -11,6 +11,8 @@ faqs:
     answer: "Unfortunately, crypto transactions are usually irreversible — once sent, coins cannot be recalled by any bank or exchange. Your best move is to act fast: report the fraud on India's National Cyber Crime portal (cybercrime.gov.in) or call the helpline 1930, and file a complaint with your local cyber cell. Also report the scammer's wallet address and any Telegram/WhatsApp numbers to the platform and to your exchange. If the scammer used an Indian exchange account, authorities may be able to freeze it."
   - question: "Are all Telegram crypto groups scams?"
     answer: "Not all — there are genuine communities for learning and discussion. But any group that promises guaranteed returns, asks you to deposit crypto or INR to 'activate' earnings, or pressures you to recruit friends is a scam. Genuine educators teach; they never ask for your money, your seed phrase, or remote access to your phone."
+  - question: "What is the CoinDCX customer care number?"
+    answer: "Treat any customer-care number you find through a search ad, a forwarded message or a random website as untrusted — fake-support scammers advertise lookalike numbers precisely when users are panicking about stuck withdrawals. Indian exchanges like CoinDCX handle support mainly through tickets inside the official app and website. The safe route: open the official app yourself, check the withdrawal status and announcements there, and raise a support ticket in the app. If someone who contacted you asks for an OTP, a screen-share or a verification payment to release your funds, it is a scam, whatever number they called from."
   - question: "How do I check if a crypto exchange or app is genuine?"
     answer: "Only download exchange apps from the official Google Play Store or Apple App Store listing linked from the exchange's own website — never from links sent on WhatsApp or Telegram. Check that the URL matches the official domain exactly (watch for lookalike spellings). A real exchange will never call you asking for your password, OTP, or seed phrase. When in doubt, contact support through the official website or app only."
 ---
@@ -38,6 +40,20 @@ The "support agent" sounds professional. They may know your name, your transacti
 - Never share OTPs, passwords, or your seed phrase. Ever. With anyone.
 - Only contact exchanges through the official app or website's support section. Don't Google phone numbers — scammers SEO-poison fake numbers.
 - Don't post your transaction IDs or ticket numbers in public Telegram/Discord groups.
+
+### The 60-second customer-care check
+
+Searches like "CoinDCX customer care number" spike whenever withdrawals slow down — and that panic is exactly what fake-support scammers harvest. Before you act on any "support" contact, run this one-minute check:
+
+| Step | What to do | Why it works |
+|---|---|---|
+| 1. Hang up / stop replying | End the call or chat, however urgent it sounds | Scammers need you live and rushed; real support survives a pause |
+| 2. Open the official app yourself | Type the exchange's address or open its installed app — never tap links the caller sent | You reach the real platform, not a lookalike |
+| 3. Look for the problem in-app | Check withdrawal status, announcements and your existing support tickets | A genuine issue (for example a banking-partner delay) is visible there with timelines |
+| 4. Raise a ticket inside the app | Describe the issue in the official support section and wait for the reply there | Ticket support creates a record; phone "executives" who called you create none |
+| 5. Refuse the three asks | OTP, screen-share, or a "verification"/"release" payment — any one means scam | No legitimate exchange needs any of the three to return your own money |
+
+Worked example: your INR withdrawal has been pending for five hours and a search result shows a "customer care number" promising instant release for a ₹999 verification fee. Step 3 settles it — if the app itself shows the withdrawal as processing within its stated timeline (see our guide to [CoinDCX INR withdrawal delays](/blog/coindcx-inr-withdrawal-delays-india-guide/)), there is nothing to "release", and the fee is the theft. The same calm-verification habit is the core of [buying your first Bitcoin in India safely](/blog/how-to-buy-your-first-bitcoin-in-india/): official app, your own bank account, no strangers in between.
 
 ## Scam #2: Telegram "Doubling" and Guaranteed-Return Schemes
 

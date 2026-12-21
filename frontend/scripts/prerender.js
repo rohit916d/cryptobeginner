@@ -177,6 +177,12 @@ function main() {
   }
   posts.sort((a, b) => new Date(b.fm.created_at || 0) - new Date(a.fm.created_at || 0));
   console.log(`[prerender] ${posts.length} posts found`);
+  // Noindexed dated-news posts (92, 2026-12-15) stay live for direct/social
+  // visits but must not be promoted in listing pages: homepage "Latest
+  // guides", blog index and related-guides link only indexable evergreen
+  // guides, so internal-link equity flows to pages Google should rank
+  // (fix batch 22, 2026-12-21 — homepage was headlining noindexed news).
+  const indexable = posts.filter((p) => !p.fm.noindex);
 
   const postLinks = (list) =>
     list
@@ -209,7 +215,7 @@ function main() {
           )
           .join("")}</div></div>`
       : "";
-    const related = posts
+    const related = indexable
       .filter((q) => q.slug !== p.slug && q.fm.category === p.fm.category)
       .slice(0, 3);
     const relatedHtml = related.length
@@ -282,7 +288,7 @@ ${relatedHtml}
     bodyHtml: `<main class="max-w-6xl mx-auto px-4 sm:px-6 py-14 md:py-20">
 <h1 class="text-4xl md:text-5xl font-normal text-white tracking-tight">Crypto guides for beginners in India</h1>
 <p class="mt-4 text-zinc-400">Original, educational guides on Bitcoin, blockchain, wallets, crypto taxes in India, security and scams — written in simple language. Educational content only, not financial advice.</p>
-<ul class="mt-10 space-y-4">${postLinks(posts)}</ul>
+<ul class="mt-10 space-y-4">${postLinks(indexable)}</ul>
 </main>`,
   });
 
@@ -648,7 +654,7 @@ ${groups}
 <p class="text-zinc-400 leading-relaxed" style="margin-top:0.75rem">Start here: <a href="/blog/2026-crypto-beginner-checklist-15-things-before-investing/">2026 Crypto Beginner Checklist</a> · <a href="/blog/how-to-buy-your-first-bitcoin-in-india/">How to Buy Your First Bitcoin in India</a> · <a href="/blog/7-common-crypto-scams-targeting-indians/">7 Common Crypto Scams in India</a> · <a href="/blog/crypto-tax-india-30-percent-1-percent-tds/">Crypto Tax in India: 30% + 1% TDS</a> · <a href="/blog/usdt-premium-india-guide/">Why USDT Costs More in India</a> · <a href="/blog/can-you-set-off-crypto-losses-india-guide/">Can You Set Off Crypto Losses?</a> · <a href="/learn/">Learn crypto step by step</a></p>
 </section>
 <h2 class="text-2xl md:text-3xl font-bold text-white mt-14 mb-5">Latest guides</h2>
-<ul class="guide-list">${homePostCards(posts.slice(0, 12))}</ul>
+<ul class="guide-list">${homePostCards(indexable.slice(0, 12))}</ul>
 <p class="mt-10 text-sm text-zinc-500">Educational content only. This is not financial advice. Crypto markets are volatile — never invest money you can't afford to lose.</p>
 </main>`;
   fs.writeFileSync(

@@ -31,7 +31,10 @@ export default function Blog() {
       api.get("/blog/categories"),
     ]).then(([p, c]) => {
       if (!mounted) return;
-      setPosts(p.data || []);
+      // Noindexed dated-news posts stay reachable by direct link but are
+      // not listed here — the blog index shows indexable evergreen guides
+      // only (fix batch 22, 2026-12-21; mirrors prerender.js).
+      setPosts((p.data || []).filter((post) => !post.noindex));
       setCats(["All", ...(c.data || [])]);
       setLoading(false);
     });

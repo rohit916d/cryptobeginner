@@ -55,7 +55,7 @@ What to look for in an exchange:
 - **Transparent fees** — check the trading fee (usually 0.1%–0.5% per trade in India)
 - **Track record** — how long has it been operating, and does it have a history of handling user funds responsibly?
 
-Some established options used by Indian investors include CoinDCX, WazirX, and ZebPay. Take a few minutes to compare their fees and read recent user reviews before deciding. Avoid any platform that promises guaranteed returns or pressures you to deposit quickly — those are red flags for scams.
+Some established options used by Indian investors include CoinDCX and ZebPay. WazirX is also widely known in India, but it suffered a major security breach in 2024 involving a significant loss of customer assets, followed by withdrawal restrictions and a long restructuring — factor that history into any decision, as our [CoinDCX vs WazirX vs ZebPay comparison](/blog/coindcx-vs-wazirx-vs-zebpay-india/) explains. Whichever platform you consider, compare fees, check its current withdrawal status, and read recent user reviews before deciding. Avoid any platform that promises guaranteed returns or pressures you to deposit quickly — those are red flags for scams.
 
 ## Step 2: Create Your Account and Complete KYC
 
