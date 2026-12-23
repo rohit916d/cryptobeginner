@@ -20,6 +20,40 @@ const SECURITY_HEADERS = {
   "Access-Control-Allow-Origin": "*",
 };
 
+// Fix batch 23 (2026-12-23): 28 sitemap URLs returned 404 (DB-only duplicate-variant
+// posts/lessons not in repo, so never prerendered; worker gate 404s them).
+// 301 each to its closest live canonical page to stop sitemap 404s and consolidate duplicates.
+const REDIRECTS = {
+  "/learn/crypto-token-standards-explained": "/learn/what-are-crypto-altcoins/",
+  "/learn/crypto-sim-swap-attacks": "/learn/crypto-security-best-practices/",
+  "/learn/crypto-block-explorers-explained": "/learn/what-is-blockchain/",
+  "/learn/crypto-consensus-mechanisms-explained": "/blog/proof-of-work-vs-proof-of-stake-india-guide/",
+  "/learn/crypto-honey-pots-explained": "/learn/crypto-scams/",
+  "/learn/crypto-taxes-in-india-explained": "/blog/crypto-tax-india-30-percent-1-percent-tds/",
+  "/learn/crypto-tokenomics-explained": "/learn/what-are-crypto-altcoins/",
+  "/blog/what-is-crypto-proof-of-stake-simple-guide": "/blog/proof-of-work-vs-proof-of-stake-india-guide/",
+  "/blog/what-is-crypto-gas-fees-transaction-costs-explained": "/blog/what-is-gas-fee-in-crypto-fees-explained-simply/",
+  "/blog/what-is-crypto-slippage-why-your-trade-price-changes": "/blog/what-is-crypto-slippage-a-beginner-s-guide/",
+  "/blog/what-is-dusting-attack-in-crypto-small-coin-scams-explained": "/blog/what-is-a-dusting-attack-india-guide/",
+  "/blog/what-is-a-testnet-practice-crypto-without-real-money": "/blog/what-is-a-crypto-testnet-safe-practice-networks-explained/",
+  "/blog/what-is-a-crypto-memo-or-tag-the-missing-label": "/blog/how-to-buy-your-first-bitcoin-in-india/",
+  "/blog/what-is-crypto-liquidity-market-depth-explained": "/blog/what-is-crypto-liquidity-a-beginner-s-guide/",
+  "/blog/what-is-gas-fee-in-crypto-transaction-costs-explained": "/blog/what-is-gas-fee-in-crypto-fees-explained-simply/",
+  "/blog/what-is-crypto-public-key-cryptography-explained": "/blog/what-is-a-public-key-india-guide/",
+  "/blog/what-is-crypto-slippage-price-impact-explained": "/blog/what-is-crypto-slippage-a-beginner-s-guide/",
+  "/blog/what-is-crypto-dollar-cost-averaging-a-simple-guide": "/blog/how-to-buy-your-first-bitcoin-in-india/",
+  "/blog/what-is-a-crypto-paper-wallet-offline-storage-explained": "/blog/what-is-a-paper-wallet-india-guide/",
+  "/blog/what-is-crypto-seed-phrase-backup-recovery-explained": "/blog/what-is-a-crypto-seed-phrase-backup-recovery-explained/",
+  "/blog/what-is-crypto-liquidation-margin-calls-explained": "/blog/crypto-liquidation-cascade-explained-india-guide/",
+  "/blog/what-is-crypto-staking-earning-rewards-explained-simply": "/blog/what-is-crypto-staking-earning-rewards-explained/",
+  "/blog/what-is-a-crypto-gas-fee-transaction-costs-explained": "/blog/what-is-gas-fee-in-crypto-fees-explained-simply/",
+  "/blog/what-is-a-crypto-cold-wallet-the-offline-storage-guide": "/blog/what-is-a-crypto-hot-wallet-vs-cold-wallet/",
+  "/blog/what-is-crypto-slippage-price-shifts-explained": "/blog/what-is-crypto-slippage-a-beginner-s-guide/",
+  "/blog/what-is-a-crypto-public-key-the-digital-lock-explained": "/blog/what-is-a-public-key-india-guide/",
+  "/blog/what-is-crypto-mempool-the-waiting-room-explained": "/blog/what-is-a-crypto-mempool-the-waiting-room-explained/",
+  "/blog/what-is-a-crypto-testnet-the-sandbox-explained": "/blog/what-is-a-crypto-testnet-safe-practice-networks-explained/",
+};
+
 let manifestCache = null;
 
 async function loadManifest(env, origin) {
@@ -66,6 +100,11 @@ export default {
     if (url.pathname === "/sitemap.xml" || url.pathname.startsWith("/api/")) {
       const target = BACKEND + url.pathname + url.search;
       return fetch(target, request);
+    }
+
+    const redirectPath = url.pathname.length > 1 ? url.pathname.replace(/\/+$/, "") : url.pathname;
+    if (REDIRECTS[redirectPath]) {
+      return Response.redirect(url.origin + REDIRECTS[redirectPath], 301);
     }
 
     const manifest = await loadManifest(env, url.origin);
