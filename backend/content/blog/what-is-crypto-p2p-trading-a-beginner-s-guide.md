@@ -130,3 +130,4 @@ If you found this guide useful, these related guides will help you go deeper:
 - [What Is a Crypto Escrow Service? Safe Deals Explained](/blog/what-is-a-crypto-escrow-service-india-guide/)
 - [What Is a Digital Signature in Crypto? Signing Explained](/blog/what-is-a-digital-signature-in-crypto-india-guide/)
 - [What Is Account Abstraction? Simpler Wallets Explained](/blog/what-is-account-abstraction-wallets-india-guide/)
+- [Bank Account Frozen After a P2P Crypto Sale in India? Why It Happens and What to Do](/blog/p2p-bank-account-freeze-india-guide)
