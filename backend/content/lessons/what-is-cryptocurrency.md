@@ -1,8 +1,8 @@
 ---
-title: What is Cryptocurrency?
+title: "What Is Cryptocurrency? India Guide — Legal Status, 30% Tax & How to Start (2026)"
 level: beginner
 order: 3
-summary: "What is cryptocurrency? A beginner's guide for India — how crypto works, the main types (Bitcoin, Ethereum, stablecoins), whether it is legal in India, the 30% tax and 1% TDS, and how to start safely."
+summary: "Cryptocurrency is digital money on a blockchain. India guide: is crypto legal, 30% tax + 1% TDS explained, the main types, and how beginners can start safely."
 read_time: 6
 author: Crypto Beginner Editorial Team
 created_at: 2026-08-05T10:00:00+00:00
