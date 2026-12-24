@@ -111,6 +111,7 @@ The money you take out of crypto is only truly yours once it is sitting in your 
 
 ## Keep Learning
 
-- [UPI to Crypto: How Indians Deposit INR on Exchanges](/blog/upi-to-crypto-how-indians-deposit-inr-on-exchanges/) — a beginner-friendly guide to upi to crypto
-- [What Is an OCO Order? One-Cancels-the-Other Explained](/blog/what-is-an-oco-order-india-guide/) — explains what an oco order is and why it matters
-- [What Is a Crypto Market Maker? Liquidity Explained](/blog/what-is-a-crypto-market-maker-india-guide/) — explains what a crypto market maker is and why it matters
+- [CoinDCX INR Withdrawal Delays: What Indian Users Must Know](/blog/coindcx-inr-withdrawal-delays-india-guide/) — normal INR timelines, crypto-withdrawal (CW) access, and what to check when a payout is stuck
+- [Crypto Tax in India: 30% Rule, 1% TDS & How to File](/blog/crypto-tax-india-30-percent-1-percent-tds/) — what the sale you just made means for your return
+- [Bank Account Frozen After a P2P Crypto Sale?](/blog/p2p-bank-account-freeze-india-guide/) — why P2P exits carry a freeze risk the order-book route does not
+- [UPI to Crypto: How Indians Deposit INR on Exchanges](/blog/upi-to-crypto-how-indians-deposit-inr-on-exchanges/) — the deposit side of the same INR rails

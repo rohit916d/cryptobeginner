@@ -45,7 +45,19 @@ Then there is the 1% TDS under Section 194S. On most crypto transfers above a sm
 
 Finally, there is the reporting rule. Every VDA transfer must be listed in Schedule VDA with the date of acquisition, date of transfer, cost, and consideration received. If you made 200 trades in a year, that is 200 lines of detail. A calculator can generate that list; doing it by hand is where most people give up or make mistakes.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were checked in December 2026. Verify the latest rules before filing. The full rules, with filing steps, are in our [crypto tax in India guide](/blog/crypto-tax-india-30-percent-1-percent-tds/).
+
+### A worked example: why the loss does not reduce your tax
+
+Suppose you made exactly two sales in a year:
+
+| Sale | Cost of acquisition | Sale value | Gain / loss | Tax at 30% |
+|---|---|---|---|---|
+| Sale A | ₹1,00,000 | ₹1,40,000 | +₹40,000 gain | ₹12,000 |
+| Sale B | ₹80,000 | ₹50,000 | −₹30,000 loss | ₹0 — and it cannot offset Sale A |
+| **Total** | | | **Net +₹10,000** | **₹12,000** (plus surcharge/cess where applicable) |
+
+Your net profit is only ₹10,000, yet the tax is ₹12,000 — because India taxes each gain on its own and does not let the ₹30,000 loss reduce it. This is the single most common surprise a calculator reveals, and the reason checking its per-transfer list matters more than its headline total. The 1% TDS deducted on each sale (₹1,400 on Sale A, ₹500 on Sale B) is separate: it is an advance payment you adjust against your total tax when you file, not an extra tax on top. Keeping the records behind numbers like these is covered in [how to keep crypto records for tax filing](/blog/how-to-keep-crypto-records-india-tax-filing/), and the sale itself in [how to exit crypto and withdraw INR safely](/blog/how-to-exit-crypto-in-india-sell-safely-withdraw-inr/).
 
 ## What Numbers a Calculator Needs From You
 

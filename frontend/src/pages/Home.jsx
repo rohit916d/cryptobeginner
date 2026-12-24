@@ -194,6 +194,8 @@ export default function Home() {
             <Link to="/blog/usdt-premium-india-guide" className="text-[#C8F169] hover:underline">Why USDT Costs More in India</Link>
             {" · "}
             <Link to="/blog/can-you-set-off-crypto-losses-india-guide" className="text-[#C8F169] hover:underline">Can You Set Off Crypto Losses?</Link>
+            {" · "}
+            <Link to="/blog/coindcx-inr-withdrawal-delays-india-guide" className="text-[#C8F169] hover:underline">CoinDCX Withdrawal Delays Explained</Link>
           </p>
         </div>
         </Reveal>

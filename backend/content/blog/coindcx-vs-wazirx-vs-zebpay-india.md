@@ -108,3 +108,4 @@ If you found this guide useful, these related guides will help you go deeper:
 - [Best Crypto Exchange for Beginners: What to Compare (India)](https://cryptobeginner.in/blog/best-crypto-exchange-for-beginners-india-guide)
 - [Crypto Exchange Fees Explained: How Exchanges Earn Money](https://cryptobeginner.in/blog/crypto-exchange-fees-explained-india)
 - [Crypto Leverage Explained: Why Beginners Should Avoid It](https://cryptobeginner.in/blog/crypto-leverage-explained-why-beginners-should-avoid-it)
+- [CoinDCX INR Withdrawal Delays: What Indian Users Must Know](/blog/coindcx-inr-withdrawal-delays-india-guide/) — check the withdrawal experience before you deposit, not after
