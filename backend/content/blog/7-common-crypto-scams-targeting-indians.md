@@ -79,6 +79,7 @@ Another variant: the scammer sends payment from a third party's account (a stole
 - Only accept payments to the exact account details registered on the P2P platform.
 - Never cancel a trade or release crypto under time pressure. Urgency is the scammer's favourite tool.
 - Stick to the platform's escrow and dispute process — never take a P2P deal "off-platform" on WhatsApp to save a fee.
+- Even a genuine-looking payment can freeze your account later if the money came from a fraud chain — our guide on [bank account freezes after P2P crypto sales](/blog/p2p-bank-account-freeze-india-guide/) explains why honest sellers get caught and what to do.
 
 ## Scam #4: Fake Crypto Apps and "Mining" Apps
 

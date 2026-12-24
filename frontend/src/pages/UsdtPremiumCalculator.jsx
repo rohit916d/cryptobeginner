@@ -220,8 +220,9 @@ export default function UsdtPremiumCalculator() {
         (TDS) on crypto transfers, a 30% tax on crypto gains, and cautious banking channels
         for crypto businesses. When buyers compete for a limited pool of tokens, the rupee
         price rises above what the dollar exchange rate implies. Enforcement actions that
-        squeeze supply have pushed the premium past 8.5% within a weekend, and it stretched
-        to +12.85% on 25 November 2026. (Tax note: crypto tax rules can change — the 30%
+        squeeze supply have pushed the premium past 8.5% within a weekend, it stretched
+        to +12.85% on 25 November 2026, and it cooled to about +5.3% by 24 December 2026
+        (about ₹97.81 per USDT against a ₹92.85 dollar reference). (Tax note: crypto tax rules can change — the 30%
         rate and 1% TDS described here were current as of September 2026. Verify the latest
         rules before filing.)
       </p>
@@ -230,8 +231,8 @@ export default function UsdtPremiumCalculator() {
       <p className="text-zinc-400 mt-3 leading-relaxed">
         There is no official "normal", but the readings documented in our guide give a sense
         of scale: through July–October 2026 the premium mostly sat between about 2.5% and
-        7% (30-day average near 5%), it was 5.97% on 5 November 2026, and it spiked to
-        +12.85% on 25 November 2026. A premium in low single digits is unremarkable for
+        7% (30-day average near 5%), it was 5.97% on 5 November 2026, it spiked to
+        +12.85% on 25 November 2026, and it cooled to about +5.3% by 24 December 2026. A premium in low single digits is unremarkable for
         India; anything in double digits means supply is under real strain. Remember the
         premium also works in reverse when you sell: if it shrinks between your buy and
         sell, part of your return disappears even if USDT stays at $1 globally.

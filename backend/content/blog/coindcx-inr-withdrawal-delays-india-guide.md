@@ -1,7 +1,7 @@
 ---
 title: "CoinDCX INR Withdrawal Delays: What Indian Users Must Know"
 category: "Regulation"
-excerpt: "CoinDCX says INR withdrawals are taking 4–6 hours amid banking-partner changes. Trading works and funds are safe — here is what is delayed and what to do."
+excerpt: "CoinDCX withdrawal stuck? INR payouts normally take up to 6 hours below ₹5 lakh. INR delay vs crypto-withdrawal (CW) access explained — what to check, and the fake-support trap to avoid."
 read_time: 9
 author: Crypto Beginner Editorial Team
 cover_image: "/covers/regulation.jpg"
@@ -113,6 +113,19 @@ Withdrawal delays are exactly when scams peak, because worried users search for 
 - **Withdraw only to your own bank account**, in the same name as your KYC. Third-party accounts are rejected and can freeze the payout.
 - **If you are new to this:** the safest first purchase is a small one, with the full cycle tested — deposit, buy, and a small withdrawal back to your bank — before larger amounts. Our step-by-step guide on [how to buy your first Bitcoin in India](/blog/how-to-buy-your-first-bitcoin-in-india/) includes a safety checklist for exactly this, and our [guide to storing crypto safely](/blog/how-to-store-crypto-safely-india-beginners-guide/) covers what to do with larger holdings.
 
+## INR Withdrawal vs Crypto Withdrawal: Two Different Problems
+
+Many users searching "CoinDCX withdrawal problem" are actually facing one of two different things, and the fix is different for each:
+
+| | INR withdrawal (rupees to your bank) | Crypto withdrawal (coins to an outside wallet) |
+|---|---|---|
+| What moves | Rupees from your CoinDCX INR wallet to your bank account | Crypto from CoinDCX to an external wallet or another exchange |
+| Normal timing | Up to 6 hours below ₹5 lakh; up to 72 hours above it (banking schedules) | Depends on the coin and network, once access is enabled |
+| Common blocker | Banking-partner processing delays, name mismatch with KYC | No Crypto Withdrawal (CW) access on the account |
+| What to do | Wait for the stated window, keep screenshots, ticket in-app if it overruns | Check whether CW access is offered to your account in the app |
+
+CoinDCX grants external crypto-withdrawal (CW) access only to accounts that pass its internal risk and compliance checks — if you do not see a withdraw option for a coin, that usually means CW access is not enabled for your account, not that your coins are missing. One trade-off CoinDCX states on its support page: requesting CW access disables UPI deposits on the account, while NEFT and RTGS bank deposits remain available. Weigh that before opting in — if you deposit by UPI every week and rarely move coins out, the INR route may suit you better. And whichever withdrawal is stuck, the safety rule is the same: support only inside the official app, never a "customer care" number from search or social media.
+
 ## Frequently Asked Questions
 
 ### Why is my CoinDCX INR withdrawal taking 4 to 6 hours?
@@ -123,6 +136,10 @@ Because CoinDCX's banking partners are rolling out processing changes, and those
 
 CoinDCX says yes. Its 19 November 2026 notice says user funds are safe and trading continues to work normally, and it describes the problem as processing changes at its banking partners rather than a security incident or a problem with the exchange itself. No loss of funds has been reported, and unlike a suspension, withdrawals have not stopped — they are slower. Still, it is sensible to keep screenshots of your balances and any pending withdrawal requests, and to follow CoinDCX's own status page and X account rather than rumours on social media.
 
+### Why is there no crypto withdraw option on my CoinDCX account?
+
+Usually because external crypto withdrawals need Crypto Withdrawal (CW) access, which CoinDCX enables only after its own risk and compliance evaluation of the account. Eligible accounts see an opt-in option in the app. Note the trade-off CoinDCX states: requesting CW access disables UPI deposits, while NEFT/RTGS deposits keep working. This is separate from INR withdrawal delays, which are about rupees moving to your bank.
+
 ### Can I still trade and deposit INR on CoinDCX while withdrawals are slow?
 
 Yes, according to CoinDCX's own notice. Trading continues to work normally, and the company has reported no problem with deposits or with crypto withdrawals — only INR withdrawals are slower than usual. That matters for planning: money you deposit or trade now is usable on the platform, but moving rupees back to your bank will take longer than usual until the banking changes settle. CoinDCX has not given a date for when normal speeds return, so check its status page before assuming the delay has ended.
@@ -132,3 +149,5 @@ Yes, according to CoinDCX's own notice. Trading continues to work normally, and 
 - [Coinbase INR Withdrawals Halted in India: Explained](/blog/coinbase-inr-withdrawals-halted-india-guide)
 - [Coinbase Partially Resumes INR Withdrawals in India](/blog/coinbase-partially-resumes-inr-withdrawals-india-guide)
 - [CoinDCX Plotline Breach: What Indian Users Must Know](/blog/coindcx-plotline-vendor-breach-india-guide)
+- [7 Common Crypto Scams in India](/blog/7-common-crypto-scams-targeting-indians/)
+- [Bank Account Frozen After a P2P Crypto Sale in India?](/blog/p2p-bank-account-freeze-india-guide/)

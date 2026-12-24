@@ -19,7 +19,7 @@ Paying tax on your crypto profits is not the fun part of investing — but ignor
 
 > **Educational content only.** This is not financial advice or tax advice. Crypto tax rules in India are strict — consider consulting a qualified tax professional (CA) for your specific situation.
 
-*Updated 15 December 2026: added a full-year worked example combining a gain, a loss and TDS credits. The 30% rate and 1% TDS described here were current as of December 2026 — verify the latest rules before filing.*
+*Updated 24 December 2026: added P2P bank-freeze guidance link. Updated 15 December 2026: added a full-year worked example combining a gain, a loss and TDS credits. The 30% rate and 1% TDS described here were current as of December 2026 — verify the latest rules before filing.*
 
 *Tax note: the 30% rate and 1% TDS described here were current as of September 2026. Tax rules can change — verify the latest rules before filing.*
 
@@ -189,6 +189,7 @@ Notice what this example shows: your combined trading result was ₹67,000 ahead
 - If your trades are more than a handful, try a crypto tax calculator built for Indian rules before filing season.
 - When in doubt about gifts, airdrops, or large gains, a one-time consultation with a CA who understands crypto is money well spent.
 - Read our guide on [how crypto exchanges make money](/blog/how-crypto-exchanges-make-money-and-what-it-costs-you) to understand the fees eating into your returns alongside tax.
+- Selling through P2P instead of an exchange? Read [why bank accounts get frozen after P2P crypto sales in India](/blog/p2p-bank-account-freeze-india-guide/) before you accept a stranger's UPI payment.
 
 *This article is for educational purposes only and is not tax or financial advice. Tax laws are complex and change over time — consult a qualified professional for advice specific to your situation.*
 

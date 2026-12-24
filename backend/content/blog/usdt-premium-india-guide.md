@@ -1,7 +1,7 @@
 ---
 title: "Why USDT Costs 6% More in India: The Premium Explained"
 category: "Altcoins"
-excerpt: "On 25 Nov 2026, India's USDT premium hit +12.85%: 1 USDT cost ₹104.71 while a dollar cost ₹92.92. Why the gap exists — and how to check it yourself."
+excerpt: "USDT price in India: 1 USDT cost about ₹98 on 24 Dec 2026 while a dollar cost about ₹93 — a +5.3% premium. Why USDT-to-INR costs more, and how to check today's gap yourself."
 read_time: 9
 author: Crypto Beginner Editorial Team
 cover_image: "/covers/crypto.jpg"
@@ -33,6 +33,9 @@ A dollar and a dollar-linked token sound as though they should cost roughly the 
 | 5 November 2026 | 5.97% | ₹100.18 against a dollar reference of ₹94.64 |
 | 6 November 2026 (morning) | ~6.14% | About ₹100.30 per USDT |
 | 25 November 2026 | +12.85% | ₹104.71 against a dollar reference of ₹92.92; P2P buy listings near ₹105–106 |
+| 24 December 2026 | About +5.3% | About ₹97.81 on Indian exchanges against a dollar reference of ₹92.85 (morning reading) |
+
+*Updated 24 December 2026: added the 24 December reading above. The premium has cooled from November's spike back into the 5–6% band — still well above the dollar rate, so the check-before-you-buy habit in this guide still matters.*
 
 The pattern in the table matters more than any single row: the premium sat in a 2.5%–7% band for months, spiked when enforcement tightened supply in June, and stretched to nearly 13% by late November. Each reading is explained in the sections that follow.
 
@@ -148,6 +151,8 @@ For Indian users, the premium is not a mystery and not a scam. It is a visible, 
 ## Keep Learning
 
 - [USDT Premium Calculator — Check Today's Premium Yourself](/tools/usdt-premium-calculator/)
+- [How to Buy Your First Bitcoin in India](/blog/how-to-buy-your-first-bitcoin-in-india/)
+- [Crypto Tax in India: 30% Rule and 1% TDS](/blog/crypto-tax-india-30-percent-1-percent-tds/)
 - [Stablecoins Explained: USDT, USDC, and Beyond](/blog/stablecoins-explained)
 - [What Is a Stablecoin Depeg? Why Pegs Break Explained](/blog/what-is-a-stablecoin-depeg-india-guide)
 - [ED Crypto Searches in India: FEMA Rules Explained Simply](/blog/ed-crypto-searches-fema-india-guide)
