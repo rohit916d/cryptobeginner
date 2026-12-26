@@ -41,7 +41,7 @@ const REDIRECTS = {
   "/blog/what-is-gas-fee-in-crypto-transaction-costs-explained": "/blog/what-is-gas-fee-in-crypto-fees-explained-simply/",
   "/blog/what-is-crypto-public-key-cryptography-explained": "/blog/what-is-a-public-key-india-guide/",
   "/blog/what-is-crypto-slippage-price-impact-explained": "/blog/what-is-crypto-slippage-a-beginner-s-guide/",
-  "/blog/what-is-crypto-dollar-cost-averaging-a-simple-guide": "/blog/how-to-buy-your-first-bitcoin-in-india/",
+  "/blog/what-is-crypto-dollar-cost-averaging-a-simple-guide": "/blog/crypto-sip-rupee-cost-averaging-bitcoin-india/",
   "/blog/what-is-a-crypto-paper-wallet-offline-storage-explained": "/blog/what-is-a-paper-wallet-india-guide/",
   "/blog/what-is-crypto-seed-phrase-backup-recovery-explained": "/blog/what-is-a-crypto-seed-phrase-backup-recovery-explained/",
   "/blog/what-is-crypto-liquidation-margin-calls-explained": "/blog/crypto-liquidation-cascade-explained-india-guide/",
