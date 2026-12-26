@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Binance bStocks Dividend Suspensions Explained for India"
 category: "Trading"
 excerpt: "Binance will pause deposits and withdrawals for 12 bStocks from 12 December for dividend payouts. What stays open, who qualifies, and the India angle."

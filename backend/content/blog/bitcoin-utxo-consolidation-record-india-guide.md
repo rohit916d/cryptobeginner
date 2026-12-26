@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Bitcoin UTXO Consolidation Hits Record 175,000 BTC"
 category: "Bitcoin"
 excerpt: "Bitcoin UTXO consolidation hit a record 175,000 BTC a day. What UTXOs are, why exchanges are merging coins, and what Indian beginners should understand."

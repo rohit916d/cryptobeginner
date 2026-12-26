@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Blumenthal Crypto Probe: Jan 4 Deadline India Guide"
 category: "Regulation"
 excerpt: "Senator Blumenthal gave Binance, Tether and two Trump-linked crypto firms until 4 January 2027 to hand over records. What it means for Indian users."

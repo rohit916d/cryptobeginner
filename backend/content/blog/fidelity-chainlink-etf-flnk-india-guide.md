@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Fidelity Chainlink ETF Filing: What FLNK Means for India"
 category: "Regulation"
 excerpt: "Fidelity has filed with the SEC for a spot Chainlink ETF, ticker FLNK. What the filing says, why it will not stake LINK, and what it means for Indian users."

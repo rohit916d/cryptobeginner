@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Goldman Sachs Scraps Bitcoin Premium Income ETF, Explained"
 category: "Bitcoin"
 excerpt: "Goldman Sachs withdrew its Bitcoin Premium Income ETF before launch after seven delays. What a covered-call Bitcoin ETF is and what India users should know."

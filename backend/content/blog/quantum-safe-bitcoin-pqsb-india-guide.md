@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Quantum-Safe Bitcoin Transactions (PQSB): India Guide"
 category: "Bitcoin"
 excerpt: "Seven quantum-resistant Bitcoin transactions landed in blocks mined by four major pools — no protocol change needed. What PQSB is and what it means for Indian holders."

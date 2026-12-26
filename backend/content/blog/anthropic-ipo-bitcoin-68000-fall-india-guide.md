@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Anthropic IPO and Bitcoin's $68,000 Fall: Explained"
 category: "Bitcoin"
 excerpt: "Bitcoin fell to $68,000 as Anthropic's $64.4B IPO pulled cash from liquid markets. The rotation theory, the SpaceX precedent and the India angle, explained."

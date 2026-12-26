@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Binance Withdrawals Restart: What Indian Users Must Know"
 category: "Security"
 excerpt: "Binance aims to restart withdrawals in phases after its $6.3B breach, with 80% of funds covered and a reserves report due 2 Nov. What Indian users must check."

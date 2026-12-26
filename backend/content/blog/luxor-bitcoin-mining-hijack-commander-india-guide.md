@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Bitcoin Mining Hijack: Luxor's 13 EH/s Rerouted to OCEAN"
 category: "Security"
 excerpt: "Attackers hijacked Luxor's Commander tool and rerouted Bitcoin hashrate to the OCEAN pool. What happened, what was lost, and what Indian miners should know."

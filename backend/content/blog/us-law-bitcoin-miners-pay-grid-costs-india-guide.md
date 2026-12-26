@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "US Law: Bitcoin Miners Must Pay Grid Costs: India Guide"
 category: "Regulation"
 excerpt: "The US signed a law forcing Bitcoin miners and AI data centres to pay the full cost of the grid power they use. Here is what the BAAJA law changes."

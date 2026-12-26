@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "BitMart and Mercado Bitcoin Hacks: Same Attackers?"
 category: "Security"
 excerpt: "BitMart and Mercado Bitcoin were hacked on 2 November, with on-chain data linking the attacks. What is proven, what is not, and what Indian users should do."

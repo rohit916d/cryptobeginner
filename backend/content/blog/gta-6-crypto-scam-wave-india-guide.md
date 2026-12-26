@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "GTA 6 Crypto Scams: 8,800 Fake Tokens Target Indians"
 category: "Security"
 excerpt: "GTA VI launches today — and scammers are ready. Blockaid flagged 8,800+ fake GTA tokens on Solana. How the drainers work and how Indian gamers stay safe."

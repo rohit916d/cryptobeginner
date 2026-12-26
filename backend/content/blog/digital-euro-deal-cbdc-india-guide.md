@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Digital Euro Deal Explained: CBDC Guide for Indians"
 category: "Regulation"
 excerpt: "EU lawmakers agreed a digital euro framework on 10 December 2026. Holding caps, offline payments, 2027 pilot and what it means versus India e-rupee."

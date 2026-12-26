@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Nvidia Q3 Earnings Beat: What It Means for Bitcoin"
 category: "Trading"
 excerpt: "Nvidia beat forecasts with $115.8B revenue and $130B guidance in its first results since Jensen Huang resigned. What it means for Bitcoin and Indian investors."

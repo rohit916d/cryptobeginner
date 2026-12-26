@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Bitcoin White Paper Turns 18: What It Means for India"
 category: "Bitcoin"
 excerpt: "Bitcoin's white paper turns 18 on 31 October 2026. What Satoshi Nakamoto proposed, how Bitcoin changed, and what Indian beginners should know today."

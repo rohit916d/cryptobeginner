@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Trezor Skladon Breach: 27,000 Orders Exposed, India Guide"
 category: "Security"
 excerpt: "Trezor says shipping partner Skladon was breached, exposing names, phones and home addresses for 27,000 hardware wallet orders. What Indian buyers must know."

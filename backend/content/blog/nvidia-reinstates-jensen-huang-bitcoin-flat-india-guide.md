@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Nvidia Reinstates Huang: NVDA +31% as Bitcoin Stays Flat"
 category: "Bitcoin"
 excerpt: "Nvidia's board reversed course and brought Jensen Huang back as CEO on 23 November. Shares soared 31% and the Nasdaq jumped 6.5% — while Bitcoin barely moved."

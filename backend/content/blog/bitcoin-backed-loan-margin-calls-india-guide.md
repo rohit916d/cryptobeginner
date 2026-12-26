@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Bitcoin-Backed Loan Margin Calls Hit After $42,000 Crash"
 category: "Bitcoin"
 excerpt: "Trump Media paid $25M to cover a margin call on its $200M Bitcoin-backed loan as BTC crashed to $42,000. How margin calls work — and what India must know."

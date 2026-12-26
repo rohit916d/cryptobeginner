@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Bitcoin Below $70,000: Why a Strong Dollar Is Hurting Crypto"
 category: "Bitcoin"
 excerpt: "Bitcoin fell below $70,000 on 13 November as the US dollar hit a 19-month high. Why a strong dollar pressures crypto, and what Indian users should know."

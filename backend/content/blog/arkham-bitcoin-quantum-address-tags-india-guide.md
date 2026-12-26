@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Arkham Tags 1.185 Billion Bitcoin Addresses for Quantum"
 category: "Security"
 excerpt: "Arkham now labels 1.185 billion Bitcoin addresses by type and flags exposed public keys. What the tag means, what it does not, and the India angle."

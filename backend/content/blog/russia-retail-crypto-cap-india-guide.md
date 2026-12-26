@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Russia Caps Retail Crypto at ₹3.46 Lakh: India Comparison"
 category: "Regulation"
 excerpt: "Russia will let ordinary investors buy only Bitcoin, Ether and USDT from 17 November, capped at about ₹3.46 lakh a year. How it compares with India."

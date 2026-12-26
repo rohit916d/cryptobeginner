@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Binance Tokenized IPO Plan: What Indian Investors Must Know"
 category: "Trading"
 excerpt: "Binance plans tokenized IPOs so companies can issue shares onchain — pending regulatory approval. What the plan is, what exists today, and the India angle."

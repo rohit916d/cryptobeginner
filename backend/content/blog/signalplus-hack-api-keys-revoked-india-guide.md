@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "SignalPlus Hack: API Keys Revoked — India Safety Guide"
 category: "Security"
 excerpt: "Binance and Deribit revoked every SignalPlus API key after a hack that began with a fake Teams invite. What happened, and what Indian users should do now."

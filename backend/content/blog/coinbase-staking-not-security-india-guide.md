@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Coinbase Staking Ruling Explained: Guide for India"
 category: "Regulation"
 excerpt: "A Washington judge ruled Coinbase staking is not a security, setting aside a $4 million fine. What it means for Indian staking users, tax and rewards."

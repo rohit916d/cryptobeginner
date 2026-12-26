@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Delhi Police Bust Binance P2P Phishing Scam: India Guide"
 category: "Security"
 excerpt: "Delhi Police arrested four men who drained 4,985 USDT from a trader via Binance P2P deals and phishing links. How it worked — and how sellers can stay safe."

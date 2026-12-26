@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Bitcoin ETF Outflows: $1.8B Leaves in a Record Week"
 category: "Bitcoin"
 excerpt: "US spot Bitcoin ETFs lost $1.79 billion last week — the third-largest weekly outflow ever. Here is what the record flows mean for Indian investors."

@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "What Are Memecoins? Risks Beginners Should Know"
 category: Trading Basics
 excerpt: "Memecoins run on jokes, community, and attention — not fundamentals. Learn what they are, why they move, and how to weigh the risk."

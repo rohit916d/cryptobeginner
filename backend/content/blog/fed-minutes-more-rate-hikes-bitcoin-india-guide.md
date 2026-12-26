@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Fed Minutes Signal More Rate Hikes: Bitcoin Below $63,000"
 category: "Regulation"
 excerpt: "The Fed's October meeting minutes show almost all officials expect more rate hikes — and Bitcoin slipped below $63,000 as December hike odds neared 96%."

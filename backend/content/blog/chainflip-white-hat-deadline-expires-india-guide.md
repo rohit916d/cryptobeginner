@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Chainflip White-Hat Deadline Expires: No Funds Returned"
 category: "Security"
 excerpt: "Chainflip's 18:38 UTC deadline passed with nothing returned. The incident report reveals how the attacker broke in — and what it means for Indian users."

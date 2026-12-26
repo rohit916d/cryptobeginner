@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Binance Reopens More Withdrawals: What India Must Know"
 category: "Security"
 excerpt: "Binance reopens withdrawals on more networks from 3 November. Which assets are back, what is still paused, and what Indian users should check first."

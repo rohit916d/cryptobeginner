@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Warren Buffett Dies at 96: What He Said About Bitcoin"
 category: "Bitcoin"
 excerpt: "Warren Buffett died on 1 December at 96. The investing legend called Bitcoin 'rat poison squared' — here is what he said, and what Indian beginners can learn."

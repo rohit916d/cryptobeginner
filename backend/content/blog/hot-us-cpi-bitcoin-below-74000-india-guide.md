@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Hot US CPI Sends Bitcoin Below $74,000: India Guide"
 category: "Bitcoin"
 excerpt: "October US inflation came in hotter than expected, Bitcoin slipped below $74,000 and $200M in longs were liquidated in minutes. An India explainer."

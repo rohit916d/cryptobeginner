@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "ZachXBT $133M EU Crypto Theft Explained: India Guide"
 category: "Security"
 excerpt: "ZachXBT raised a suspected EU crypto theft to over $133 million on 3 November 2026, with Kraken restricting accounts. What is confirmed, and what is not."

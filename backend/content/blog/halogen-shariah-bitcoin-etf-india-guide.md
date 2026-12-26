@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "World's First Shariah Bitcoin ETF Lists Dec 2: India Guide"
 category: "Bitcoin"
 excerpt: "Malaysia's Halogen Shariah Bitcoin ETF, the world's first Shariah-compliant spot Bitcoin ETF, lists on 2 December. What it is — and what it means for India."

@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "What FDIC's Final Stablecoin Rule Means for India Users"
 category: "Regulation"
 excerpt: "The FDIC final stablecoin rule lets US state banks issue dollar tokens through subsidiaries from January 2027. Reserves, redemption and India impact explained."

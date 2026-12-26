@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Binance Restores HYPE and APT Withdrawals: India Guide"
 category: "Security"
 excerpt: "Binance restored HYPE and APT withdrawals on 8 November, ahead of schedule — but reserve data shows billions left the exchange. What Indian users should check."

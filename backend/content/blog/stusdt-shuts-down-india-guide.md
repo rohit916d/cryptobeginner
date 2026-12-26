@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "stUSDT Shuts Down: What Indian Holders Must Do Now"
 category: "DeFi"
 excerpt: "stUSDT is winding down: yield stopped on 14 November 2026 and holders must redeem by 14 May 2027. What it means, and the steps Indian holders should take."

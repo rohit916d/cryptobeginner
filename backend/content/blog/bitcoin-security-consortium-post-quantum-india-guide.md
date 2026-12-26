@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Bitcoin Security Consortium Backs Post-Quantum Plan"
 category: "Security"
 excerpt: "On 7 December, BlackRock, Fidelity, Coinbase and Strategy backed Bitcoin's post-quantum plan — and Coinbase gave $1M to quantum research for Bitcoin."

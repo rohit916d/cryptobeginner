@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Binance Pool Shuts Down Today: What Indian Miners Must Do"
 category: "Bitcoin"
 excerpt: "Binance Pool — once over 2% of Bitcoin mining — closes today, 10 November 2026. What shuts down at 12:30 IST, and the checklist for Indian miners."

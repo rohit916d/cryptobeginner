@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "CoinDCX Plotline Breach: What Indian Users Must Know"
 category: "Security"
 excerpt: "CoinDCX says a breach at messaging vendor Plotline exposed customer names, emails and linked bank names in October. What was taken and what Indian users should do."

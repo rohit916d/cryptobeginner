@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Polygon Hard Fork Plan to Recover $6.5M Stolen POL"
 category: "Ethereum"
 excerpt: "Polygon has proposed a rare hard fork to return $6.5M in stolen POL to Binance and Polymarket. This guide explains the plan, the debate, and the India angle."

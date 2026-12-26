@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Binance $6.5B Freezing Order: What It Means for India"
 category: "Regulation"
 excerpt: "Binance has won a $6.5B worldwide freezing order from Abu Dhabi's ADGM Courts over the October hack. Here's how it works and what Indian users should know."

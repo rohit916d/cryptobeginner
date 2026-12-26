@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Hyperliquid Squeezed: Hong Kong Flags It, CFTC Sets US Route"
 category: "Regulation"
 excerpt: "The CFTC chair says Hyperliquid must register or partner to serve US retail — the same week Hong Kong flagged it as suspicious. What it means for Indian users."

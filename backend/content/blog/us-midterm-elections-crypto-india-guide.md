@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "US Midterms and Crypto: What It Means for Indian Users"
 category: "Regulation"
 excerpt: "Americans vote in the US midterm elections on 3 November 2026, with crypto regulation on the ballot. What the result can — and cannot — change for Indian users."

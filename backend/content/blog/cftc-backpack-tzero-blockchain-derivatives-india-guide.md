@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "CFTC Approves Blockchain Derivatives Exchanges: India Guide"
 category: "Regulation"
 excerpt: "The US CFTC has approved Backpack and tZERO to run blockchain-based derivatives exchanges. What the first-of-its-kind licences mean for Indian crypto users."

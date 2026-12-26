@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "AP CID Cracks Rs 15 Crore Crypto Fraud: What Happened"
 category: "Security"
 excerpt: "Andhra Pradesh CID traced Rs 15 crore in fake crypto investments to four Gate.io accounts and secured a court order returning the funds to the Tenali victim."

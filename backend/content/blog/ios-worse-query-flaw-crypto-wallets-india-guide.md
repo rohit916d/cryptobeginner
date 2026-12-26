@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "iPhone iOS Flaw Puts Crypto Wallet Keys at Risk: India Guide"
 category: "Security"
 excerpt: "Binance warned on 10 November 2026 that an iOS flaw called worse_query could let malicious apps read wallet seed phrases. What Indian iPhone users should do."

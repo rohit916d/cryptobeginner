@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Coinone Data Breach: Passwords, IDs Exposed in Vendor Hack"
 category: "Security"
 excerpt: "Coinone says an attacker broke into its outsourced support provider, exposing customer passwords and ID numbers. What leaked, and what Indian users should do."

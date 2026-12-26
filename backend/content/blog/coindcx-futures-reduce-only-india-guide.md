@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "CoinDCX Futures Reduce-Only Mode Explained for India"
 category: "Trading"
 excerpt: "CoinDCX put futures in reduce-only mode after Binance's incident hit liquidity, then restored most trading. What changed, and why four tokens stayed restricted."

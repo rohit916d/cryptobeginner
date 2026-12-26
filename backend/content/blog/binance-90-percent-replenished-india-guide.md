@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Binance Replenishes 90% After $6.3B Hack: India Guide"
 category: "Security"
 excerpt: "Binance says 90% of its $6.3B hack losses are now covered, with 10 assets fully backed and a reserves snapshot taken. What Indian users should check."

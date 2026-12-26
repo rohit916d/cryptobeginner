@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "MSCI Drops Strategy (MSTR): What It Means for Bitcoin"
 category: "Bitcoin"
 excerpt: "MSCI will drop Strategy from its USA index on 30 Nov. Why the biggest Bitcoin holder is out, and what $2.8B of forced selling means for Indian investors."

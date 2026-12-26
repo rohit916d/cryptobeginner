@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "US November Jobs Report: Bitcoin Rebounds as Jobs Fall"
 category: "Bitcoin"
 excerpt: "The US lost 6,000 jobs in November against forecasts of 90,000 new ones, yet unemployment fell to 4.0%. Here is what the report really says."

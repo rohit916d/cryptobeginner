@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "THORChain Wallet Screening Proposal Explained for India"
 category: "DeFi"
 excerpt: "THORChain may let node operators optionally screen sanctioned wallets, off by default. How it would work, why the co-founder opposes it, and the India angle."

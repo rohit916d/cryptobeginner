@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "ED Busts ₹400 Crore Crypto Laundering Ring in Chennai"
 category: "Security"
 excerpt: "ED arrested two men in Chennai over an alleged ₹400 crore fraud ring that moved money via mule accounts and USDT. How it worked — and how to spot it."

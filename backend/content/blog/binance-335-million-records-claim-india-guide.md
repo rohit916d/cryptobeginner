@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Binance 335 Million Records Claim: Scam or Real Breach?"
 category: "Security"
 excerpt: "A seller claims 335.9 million Binance records are for sale for $900,000. Binance and CZ call it a scam. What the claim is, and what Indian users should check."

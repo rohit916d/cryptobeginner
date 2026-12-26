@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Fed December Rate Hike Odds Near 100%: Crypto Guide"
 category: "Regulation"
 excerpt: "Markets now price a near-certain December Fed rate hike: 88.5% odds of 25 basis points. What FedWatch means, and why it matters for crypto in India."

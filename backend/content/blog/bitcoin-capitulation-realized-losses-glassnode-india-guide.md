@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Bitcoin Capitulation in India: Realized Losses at Cycle Lows"
 category: "Bitcoin"
 excerpt: "Glassnode says realized losses have reached levels last seen at the 2018, 2020, 2022 and early-2023 lows. What capitulation means — and what it doesn't."

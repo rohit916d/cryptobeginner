@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "US Senate Confirms SEC, CFTC Commissioners for Crypto"
 category: "Regulation"
 excerpt: "On 7 December, the US Senate confirmed four SEC and CFTC commissioners in a 51–43 vote — a shift that will shape crypto and tokenisation rules."

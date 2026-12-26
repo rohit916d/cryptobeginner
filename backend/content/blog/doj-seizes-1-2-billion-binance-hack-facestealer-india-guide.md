@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "DOJ Seizes $1.2B Binance Hack Crypto, Busts FaceStealer Scam"
 category: "Security"
 excerpt: "The US Justice Department won court approval to seize $1.2 billion stolen in the Binance hack and shut down FaceStealer, a deepfake video-call scam."

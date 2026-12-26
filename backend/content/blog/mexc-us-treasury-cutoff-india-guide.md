@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "MEXC Cut Off by US Treasury: What Indian Users Must Know"
 category: "Regulation"
 excerpt: "The US Treasury ordered banks to stop moving money to or from crypto exchange MEXC over $16 billion in alleged illicit flows. What it means for Indian users."

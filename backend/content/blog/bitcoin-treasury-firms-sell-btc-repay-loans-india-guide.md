@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Bitcoin Treasury Firms Sell BTC to Repay Loans in Crash"
 category: "Bitcoin"
 excerpt: "Four listed firms sold or handed over 1,100+ BTC to repay loans as Bitcoin crashed to $40,800. What forced the sales — and what Indian holders should know."

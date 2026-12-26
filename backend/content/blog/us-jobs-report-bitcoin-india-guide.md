@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "US Jobs Report Explained: Why Strong Jobs Hit Bitcoin"
 category: "Bitcoin"
 excerpt: "The US added 165,000 jobs in October — nearly triple expectations — and Bitcoin slipped as Fed rate-hike odds jumped. The jobs-to-crypto chain, explained."

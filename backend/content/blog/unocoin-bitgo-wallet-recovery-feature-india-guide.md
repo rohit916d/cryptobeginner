@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Unocoin BitGo Wallet Recovery: How Funds Moved While Frozen"
 category: "Security"
 excerpt: "Unocoin says transfers from its BitGo wallets were signed outside the custodian's platform while frozen — possibly via a wallet recovery feature."

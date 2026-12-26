@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "NYSE Picks Avalanche for Tokenized Stocks: India Guide"
 category: "Regulation"
 excerpt: "The NYSE will use Avalanche tech to settle tokenized stocks 24/7. What the platform does, what it doesn't, and what it means for Indian investors."

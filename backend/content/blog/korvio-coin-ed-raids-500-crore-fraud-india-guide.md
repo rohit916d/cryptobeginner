@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Korvio Coin ED Raids: Rs 500 Crore Crypto Fraud Explained"
 category: "Security"
 excerpt: "The ED arrested an aide of the alleged Korvio Coin mastermind after raids in Chandigarh and nearby cities. What the Rs 500 crore case is, and its red flags."

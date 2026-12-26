@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: What is Crypto Halving? Bitcoin Halving Explained
 category: Bitcoin
 excerpt: The Bitcoin halving cuts new coin creation in half every four years. Learn how it works, why it exists, and what it means for beginners.

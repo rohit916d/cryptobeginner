@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Bitcoin ETF $643 Million Outflows Explained for India"
 category: "Bitcoin"
 excerpt: "US spot Bitcoin ETFs saw $643 million leave in one day after the Binance hack. What outflows mean, and what Indian investors should take from them."

@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Binance Hong Kong Stocks: 1,000+ Shares for USDC from Dec 1"
 category: "Trading"
 excerpt: "Binance will offer 1,000+ Hong Kong stocks and ETFs for USDC from 1 December 2026. What 'All Finance on Binance' means, and what Indian users must check first."

@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Binance Stolen SOL Laundering via THORChain Explained"
 category: "Security"
 excerpt: "Arkham and Lookonchain tracked about 81% of stolen Solana moving via THORChain after swaps resumed. What the trail shows, and what Indian users should do."

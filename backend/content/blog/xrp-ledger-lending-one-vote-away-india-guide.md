@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "XRP Ledger Lending One Vote From Approval: India Guide"
 category: "DeFi"
 excerpt: "XRP Ledger lending is one validator vote from its activation countdown, with vaults due on 9 December. Here is what the vote means for Indian XRP holders."

@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "US Strategic Bitcoin Reserve Bill Reaches House Vote Queue"
 category: "Regulation"
 excerpt: "The bill to write the US Strategic Bitcoin Reserve into law — locking its Bitcoin for 20 years — is now eligible for a House vote. What it means for India."

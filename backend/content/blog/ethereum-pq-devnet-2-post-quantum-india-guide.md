@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Ethereum Post-Quantum Devnet Targets 65,536 Validators"
 category: "Ethereum"
 excerpt: "Ethereum's pq-devnet-2 targets 8 December with 65,536 validators testing quantum-safe signatures. What the test means for Indian ETH holders."

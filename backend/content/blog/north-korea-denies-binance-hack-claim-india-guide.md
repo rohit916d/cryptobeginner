@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "North Korea Denies Binance Hack Claim: India Guide"
 category: "Security"
 excerpt: "North Korea has rejected the FBI claim linking it to the $6.3 billion Binance theft. What Pyongyang said, what the FBI said, and what it means for users."

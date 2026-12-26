@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Binance $3.64 Billion Outflows Explained for Indian Users"
 category: "Security"
 excerpt: "Binance customers pulled a net $3.64 billion as withdrawals reopened after the hack. What outflows mean, why figures differ, and what Indian users should check."

@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Coinbase Wins a US Bank Charter: What It Means in India"
 category: "Regulation"
 excerpt: "Coinbase now runs a federally chartered US trust company for crypto custody. What the OCC charter allows, what it does not, and why it matters for India."

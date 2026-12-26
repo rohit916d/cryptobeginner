@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "HOLD Act: Bitcoin ETF Fork Rules Explained for India"
 category: "Regulation"
 excerpt: "A new US bill, the HOLD Act, would stop Bitcoin ETF issuers dumping forked coins for 180 days. What it means for crypto beginners in India, explained."

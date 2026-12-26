@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "iOS 27.2.1 Does Not Fix the Crypto Wallet Bug: India Guide"
 category: "Security"
 excerpt: "iOS 27.2.1 does not fix worse_query, the researcher confirms — and a file-manager app already uses the flaw. What Indian iPhone users must do now."

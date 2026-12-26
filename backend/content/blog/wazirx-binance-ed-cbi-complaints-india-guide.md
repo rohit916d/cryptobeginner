@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "WazirX Binance ED CBI Probe: What Indian Users Must Know"
 category: "Regulation"
 excerpt: "Thousands of Indian investors have approached the ED and CBI over alleged losses linked to WazirX and Binance. Here is what the complaints say."

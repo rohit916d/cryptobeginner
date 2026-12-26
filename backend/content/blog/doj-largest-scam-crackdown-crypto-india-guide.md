@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "DOJ's Largest Scam Crackdown: 800+ Crypto Fraud Defendants"
 category: "Security"
 excerpt: "The US Justice Department's largest-ever crypto scam crackdown targets 800+ defendants, with $1B+ in crypto frozen. What it means for Indian users."

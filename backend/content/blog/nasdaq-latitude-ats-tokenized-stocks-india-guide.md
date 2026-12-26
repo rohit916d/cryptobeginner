@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Nasdaq Latitude ATS: Tokenized Stocks Explained for India"
 category: "Regulation"
 excerpt: "Nasdaq Latitude ATS plans issuer-approved tokenized stocks for Q2 2027 with BNY and Kraken's parent. What NETs are and what it means for India, explained."

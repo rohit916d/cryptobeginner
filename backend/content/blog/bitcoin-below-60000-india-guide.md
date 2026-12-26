@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Bitcoin Below $60,000: What the Break Means in India"
 category: "Bitcoin"
 excerpt: "Bitcoin fell below $60,000 on 20 November for the first time since July, nearing its summer low. What drove the sell-off — and what it means for Indian holders."

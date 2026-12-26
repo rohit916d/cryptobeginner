@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Across Domain Hijack: $350K Stolen in Phishing Attack"
 category: "Security"
 excerpt: "Across Protocol's website was hijacked on 10 November via Namecheap — a fake page drained about $350,000. What happened, and how Indian users can stay safe."

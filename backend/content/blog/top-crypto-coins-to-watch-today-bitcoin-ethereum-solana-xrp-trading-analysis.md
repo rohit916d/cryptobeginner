@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Bitcoin, Ethereum, Solana & XRP: A Beginner's Guide to Understanding Large-Cap Coins"
 category: Bitcoin
 excerpt: "How should beginners watch large-cap coins like BTC, ETH, SOL and XRP? A timeless guide to momentum, market structure, Bitcoin's anchor role and risk."

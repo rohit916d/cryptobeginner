@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "ED Attaches ₹12.64 Crore Hotel Over Crypto, Hawala Money"
 category: "Regulation"
 excerpt: "The ED has attached a ₹12.64 crore hotel in Karaikal, alleging it was built with gold-smuggling, hawala and crypto money from France between 2019 and 2023."

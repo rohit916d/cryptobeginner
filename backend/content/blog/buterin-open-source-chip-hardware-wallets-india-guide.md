@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Buterin's Open-Source Chip Plan for Hardware Wallets"
 category: "Security"
 excerpt: "Vitalik Buterin says hardware wallets need open-source chips: 'Not your silicon, not your keys.' Ledger's CTO disagrees. What the debate means for Indian users."

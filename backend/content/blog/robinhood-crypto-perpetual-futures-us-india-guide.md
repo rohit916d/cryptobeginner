@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Robinhood Crypto Perpetual Futures: 10x Leverage US Launch"
 category: "Trading"
 excerpt: "Robinhood launched crypto perpetual futures in the US with up to 10x leverage. How perpetual futures work, the risks, and what Indian traders must know."

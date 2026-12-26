@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Switzerland's First Spot Bitcoin ETF (BBIT): India Guide"
 category: "Bitcoin"
 excerpt: "Switzerland's first spot Bitcoin ETF, BBIT, began trading on the SIX exchange on 26 November. What it is, and what it means for Indian investors."

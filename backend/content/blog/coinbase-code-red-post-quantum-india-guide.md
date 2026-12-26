@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Coinbase Code Red: Post-Quantum Security Explained"
 category: "Security"
 excerpt: "Coinbase CEO Brian Armstrong declared a 'Code Red' on 3 December to speed up post-quantum protections after the NSA warning — what it means for Indian users."

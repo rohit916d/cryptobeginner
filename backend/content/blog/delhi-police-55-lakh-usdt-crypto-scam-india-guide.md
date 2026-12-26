@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Delhi Police Bust ₹55 Lakh USDT Crypto Scam in India"
 category: "Security"
 excerpt: "Delhi Police arrested five people in a ₹55 lakh USDT crypto scam. Learn how the trust-first trap worked, what the FIR says, and how to stay safe."

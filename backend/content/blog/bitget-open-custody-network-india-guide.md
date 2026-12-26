@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Bitget Open Custody Network: Trade Without Depositing"
 category: "Security"
 excerpt: "Bitget's Open Custody Network lets traders use exchange markets while crypto stays with a bank or custodian. How it works, and what Indian users should know."

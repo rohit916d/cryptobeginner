@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Top Crypto Coins: How to Balance Safety and Growth Potential (2026 Guide)"
 category: Bitcoin
 excerpt: "Is there a crypto coin that is both safe and high-growth? Learn a practical framework for weighing relative safety against growth potential before you choose."

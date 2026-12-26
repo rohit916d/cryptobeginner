@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Devcon 8 Mumbai: Ethereum's Big Conference Comes to India"
 category: "Ethereum"
 excerpt: "Devcon 8 opened in Mumbai on 3 November 2026 — Ethereum's developer conference, in India for the first time. What it is and what beginners should watch."

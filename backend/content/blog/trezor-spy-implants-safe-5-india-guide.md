@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Trezor Spy Implants: Safe 5 Wallets Tampered in India"
 category: "Security"
 excerpt: "Trezor confirmed spy implants in three Safe 5 wallets sold by reseller CryptoBilis. How they steal recovery phrases, what the fix does, and how to check yours."

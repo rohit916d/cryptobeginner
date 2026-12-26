@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "MoonPay Seeks a US Bank Charter: What It Means in India"
 category: "Regulation"
 excerpt: "MoonPay has applied for a national trust bank charter for stablecoins and crypto custody. What the filing allows, what it does not, and what it means for India."

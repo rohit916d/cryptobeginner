@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Kraken Parent Payward Buys Tribe Capital: $2.7B Deal"
 category: "Trading"
 excerpt: "Payward, Kraken's parent, agreed to buy Tribe Capital, a $2.7B asset manager backed by OpenAI and SpaceX. What the deal means for Indian crypto users."

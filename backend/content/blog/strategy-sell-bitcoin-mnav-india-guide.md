@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Will Strategy Sell Its Bitcoin? mNAV Explained for India"
 category: "Bitcoin"
 excerpt: "Strategy's Bitcoin is about $23 billion underwater and its shares trade below the value of its coins. What mNAV means for Indian investors today."

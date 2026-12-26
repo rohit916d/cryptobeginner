@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Gnosis Pay Breach: Crypto Card Data Exposed in India"
 category: "Security"
 excerpt: "Gnosis Pay disclosed a data breach on 6 November: hackers accessed card details, home addresses and linked wallet addresses. What Indian card users must know."

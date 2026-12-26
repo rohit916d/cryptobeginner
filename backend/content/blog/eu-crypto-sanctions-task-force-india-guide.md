@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "EU Crypto Sanctions Task Force: What It Means for India"
 category: "Regulation"
 excerpt: "The EU has launched a Crypto Sanctions Task Force to stop Russia using crypto to dodge sanctions — what it does and what Indian users should know."

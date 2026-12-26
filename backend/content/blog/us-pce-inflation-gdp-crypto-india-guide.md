@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "US October PCE Inflation Hits 3.3%: Crypto India Guide"
 category: "Regulation"
 excerpt: "US core PCE inflation came in hotter than expected at 3.3% and GDP grew 4.3%, pushing December Fed hike bets to 98% as Bitcoin slid below $58,000."

@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "US Midterm Results 2026: What They Mean for Crypto in India"
 category: "Regulation"
 excerpt: "Early US midterm results point to a Democratic House win while Senate counting continues. What the shift could mean for the CLARITY Act and Indian users."

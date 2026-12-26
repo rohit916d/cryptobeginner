@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Coinbase Partially Resumes INR Withdrawals in India"
 category: "Regulation"
 excerpt: "Coinbase has begun clearing INR withdrawals that failed since 9 November, in batches via a new banking route. The in-app option is still off — what to know."

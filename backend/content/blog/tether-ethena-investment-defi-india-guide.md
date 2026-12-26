@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Tether Invests in Ethena: USDT, USAT & Gold Go DeFi"
 category: "DeFi"
 excerpt: "Tether plans to invest in Ethena Labs, pushing USDT, USAT and tokenised gold deeper into DeFi. What the deal covers, how USDe works, and the India angle."

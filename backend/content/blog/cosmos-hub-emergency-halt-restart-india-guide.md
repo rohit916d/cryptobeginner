@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Cosmos Hub Emergency Halt: 12-Hour Patch Explained"
 category: "Security"
 excerpt: "Cosmos Hub halted for about 12 hours on 30 Nov–1 Dec 2026 to patch a security flaw. What happened, why the fix shipped unreadable, and what Indian ATOM…"

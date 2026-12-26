@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Binance France to Close Accounts: What Indians Must Know"
 category: "Regulation"
 excerpt: "Binance will close accounts in France, Spain, Italy and Poland on 31 December 2026 after failing to win a MiCA licence. What Indian users need to know."

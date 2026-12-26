@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Bitcoin Losses Hit FTX-Era High: What It Means in India"
 category: "Bitcoin"
 excerpt: "Glassnode says Bitcoin's realized losses are the heaviest since the FTX collapse, with 11.6 million coins underwater. What it means for Indian holders."

@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "UK FCA Plans Toughest DeFi Rules: What It Means for India"
 category: "Regulation"
 excerpt: "The UK FCA plans to force DeFi platforms into authorisation — stricter than the US and EU — citing the $6.3B Binance hack. What it means for Indian users."

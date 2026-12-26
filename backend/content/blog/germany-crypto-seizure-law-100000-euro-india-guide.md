@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Germany Can Now Seize Crypto Over €100,000: India Guide"
 category: "Regulation"
 excerpt: "Germany's parliament passed a law letting customs freeze crypto worth over €100,000 without a criminal case. What it means for Indian holders and NRIs."

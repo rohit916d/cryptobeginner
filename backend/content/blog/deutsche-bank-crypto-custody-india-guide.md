@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Deutsche Bank Crypto Custody Goes Live for Institutions"
 category: "Regulation"
 excerpt: "Deutsche Bank now holds Bitcoin, Ether and stablecoins in custody for institutions in Europe. What the launch is, who can use it, and what it means for India."

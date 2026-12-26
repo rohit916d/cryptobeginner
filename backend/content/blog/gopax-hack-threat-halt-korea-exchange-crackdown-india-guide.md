@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Gopax Halts Trading After Hack Threat: What India Must Know"
 category: "Security"
 excerpt: "South Korea's Gopax froze all trading after a hack-threat email, and regulators summoned every exchange security chief. What Indian users should check."

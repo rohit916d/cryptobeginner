@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Why Bitcoin, Ethereum and XRP Cost 11.6% More in India"
 category: "Bitcoin"
 excerpt: "Bitcoin, Ethereum and XRP now cost about 11.6% more in India than the world price. Learn what the India premium is, why it hit a record, and what it costs you."

@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "UK Tokenisation Roadmap: 18 Steps to Tokenised Markets"
 category: "Regulation"
 excerpt: "The FCA and Bank of England published an 18-point roadmap for tokenised securities on 7 December. What it changes, when, and what it means for Indian investors."

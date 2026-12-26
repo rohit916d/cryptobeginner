@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Tokenized Anthropic Stock: What Indians Should Know"
 category: "Trading"
 excerpt: "Anthropic debuts on Nasdaq today, and tokenized versions of its shares go live on BNB Chain and Solana. How the three tokens differ, and what Indians must know."

@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Monero's Post-Quantum Roadmap: 3 Stages, No Dates Yet"
 category: "Security"
 excerpt: "Monero has published a three-stage plan to go fully post-quantum — FCMP++, Jamtis and a turnstile migration. No dates yet. What it means for Indian users."

@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Binance Bhutan Asia Hub: In-Principle Approval Explained"
 category: "Regulation"
 excerpt: "Binance won in-principle approval to run regulated digital-asset operations in Bhutan's Gelephu Mindfulness City. What the Asia-hub plan means for Indian users."

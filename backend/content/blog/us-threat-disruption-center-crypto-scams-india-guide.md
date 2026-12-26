@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "US Threat Disruption Center: New War on Crypto Scams"
 category: "Regulation"
 excerpt: "The US has launched a Threat Disruption Center with TRM Labs to freeze scam payments faster. Here's what it does — and what it means for India."

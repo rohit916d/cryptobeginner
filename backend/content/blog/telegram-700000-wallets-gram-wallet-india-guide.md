@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Telegram 700,000 Wallets in 48 Hours: What It Means"
 category: "Wallets"
 excerpt: "Telegram added 714,844 self-custodial wallets in 48 hours, Pavel Durov said on 9 November. What Gram Wallet is and what Indian users should know."

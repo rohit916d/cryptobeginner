@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Vitalik Buterin Devcon 8 Keynote: AI Security Warning"
 category: "Security"
 excerpt: "Vitalik Buterin's Devcon 8 keynote in Mumbai warned AI security is tilting toward domination — and made the case for open, verifiable security for Indian users."

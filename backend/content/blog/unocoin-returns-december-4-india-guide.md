@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Unocoin Returns December 4: What Indian Users Must Know"
 category: "Security"
 excerpt: "Unocoin says it will reopen on Friday 4 December after 25 days offline following its November breach. What the date means and what Indian users should do now."

@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Crypto Security Alliance: CZ's Plan After the Binance Hack"
 category: "Security"
 excerpt: "Binance founder CZ has proposed an industry-wide crypto security alliance after the $6.3B hack. What it would do — and what it would not — for Indian users."

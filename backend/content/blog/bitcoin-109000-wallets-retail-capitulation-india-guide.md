@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Bitcoin Loses 109,000 Wallets: Retail Capitulation Explained"
 category: "Bitcoin"
 excerpt: "Santiment reports Bitcoin lost about 109,000 non-empty wallets since 16 October. What the number measures, what capitulation means, and the India angle."

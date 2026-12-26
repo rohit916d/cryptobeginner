@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Solana Foundation Buys CoinGecko: What It Means for India"
 category: "Trading"
 excerpt: "The Solana Foundation has taken a majority stake in CoinGecko, the price tracker millions of Indians check daily. Here's what changes — and what doesn't."

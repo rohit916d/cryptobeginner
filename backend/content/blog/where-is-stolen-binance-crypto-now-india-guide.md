@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: "Where Is the Stolen Binance Crypto Now? $3.1B Update"
 category: "Security"
 excerpt: "Elliptic's 6 November update traces the $6.43B Binance theft: $2.85B frozen, $3.11B still in attacker wallets, almost nothing cashed out. The full picture."
