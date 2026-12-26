@@ -10,7 +10,7 @@ faqs:
   - question: "How often should I rebalance my crypto portfolio?"
     answer: "There is no single right answer. Many beginners use a simple calendar rule, such as once a quarter, or a threshold rule, such as rebalancing only when an asset drifts more than 5 to 10 percentage points from its target. Rebalancing too often can rack up fees and tax events, while waiting too long lets one asset dominate your portfolio. Pick a simple rule, write it down, and stick to it."
   - question: "Does rebalancing crypto trigger tax in India?"
-    answer: "Yes, selling crypto to rebalance is a transfer under Indian tax rules, so gains are taxed at a flat 30% plus applicable surcharge and cess, and 1% TDS usually applies on the sale. Losses cannot be set off against gains or carried forward. That is why many Indian investors rebalance with fresh deposits instead of selling, so they top up the underweight part without creating a taxable sale. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "Yes, selling crypto to rebalance is a transfer under Indian tax rules, so gains are taxed at a flat 30% plus applicable surcharge and cess, and 1% TDS usually applies on the sale. Losses cannot be set off against gains or carried forward. That is why many Indian investors rebalance with fresh deposits instead of selling, so they top up the underweight part without creating a taxable sale. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
   - question: "Can I rebalance without selling any crypto?"
     answer: "Yes. If you add new money, you can direct it only to the parts of your portfolio that are below their target until the mix is back in line. For example, if Bitcoin has grown past its target share and Ethereum is below its target, your next deposit goes to Ethereum only. This keeps your allocation balanced without selling, paying extra trading fees, or triggering a tax event."
 ---
@@ -99,7 +99,7 @@ Rebalancing is not free, and the costs are worth knowing before you start:
 - **1% TDS.** Under Indian tax rules, 1% TDS is usually deducted when you sell crypto on an exchange. The deducted amount is not lost — it can be claimed as a credit when you file your return — but it does reduce the cash you receive.
 - **30% tax on gains.** If the part you sell has gained value, the gain is taxed at a flat 30%, plus applicable surcharge and cess, and the loss (if any) cannot be set off against other gains or carried forward. This is often the biggest cost of rebalancing by selling.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 Because of these costs, rebalancing too often can eat into your portfolio. A quarterly check, or a 5-to-10-point threshold, keeps the number of trades — and the tax events — low. Keep every trade record: date, coin, amount, price in INR, and the TDS deducted. These records belong in your Schedule VDA filing, and they make life much easier at tax time.
 
@@ -131,7 +131,7 @@ There is no single right answer. Many beginners use a simple calendar rule, such
 
 ### Does rebalancing crypto trigger tax in India?
 
-Yes, selling crypto to rebalance is a transfer under Indian tax rules, so gains are taxed at a flat 30% plus applicable surcharge and cess, and 1% TDS usually applies on the sale. Losses cannot be set off against gains or carried forward. That is why many Indian investors rebalance with fresh deposits instead of selling, so they top up the underweight part without creating a taxable sale. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Yes, selling crypto to rebalance is a transfer under Indian tax rules, so gains are taxed at a flat 30% plus applicable surcharge and cess, and 1% TDS usually applies on the sale. Losses cannot be set off against gains or carried forward. That is why many Indian investors rebalance with fresh deposits instead of selling, so they top up the underweight part without creating a taxable sale. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ### Can I rebalance without selling any crypto?
 

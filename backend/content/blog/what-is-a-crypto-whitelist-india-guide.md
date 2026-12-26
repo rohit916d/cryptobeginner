@@ -146,7 +146,7 @@ Getting whitelisted is not itself a taxable event — simply being on a list cos
 
 Any profit from selling or swapping crypto is taxed at a flat 30%, and a 1% TDS may apply on transfers, depending on how the transaction happens. Tokens received for free — for example, through a whitelisted airdrop — can also have tax implications, so keep a record of what you received, when, and at what value.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 Keep records of every whitelisted event you join: the project name, the date, the amount paid, the amount received, and the transaction IDs. Good records make tax filing far easier, and they are also your evidence if something goes wrong.
 

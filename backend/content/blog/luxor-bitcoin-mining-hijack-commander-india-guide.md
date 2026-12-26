@@ -82,7 +82,7 @@ Most Indian readers will not use Luxor's Commander tool. Luxor's customers are m
 5. **Watch for the delayed second attack.** The 0.162 BTC the attackers collected is small, but the incident also showed that at least one payout arrived after the attack was publicly declared over. If you were affected, keep monitoring your machines and your payouts for days afterwards, not just hours.
 6. **Do not trust a message just because it knows your setup.** Attackers who compromise a management platform learn who the customers are and how their operations are configured. A convincing message quoting your pool, your hashrate or your machine count is still a message — verify it through the provider's official app or website before acting on it.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. Mining rewards are treated as income from virtual digital assets in India, so any mining income is taxed at the flat 30% rate, with 1% TDS applying on transfers above the threshold.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. Mining rewards are treated as income from virtual digital assets in India, so any mining income is taxed at the flat 30% rate, with 1% TDS applying on transfers above the threshold.
 
 ## How This Differs From Our Other Security Coverage
 
@@ -114,4 +114,4 @@ If you do not use Luxor's Commander tool, this incident does not touch your mach
 
 The Luxor hijack is a small theft with a large warning inside it. The confirmed loss — about 0.162 BTC, roughly $10,500 — is tiny next to the $6.3 billion Binance hack or the $3.76 million Kava Lend drain of the same weekend. But the mechanism is new in an important way: attackers compromised the tool that tells mining machines where to work, and the company's own chief executive says the attack came through an AI-enabled vector that will only get more frequent. The blockchain itself was never at risk — no block was rewritten, no wallet was emptied. The risk was in the software around it, and it was contained because Luxor spotted the change within two hours and patched it. For miners and holders alike, the defence is unglamorous and effective: watch where your hashrate points, lock down the accounts that control it, update your software, and never trust a message just because it knows something about your setup.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.

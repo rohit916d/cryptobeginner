@@ -80,7 +80,7 @@ If you are affected, the practical steps depend on which situation you are in:
 
 **5. Keep records for tax purposes.** A failed or delayed withdrawal does not change your tax position by itself — tax applies to your crypto trades, not to moving rupees to your bank. But keep records of every transaction: the date, the amount, and the exchange used. If you sell crypto during this period, the usual Indian rules apply: gains are taxed at a flat rate of 30%, and 1% TDS may apply on the sale.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## The Bigger Picture: Banking Rails Are Crypto's Weakest Link in India
 

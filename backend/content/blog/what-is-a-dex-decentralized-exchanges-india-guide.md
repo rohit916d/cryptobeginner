@@ -10,7 +10,7 @@ faqs:
   - question: "Do I need KYC or an account to use a decentralized exchange?"
     answer: "No — a DEX never asks for your name, email, or documents. You simply connect your own crypto wallet (like MetaMask) and trade directly from it. This is convenient and private, but it also means there is no customer support desk: if you send funds to the wrong address or approve a malicious contract, nobody can reverse it for you."
   - question: "Is crypto-to-crypto trading on a DEX taxed in India?"
-    answer: "Yes. Every crypto-to-crypto swap on a DEX counts as a transfer of virtual digital assets under Indian tax law, so any profit is taxed at 30% (plus surcharge and cess). The 1% TDS rule also applies — and on a DEX there is no exchange to deduct it for you, so the buyer is technically responsible for deducting and depositing it. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "Yes. Every crypto-to-crypto swap on a DEX counts as a transfer of virtual digital assets under Indian tax law, so any profit is taxed at 30% (plus surcharge and cess). The 1% TDS rule also applies — and on a DEX there is no exchange to deduct it for you, so the buyer is technically responsible for deducting and depositing it. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
   - question: "Can I lose money on a DEX even if prices don't move?"
     answer: "Yes, in several ways: high network (gas) fees can eat into small trades, fake tokens with names copied from real projects can drain your wallet when you approve them, and buggy or hacked smart contracts can lose pooled funds. A DEX is a tool, not a safety net — learning how approvals and contracts work before trading is essential."
 ---
@@ -90,7 +90,7 @@ This is the part many Indian users miss. Under Indian tax law, **every crypto-to
 
 On a centralized exchange, the platform deducts that 1% TDS automatically. **On a DEX, there is no exchange to do it for you** — the buyer in the transaction is technically responsible for deducting the 1% and depositing it with the government. In practice, compliance on DEX swaps is a grey, messy area, but ignoring it does not make the obligation disappear. If you trade on DEXs, keep meticulous records of every swap: dates, amounts, token pairs, and INR values at the time of the trade.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Should Beginners Use a DEX?
 
@@ -122,7 +122,7 @@ DEX fees look tiny — often quoted around 0.3% — until you add the costs arou
 | Moving funds exchange → wallet → back | ₹200–₹800 |
 | **Total** | **roughly ₹320–₹1,480 (about 3%–15%)** |
 
-Compare that with a centralised exchange trade, where the same ₹10,000 might cost only the trading fee and spread because no on-chain transfers happen. The DEX is not "more expensive" in principle — it is charging you for self-custody and permissionless access, paid per transaction. For a beginner making small, occasional trades, that maths usually favours learning on a regulated Indian exchange first and treating a DEX as an advanced tool. And the tax does not disappear on-chain: Tax note: crypto tax rules can change — the 30% rate and 1% TDS described on this site were current as of September 2026. Verify the latest rules before filing.
+Compare that with a centralised exchange trade, where the same ₹10,000 might cost only the trading fee and spread because no on-chain transfers happen. The DEX is not "more expensive" in principle — it is charging you for self-custody and permissionless access, paid per transaction. For a beginner making small, occasional trades, that maths usually favours learning on a regulated Indian exchange first and treating a DEX as an advanced tool. And the tax does not disappear on-chain: Tax note: crypto tax rules can change — the 30% rate and 1% TDS described on this site were last checked in December 2026. Verify the latest rules before filing.
 
 
 

@@ -81,7 +81,7 @@ The annual fee is the visible cost, but four quieter risks deserve equal attenti
 
 ## The India Tax Angle
 
-Keep the two worlds separate in your records. For crypto bought and sold as a virtual digital asset in India, gains on transfer are generally taxed at a flat 30% and 1% TDS applies on consideration for transfers in many situations. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. A foreign-listed ETF unit, by contrast, is a foreign security, and its gains, reporting, and foreign-asset disclosure follow different rules that depend on your residency and facts. Mixing the two in one spreadsheet without labels is how filing mistakes begin. Whatever route a person uses, dated records in INR — purchase date, amount paid, fees, and sale value — are the habit that makes tax time manageable.
+Keep the two worlds separate in your records. For crypto bought and sold as a virtual digital asset in India, gains on transfer are generally taxed at a flat 30% and 1% TDS applies on consideration for transfers in many situations. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. A foreign-listed ETF unit, by contrast, is a foreign security, and its gains, reporting, and foreign-asset disclosure follow different rules that depend on your residency and facts. Mixing the two in one spreadsheet without labels is how filing mistakes begin. Whatever route a person uses, dated records in INR — purchase date, amount paid, fees, and sale value — are the habit that makes tax time manageable.
 
 ## A Beginner's Checklist for Any Crypto ETF Claim
 

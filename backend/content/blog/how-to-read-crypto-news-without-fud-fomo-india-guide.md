@@ -12,7 +12,7 @@ faqs:
   - question: "How can I verify a crypto headline before acting on it?"
     answer: "Find the original source behind the headline, such as an official announcement, regulator notice, or project blog. Check the date, read beyond the headline, and see if at least one other reliable outlet reports the same facts. If only screenshots, forwards, or anonymous posts carry the claim, treat it as unconfirmed."
   - question: "Should I trade immediately after big crypto news breaks?"
-    answer: "Rushing is risky because early reports are often incomplete and prices can swing sharply in both directions within minutes. A safer educational habit is to pause, verify the facts, and check costs and tax impact before any decision. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "Rushing is risky because early reports are often incomplete and prices can swing sharply in both directions within minutes. A safer educational habit is to pause, verify the facts, and check costs and tax impact before any decision. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
 ---
 
 Reading crypto news well is a skill every beginner in India needs, because crypto news travels faster than the facts behind it. A single headline, WhatsApp forward, or short video can make a coin sound doomed in the morning and unstoppable by evening. This guide explains what FUD and FOMO mean, how headlines are built to trigger them, and a simple verification routine you can use before you believe — or act on — any story.
@@ -98,7 +98,7 @@ A small routine protects you better than willpower in a panicky moment:
 - **Wait before acting.** A personal rule such as "no decision on the same day as a dramatic headline" removes most FUD and FOMO trades from your life.
 - **Write one line before you act.** If you cannot explain what happened and why it matters, you are reacting to a headline.
 
-In India, frequent news-driven buying and selling also creates messy records and tax work on every transfer. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. Calm reading is not just emotionally easier; it is administratively simpler.
+In India, frequent news-driven buying and selling also creates messy records and tax work on every transfer. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. Calm reading is not just emotionally easier; it is administratively simpler.
 
 ## The Bottom Line
 
@@ -110,7 +110,7 @@ Crypto news is useful when it is verified, dated, and read in full — and harmf
 
 **How can I verify a crypto headline before acting on it?** Find the original source behind the headline, such as an official announcement, regulator notice, or project blog. Check the date, read beyond the headline, and see if at least one other reliable outlet reports the same facts. If only screenshots, forwards, or anonymous posts carry the claim, treat it as unconfirmed.
 
-**Should I trade immediately after big crypto news breaks?** Rushing is risky because early reports are often incomplete and prices can swing sharply in both directions within minutes. A safer educational habit is to pause, verify the facts, and check costs and tax impact before any decision. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+**Should I trade immediately after big crypto news breaks?** Rushing is risky because early reports are often incomplete and prices can swing sharply in both directions within minutes. A safer educational habit is to pause, verify the facts, and check costs and tax impact before any decision. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Keep Learning
 

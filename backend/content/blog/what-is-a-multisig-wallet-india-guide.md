@@ -77,7 +77,7 @@ The costs are just as real, and beginners should hear them plainly:
 
 Because multisig sounds advanced, scammers dress ordinary fraud in its clothing. Be alert to three patterns seen in Indian WhatsApp and Telegram groups. First, "multisig investment schemes" that ask you to deposit into a group wallet controlled by strangers — if the other signers are the scammers, the voting rule protects *them*, not you; never join a shared wallet with people you cannot verify. Second, fake wallet apps and fake "signing" requests: signing a transaction you do not understand can approve giving your funds away, so read every approval screen, however many signatures are involved. Third, recovery agents who claim they can restore a locked multisig wallet for a fee — they cannot; no one can bypass the approval rule.
 
-Keep records of any shared-wallet activity just as you would for an exchange account. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. Transfers between wallets, and any gains when shared funds are eventually sold, still need clear records of dates, amounts, and each signer's share, so that filing stays simple for everyone involved.
+Keep records of any shared-wallet activity just as you would for an exchange account. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. Transfers between wallets, and any gains when shared funds are eventually sold, still need clear records of dates, amounts, and each signer's share, so that filing stays simple for everyone involved.
 
 ## Should a Beginner Set One Up?
 

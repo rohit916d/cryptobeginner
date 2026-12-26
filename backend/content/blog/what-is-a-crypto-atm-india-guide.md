@@ -79,7 +79,7 @@ Start by choosing a FIU-IND registered exchange — CoinDCX, WazirX, and ZebPay 
 
 Once your account is funded, you can buy Bitcoin or other crypto at the market rate, with the fee shown clearly before you confirm. Your transaction is recorded on the exchange, which matters for two reasons. First, you have proof of what you bought, when, and for how much. Second, you need those records for tax filing.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. In India, gains from selling crypto are taxed at a flat 30%, plus applicable cess, and a 1% TDS is deducted on transfers above the threshold. Keep a record of every buy, sell, and transfer, including dates and amounts in INR. You cannot set off crypto losses against other income, so accurate records matter even when you lose money.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. In India, gains from selling crypto are taxed at a flat 30%, plus applicable cess, and a 1% TDS is deducted on transfers above the threshold. Keep a record of every buy, sell, and transfer, including dates and amounts in INR. You cannot set off crypto losses against other income, so accurate records matter even when you lose money.
 
 If you want to hold crypto for the long term, consider moving it from the exchange to a wallet you control — but only after you understand recovery phrases and how to store them safely. For most beginners, keeping a modest amount on a reputable registered exchange while learning is a reasonable starting point.
 

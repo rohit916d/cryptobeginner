@@ -83,7 +83,7 @@ A ₹23,499 device can create a false sense of total safety, so the limits deser
 
 **It does not protect money left on an exchange.** Coins held on CoinDCX, WazirX, ZebPay or any other platform are controlled by that platform's keys, not yours. A hardware wallet only protects what you actually withdraw to your own address.
 
-**It does not change market or tax risk.** The device secures keys; it says nothing about whether any coin's price will rise or fall. In India, gains from virtual digital assets are generally taxed at a flat 30% rate, and 1% tax deducted at source (TDS) applies on transfers in many situations, whether the crypto sat on an exchange or in self-custody. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+**It does not change market or tax risk.** The device secures keys; it says nothing about whether any coin's price will rise or fall. In India, gains from virtual digital assets are generally taxed at a flat 30% rate, and 1% tax deducted at source (TDS) applies on transfers in many situations, whether the crypto sat on an exchange or in self-custody. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Is ₹23,499 Worth It? How Beginners Can Think About It
 

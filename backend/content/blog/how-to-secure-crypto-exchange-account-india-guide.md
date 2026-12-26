@@ -94,7 +94,7 @@ Your exchange security is only as strong as the phone and email around it. Set a
 
 For your email, enable 2FA, review forwarding rules you did not create, and watch for password-reset emails you did not request. For your mobile number, set a SIM PIN if your operator supports it, and never share OTPs, KYC photos or account screenshots publicly. A surprising number of account takeovers begin with details a person posted openly on social media.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. Good security records also help here: download your trade and deposit history regularly, because you will need clean records for Schedule VDA reporting even if you later close the account.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. Good security records also help here: download your trade and deposit history regularly, because you will need clean records for Schedule VDA reporting even if you later close the account.
 
 ## Your Complete 2FA Checklist
 

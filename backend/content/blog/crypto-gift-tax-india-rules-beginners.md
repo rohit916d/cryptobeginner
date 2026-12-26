@@ -71,7 +71,7 @@ The 1% Tax Deducted at Source under Section 194S applies when someone makes a **
 
 TDS enters the picture later — when the receiver **sells** the gifted crypto for consideration. At that point, the sale is a normal VDA transfer: the 30% tax applies to the gain, and 1% TDS is typically deducted on the sale value by the Indian exchange handling the transaction. That TDS can usually be set off against the final tax liability when filing, but it cannot be ignored — it appears in the receiver's Form 26AS and AIS, and the return should match it.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Moving Crypto Between Your Own Wallets Is Not a Gift
 

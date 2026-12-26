@@ -75,7 +75,7 @@ The safe response is refreshingly boring:
 
 **Use fresh addresses for receipts.** Many wallets can generate a new receiving address for each payment. Fresh addresses make clustering harder in general, not just against dusting.
 
-**Stay calm about taxes, but keep records.** Merely receiving an unsolicited speck does not mean you made a profit or owe anything on it, and you should not invent a value for it in your records — note it as an unsolicited deposit and move on. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described in our tax guides were current as of September 2026. Verify the latest rules before filing, and ask a tax professional about anything genuinely unclear.
+**Stay calm about taxes, but keep records.** Merely receiving an unsolicited speck does not mean you made a profit or owe anything on it, and you should not invent a value for it in your records — note it as an unsolicited deposit and move on. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described in our tax guides were last checked in December 2026. Verify the latest rules before filing, and ask a tax professional about anything genuinely unclear.
 
 ## Can You Prevent Dusting Attacks?
 

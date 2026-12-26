@@ -98,7 +98,7 @@ Before you spend more time on any token, work through this checklist using offic
 
 This routine takes minutes, costs nothing, and works whether you eventually use an Indian exchange or simply decide to stay away. Research first is always cheaper than regret later.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. If you later sell tokens at a profit in India, that transfer is generally taxed under the virtual digital asset rules, and 1% TDS may apply on certain transactions. Keep records in INR, including dates, quantities, and costs, even if you only bought a small amount through UPI.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. If you later sell tokens at a profit in India, that transfer is generally taxed under the virtual digital asset rules, and 1% TDS may apply on certain transactions. Keep records in INR, including dates, quantities, and costs, even if you only bought a small amount through UPI.
 
 ## Common Tokenomics Red Flags
 

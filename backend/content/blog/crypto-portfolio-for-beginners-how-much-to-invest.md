@@ -54,7 +54,7 @@ Why does this framework help beginners? Three reasons:
 
 1. **It forces prioritisation.** You cannot put everything in the "exciting" bucket without noticing, because the framework makes the boring bucket the default.
 2. **It limits damage.** If a satellite experiment goes to zero, the core is untouched and your overall plan survives.
-3. **It matches how learning works.** Most beginners understand the biggest, most-documented assets first (our guides on [Bitcoin](/blog/how-to-buy-your-first-bitcoin-in-india-a-step-by-step-guide-for-2026) and [Ethereum](/blog/ethereum-explained-what-is-it-beyond-just-a-cryptocurrency) are good starting points) and only later develop opinions about anything else.
+3. **It matches how learning works.** Most beginners understand the biggest, most-documented assets first (our guides on [Bitcoin](/blog/how-to-buy-your-first-bitcoin-in-india) and [Ethereum](/blog/ethereum-explained-beyond-cryptocurrency-india-guide) are good starting points) and only later develop opinions about anything else.
 
 A common beginner shape people *describe* — not a rule — is something like 70–80% core and 20–30% satellite *of the crypto portion only*. Whether your crypto portion itself is 2% or 10% of your total savings is the separate, earlier decision from the previous section.
 
@@ -64,7 +64,7 @@ Position sizing answers a different question: how big should any *single* holdin
 
 A few practical sizing ideas beginners find useful:
 
-- **Start smaller than feels natural.** Your first positions are tuition fees for learning — how deposits work, how [1% TDS](/blog/crypto-tax-in-india-explained-30-rule-1-tds-and-how-to-file) appears on exchange statements, how withdrawals feel. Small amounts teach the same lessons as large ones, minus the stress.
+- **Start smaller than feels natural.** Your first positions are tuition fees for learning — how deposits work, how [1% TDS](/blog/crypto-tax-india-30-percent-1-percent-tds) appears on exchange statements, how withdrawals feel. Small amounts teach the same lessons as large ones, minus the stress.
 - **Size by loss, not by hope.** Instead of asking "what if this doubles?", ask "if this fell 50% tomorrow, would my month still be fine?" The second question is the honest one.
 - **Use rupee-cost averaging for entries.** Rather than deploying your full amount in one emotional moment, many beginners spread purchases over weeks or months — the [crypto SIP approach](/blog/crypto-sip-rupee-cost-averaging-bitcoin-india) — which removes the pressure of timing a single perfect entry.
 
@@ -91,7 +91,7 @@ Suppose you start with a plan: 80% of your crypto money in your core holdings, 2
 - It books some profit from winners automatically (instead of riding them up and back down).
 - It forces buying into laggards only up to your planned size (instead of panic-selling them).
 
-How often? Monthly or quarterly reviews are plenty for beginners. And an India-specific caution: in India, every sale of crypto can trigger the flat 30% tax on profits plus 1% TDS on the transaction, so each rebalancing trade has a real cost. *Tax note: the 30% flat tax on crypto profits and 1% TDS described here were current as of September 2026. Rules can change — verify the latest before filing.* Frequent rebalancing in a taxable environment quietly eats returns; calm, infrequent reviews usually win.
+How often? Monthly or quarterly reviews are plenty for beginners. And an India-specific caution: in India, every sale of crypto can trigger the flat 30% tax on profits plus 1% TDS on the transaction, so each rebalancing trade has a real cost. *Tax note: the 30% flat tax on crypto profits and 1% TDS described here were last checked in December 2026. Rules can change — verify the latest before filing.* Frequent rebalancing in a taxable environment quietly eats returns; calm, infrequent reviews usually win.
 
 ## The Review Habit: Monthly, Not Hourly
 
@@ -124,7 +124,7 @@ You do not need a spreadsheet with forty tabs. One page — physical or digital 
 3. **My rules:** position sizes, review date, and the promise to never invest borrowed money.
 4. **My learning list:** the two or three assets I will research deeply before buying anything.
 
-Then learn first and buy later. Read the [Bitcoin](/blog/how-to-buy-your-first-bitcoin-in-india-a-step-by-step-guide-for-2026) and [Ethereum](/blog/ethereum-explained-what-is-it-beyond-just-a-cryptocurrency) explainers, understand [how wallets work](/blog/how-to-create-your-first-crypto-wallet), know [your tax obligations](/blog/crypto-tax-in-india-explained-30-rule-1-tds-and-how-to-file), and practise spotting [scams](/blog/7-common-crypto-scams-targeting-indians-and-how-to-avoid-them). A beginner with a written plan and basic knowledge outperforms a beginner with more money and no plan, almost every time.
+Then learn first and buy later. Read the [Bitcoin](/blog/how-to-buy-your-first-bitcoin-in-india) and [Ethereum](/blog/ethereum-explained-beyond-cryptocurrency-india-guide) explainers, understand [how wallets work](/blog/how-to-create-your-first-crypto-wallet), know [your tax obligations](/blog/crypto-tax-india-30-percent-1-percent-tds), and practise spotting [scams](/blog/7-common-crypto-scams-targeting-indians). A beginner with a written plan and basic knowledge outperforms a beginner with more money and no plan, almost every time.
 
 > **Educational content only.** This is not financial advice. Portfolio construction is personal — your income, dependents, debts, and goals shape it. If you want tailored guidance, speak to a SEBI-registered investment adviser, and always verify current tax rules before acting.
 

@@ -1,11 +1,12 @@
 ---
 title: "Bank Account Frozen After a P2P Crypto Sale in India? Why It Happens and What to Do"
 category: "Security"
-excerpt: "Sold USDT on P2P and your bank account got frozen or a lien was marked? Why cyber complaints trigger this in India, the exact steps to get it released, and how to reduce the risk next time."
+excerpt: "P2P sale ke baad bank account freeze ya lien kyun hota hai, aur India me use khulwane ke steps — grievance timelines aur prevention checklist ke saath."
 read_time: 8
 author: Rohit Prajapati
 cover_image: "/covers/security.jpg"
 created_at: "2026-12-23T05:35:00+00:00"
+updated_at: "2026-12-23"
 faqs:
   - question: "Why was my bank account frozen after I sold crypto on P2P?"
     answer: "Usually not because of anything you did wrong. If the rupees your buyer paid you were traced back to a fraud victim's complaint on the 1930 helpline or cybercrime.gov.in, police ask banks to hold the money in every account it passed through — including an honest seller's account. Your account is one stop in a chain the police are tracing."

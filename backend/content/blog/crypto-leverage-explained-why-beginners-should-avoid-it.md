@@ -111,7 +111,7 @@ Spot crypto is not safe either — prices can fall and stay down. The difference
 
 ## A Note on Tax and Records in India
 
-Leveraged activity creates many transactions quickly, complicating records. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. Keep platform statements and fee records, and consult a tax professional about a specific product's treatment.
+Leveraged activity creates many transactions quickly, complicating records. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. Keep platform statements and fee records, and consult a tax professional about a specific product's treatment.
 
 ## The Bottom Line
 

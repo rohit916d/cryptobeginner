@@ -76,7 +76,7 @@ Interacting with a contract is not just a technical act; in India it can be a ta
 
 Keep a simple log for every contract interaction: the date, the app and network used, tokens sent and received, values in INR at the time, and fees paid. A spreadsheet updated the same day is far easier than reconstructing a year of blockchain history at filing time.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Conclusion
 

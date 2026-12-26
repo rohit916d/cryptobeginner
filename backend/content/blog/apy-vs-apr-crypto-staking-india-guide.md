@@ -84,7 +84,7 @@ When two offers use different numbers, convert them to the same basis before com
 
 ## Tax and Records for Indian Stakers
 
-Staking rewards also create paperwork. Rewards are crypto assets, and selling, swapping, or spending them later can create a taxable event, so record every reward: the date, token and amount received, its rupee value that day, and the platform. Good records make annual filing far easier and help reconcile any tax deducted at source shown by an Indian exchange. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Staking rewards also create paperwork. Rewards are crypto assets, and selling, swapping, or spending them later can create a taxable event, so record every reward: the date, token and amount received, its rupee value that day, and the platform. Good records make annual filing far easier and help reconcile any tax deducted at source shown by an Indian exchange. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Frequently Asked Questions
 

@@ -83,7 +83,7 @@ If you are an Indian user planning to withdraw in this second wave, work through
 
 **5. Beware of fake "reopening" messages.** Every major incident spawns impersonators. Expect phishing emails, fake support accounts, and Telegram or WhatsApp messages claiming that Binance needs you to "verify" your wallet to unlock withdrawals. Binance will never ask for your recovery phrase, your password, or a payment to release your funds. If a message asks for any of those, it is a scam.
 
-**6. Keep records for tax filing.** Moving crypto from an exchange to your own wallet is not itself a sale, but you still need records: the date, the asset, the amount, the network, and any fee. If you later sell, those records are how you establish your purchase history. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+**6. Keep records for tax filing.** Moving crypto from an exchange to your own wallet is not itself a sale, but you still need records: the date, the asset, the amount, the network, and any fee. If you later sell, those records are how you establish your purchase history. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 **7. Decide where the coins go, not just that they leave.** Withdrawing to a wallet you control is only safer if you actually know how to secure that wallet. If you have never used self-custody before, learn the basics — recovery phrases, offline storage, and test transactions — with a small amount first, rather than moving everything in one anxious rush. Our self-custody guide, linked below, walks through the process step by step.
 

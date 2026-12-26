@@ -103,7 +103,7 @@ For Indian users, the practical effect is mostly about onboarding. Today, most I
 
 That said, the rules around you do not change. Crypto gains in India are taxed at a flat 30% with no loss set-off, and a 1% TDS applies on many transfers. Whether your wallet is a plain key or a smart contract, you still need to keep records of your transactions for tax filing. A wallet that makes transactions easier can also make it easier to lose track of them, so keep a simple record — date, amount, what you did, and the transaction reference — just as you would with exchange trades.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 Also remember that a wallet is not an exchange, and account abstraction does not change that. Your wallet does not convert crypto to rupees, does not handle UPI, and does not replace KYC on an Indian exchange. Withdrawing to a bank account still goes through a registered exchange. Anyone promising a wallet that pays out directly to your bank account in rupees without an exchange is worth treating with suspicion.
 

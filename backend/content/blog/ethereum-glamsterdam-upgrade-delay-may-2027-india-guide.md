@@ -76,7 +76,7 @@ Three groups of Indian readers should pay attention, each for a different reason
 
 **Traders and learners** should treat the delay as information about how Ethereum is governed, not as a signal about the price. Ethereum's upgrades are decided in public, in recorded developer meetings, with security firms publishing their findings and disagreements aired openly. That transparency is a feature: it is why a problem affecting 10,000 contracts was caught on a testnet instead of on the main network. The lesson is about process — slow, public, cautious — rather than about any single asset.
 
-The tax reality is unchanged. Gains on transferring virtual digital assets in India are taxed at a flat 30% plus a 4% cess — 31.2% in total — with no set-off of losses, and sales attract 1% TDS under Section 194S. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. A delayed network upgrade does not change Indian tax, does not create an exemption, and does not change which platforms an Indian resident is allowed to use.
+The tax reality is unchanged. Gains on transferring virtual digital assets in India are taxed at a flat 30% plus a 4% cess — 31.2% in total — with no set-off of losses, and sales attract 1% TDS under Section 194S. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. A delayed network upgrade does not change Indian tax, does not create an exemption, and does not change which platforms an Indian resident is allowed to use.
 
 ## The Scam Warning
 

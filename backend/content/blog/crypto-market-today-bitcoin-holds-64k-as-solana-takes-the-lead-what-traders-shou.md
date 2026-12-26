@@ -77,7 +77,7 @@ Answer these in two minutes and you know more about "today's market" than most h
 - **Confusing a green day with a bull market.** One strong day does not change a trend. Beginners extrapolate; professionals wait for confirmation across multiple days.
 - **No plan for "wrong."** Reading market updates without your own levels, entries, and stop-losses is entertainment, not trading.
 
-*Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.*
+*Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.*
 
 ## A Two-Minute Worked Example
 

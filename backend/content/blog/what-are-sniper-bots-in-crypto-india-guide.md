@@ -134,7 +134,7 @@ Second, the hype around new launches spreads fastest on Telegram and WhatsApp gr
 
 Third, the tax treatment is the same as any other crypto trade. Gains from selling tokens are taxed at a flat 30%, with 1% TDS on the sale, and losses cannot be set off against gains.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 Finally, if you do lose money to a scam, report it. You can file a complaint at cybercrime.gov.in or call the national cybercrime helpline 1930. Reporting will not usually recover your funds, but it helps the authorities track the groups running these scams.
 

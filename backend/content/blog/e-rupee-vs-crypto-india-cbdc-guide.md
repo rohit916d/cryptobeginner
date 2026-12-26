@@ -67,7 +67,7 @@ This is where confusion becomes expensive, so let us be precise. The e-Rupee is 
 
 Crypto is treated completely differently. When you sell or swap a virtual digital asset at a gain, that gain is taxed at a flat 30%, plus applicable surcharge and cess, and only your cost of acquisition can be deducted. On most sales on Indian exchanges, 1% TDS is also deducted on the sale amount under Section 194S. Losses cannot be set off against gains or carried forward. These rules apply whether you trade on an Indian exchange or elsewhere, because they follow you as an Indian tax resident.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 In short, do not let anyone tell you that using the e-Rupee triggers crypto tax, and do not assume crypto is taxed like ordinary digital payments. The two systems sit in different legal boxes, and your records should keep them separate too.
 

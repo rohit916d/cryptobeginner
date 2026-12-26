@@ -12,7 +12,7 @@ faqs:
   - question: "Do you need to spend money to start playing a play-to-earn game?"
     answer: "It depends on the game. Some games are free to start, while others require you to buy a character, item, or NFT before you can play or earn. Paid entry adds risk, because you could lose that money if the game fails or the token loses value. Beginners are better off starting with free games and learning the mechanics before spending anything."
   - question: "Are GameFi earnings taxed in India?"
-    answer: "Crypto earnings in India are generally taxed at a flat 30% on gains, with 1% TDS on many transfers, and losses cannot be set off against other income. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing, and keep records of every reward, sale, and fee."
+    answer: "Crypto earnings in India are generally taxed at a flat 30% on gains, with 1% TDS on many transfers, and losses cannot be set off against other income. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing, and keep records of every reward, sale, and fee."
 ---
 
 Imagine playing a game where the sword your character earns, the land your guild builds on, or the card you win in a tournament actually belongs to you — and can be sold to another player. That is the promise of GameFi, a blend of gaming and decentralised finance. Games in this space reward players with crypto tokens or digital items (NFTs) instead of points that stay locked inside one company's servers.
@@ -94,7 +94,7 @@ GameFi combines gaming risk, crypto risk, and scam risk in one package. The main
 
 Indian players face the same tax framework as other crypto users. Gains from selling reward tokens or NFT items are generally taxed at a flat 30%, and 1% TDS may apply on transfers above the threshold. Losses cannot be set off against other income, and every sale — even a small one — can be a taxable event that needs recording.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 Practical points for Indian beginners: use FIU-IND registered exchanges for converting tokens to INR, complete KYC on any platform that asks for it, keep a simple record of every reward claimed, token sold, fee paid, and rupee withdrawn, and be cautious of Telegram or WhatsApp groups promising guaranteed GameFi earnings — these are among the most common scam funnels targeting Indian users. There is no Indian regulator that guarantees a GameFi game's payouts, so no one can recover your money if a game fails or turns out to be a scam.
 
@@ -120,7 +120,7 @@ It depends on the game. Some games are free to start, while others require you t
 
 ### Are GameFi earnings taxed in India?
 
-Crypto earnings in India are generally taxed at a flat 30% on gains, with 1% TDS on many transfers, and losses cannot be set off against other income. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing, and keep records of every reward, sale, and fee.
+Crypto earnings in India are generally taxed at a flat 30% on gains, with 1% TDS on many transfers, and losses cannot be set off against other income. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing, and keep records of every reward, sale, and fee.
 
 ## The Bottom Line
 

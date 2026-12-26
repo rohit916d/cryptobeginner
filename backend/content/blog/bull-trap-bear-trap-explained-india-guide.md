@@ -115,7 +115,7 @@ You cannot eliminate traps, but you can make them cheap lessons instead of expen
 
 **Do not chase every breakout.** Most breakouts fail. The market will always offer another opportunity, and missing one costs nothing. Chasing every move, on the other hand, guarantees you will eventually buy the top of a trap.
 
-**Keep records for tax.** In India, every crypto sale is a taxable transfer, and the 1% TDS applies on most sales above the threshold. Keep a record of every buy and sell — date, amount, price, and platform — so filing is straightforward later. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+**Keep records for tax.** In India, every crypto sale is a taxable transfer, and the 1% TDS applies on most sales above the threshold. Keep a record of every buy and sell — date, amount, price, and platform — so filing is straightforward later. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 **Be careful with small-cap tokens.** Traps are most common where liquidity is thinnest. A token with low trading volume on a small exchange can move 20% on a single order. Beginners are usually safer learning on large, liquid assets, if they choose to participate at all.
 
@@ -143,7 +143,7 @@ A bull trap is a false breakout upward that reverses and falls. A bear trap is a
 
 You cannot avoid traps completely, and anyone who claims they can is selling you something. What you can do is reduce their cost: wait for confirmation, check trading volume, look at longer timeframes, avoid leverage, keep positions small, and never invest money you cannot afford to lose. Combined with good records for India's tax rules, these habits turn crypto's most common beginner mistake into a manageable, even useful, part of learning the market.
 
-*Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.*
+*Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.*
 
 ## Keep Learning
 

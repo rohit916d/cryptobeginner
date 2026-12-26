@@ -95,7 +95,7 @@ No scaling technology removes risk; it changes where the risk sits. Keep these i
 
 ## India Tax Note
 
-Using a rollup does not change your tax obligations. Swapping one crypto for another, or selling for rupees, can still be a taxable transfer in India even if it happens on a Layer 2 network, and records can be harder to gather across multiple networks — so keep your own notes of dates, amounts, and values in rupees. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing, and consider a qualified tax professional for your own situation.
+Using a rollup does not change your tax obligations. Swapping one crypto for another, or selling for rupees, can still be a taxable transfer in India even if it happens on a Layer 2 network, and records can be harder to gather across multiple networks — so keep your own notes of dates, amounts, and values in rupees. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing, and consider a qualified tax professional for your own situation.
 
 ## A Simple Way to Remember It
 

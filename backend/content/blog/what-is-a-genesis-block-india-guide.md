@@ -121,7 +121,7 @@ Two practical points are worth remembering. First, every taxable crypto event in
 
 Second, be cautious of new Indian Telegram or WhatsApp groups promoting a "new coin" that has "just launched its genesis block". A genesis block is a routine technical event, not a reason to buy anything. The same checks apply as always: verify the project on a block explorer, check whether the exchange you use is registered with FIU-IND, and remember that no genuine project asks for your seed phrase or recovery phrase.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## The Bottom Line
 

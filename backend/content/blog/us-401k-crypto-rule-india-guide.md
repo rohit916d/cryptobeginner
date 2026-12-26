@@ -13,7 +13,7 @@ faqs:
   - question: "Can Indian investors put crypto in their EPF, NPS or PPF?"
     answer: "No. India's retirement schemes — EPF, NPS and PPF — do not offer any crypto option, and the US rule changes nothing about them. The rule applies only to American employer-sponsored 401(k) plans. An Indian resident also cannot simply open a US 401(k); those accounts belong to people employed in the United States. For Indians, the practical relevance is different: if you work in the US and hold a 401(k), your employer may eventually offer a crypto fund in it; and the US move is a signal of how regulators elsewhere are treating crypto as a mainstream asset class, which is worth watching as India debates its own framework."
   - question: "Does the 401(k) rule mean crypto is now safe for retirement savings?"
-    answer: "No. The rule is about legal procedure, not about whether crypto is a good investment. It protects employers from a specific kind of lawsuit when they follow a documented selection process; it does not protect savers from losses, and it does not change crypto's volatility. Bitcoin was trading at about $47,379 on 8 December 2026, roughly 62% below its October 2025 record of about $126,080, according to CoinGecko data cited in the coverage. A retirement fund that holds crypto can fall sharply, just as any crypto holding can. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "No. The rule is about legal procedure, not about whether crypto is a good investment. It protects employers from a specific kind of lawsuit when they follow a documented selection process; it does not protect savers from losses, and it does not change crypto's volatility. Bitcoin was trading at about $47,379 on 8 December 2026, roughly 62% below its October 2025 record of about $126,080, according to CoinGecko data cited in the coverage. A retirement fund that holds crypto can fall sharply, just as any crypto holding can. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
 ---
 
 # US 401(k) Crypto Rule: What India's Investors Must Know
@@ -104,7 +104,7 @@ The relevance for Indians is narrower, and it sits in three places:
 | Crypto tax | US retirement-account rules | 30% flat on gains, 1% TDS on transfers |
 | When available | Effective ~Feb–Mar 2027; funds likely from 2027 | No change |
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## What to Watch Next
 
@@ -121,7 +121,7 @@ Finalized by the US Department of Labor on 8 December 2026, the rule gives 401(k
 No. India's retirement schemes — EPF, NPS and PPF — do not offer any crypto option, and the US rule changes nothing about them. The rule applies only to American employer-sponsored 401(k) plans. An Indian resident also cannot simply open a US 401(k); those accounts belong to people employed in the United States. For Indians, the practical relevance is different: if you work in the US and hold a 401(k), your employer may eventually offer a crypto fund in it; and the US move is a signal of how regulators elsewhere are treating crypto as a mainstream asset class, which is worth watching as India debates its own framework.
 
 **Does the 401(k) rule mean crypto is now safe for retirement savings?**
-No. The rule is about legal procedure, not about whether crypto is a good investment. It protects employers from a specific kind of lawsuit when they follow a documented selection process; it does not protect savers from losses, and it does not change crypto's volatility. Bitcoin was trading at about $47,379 on 8 December 2026, roughly 62% below its October 2025 record of about $126,080, according to CoinGecko data cited in the coverage. A retirement fund that holds crypto can fall sharply, just as any crypto holding can. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+No. The rule is about legal procedure, not about whether crypto is a good investment. It protects employers from a specific kind of lawsuit when they follow a documented selection process; it does not protect savers from losses, and it does not change crypto's volatility. Bitcoin was trading at about $47,379 on 8 December 2026, roughly 62% below its October 2025 record of about $126,080, according to CoinGecko data cited in the coverage. A retirement fund that holds crypto can fall sharply, just as any crypto holding can. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Keep Learning
 

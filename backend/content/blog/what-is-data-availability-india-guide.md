@@ -78,7 +78,7 @@ Second, remember the withdrawal test. Before using any rollup or new chain, chec
 
 Third, treat data availability failures as a red flag, not a technical footnote. If a network pauses, halts withdrawals, or suffers an incident where data was unavailable, do not rush back in because prices look attractive. Wait for a clear public explanation of what happened and what changed.
 
-Finally, the usual Indian-context rules still apply. Use exchanges registered with India's Financial Intelligence Unit (FIU-IND) for buying and selling, keep records of every transaction, and remember the tax angle. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. If a project promises guaranteed returns or asks you to send crypto to "unlock" data or rewards, it is a scam pattern, not a data availability feature — report it at cybercrime.gov.in or call 1930.
+Finally, the usual Indian-context rules still apply. Use exchanges registered with India's Financial Intelligence Unit (FIU-IND) for buying and selling, keep records of every transaction, and remember the tax angle. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. If a project promises guaranteed returns or asks you to send crypto to "unlock" data or rewards, it is a scam pattern, not a data availability feature — report it at cybercrime.gov.in or call 1930.
 
 ## A 5-Minute Data Availability Check
 

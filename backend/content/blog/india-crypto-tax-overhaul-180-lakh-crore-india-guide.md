@@ -73,7 +73,7 @@ A number this large deserves careful handling, because it is easy to read as a p
 
 For anyone trading crypto in India right now, the most important part of this story is what it does not change: the report is a proposal, and nothing in the law has moved.
 
-- **The 30% flat tax still applies.** Gains on virtual digital assets are taxed at a flat 30%, with no loss set-off and no carry-forward. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+- **The 30% flat tax still applies.** Gains on virtual digital assets are taxed at a flat 30%, with no loss set-off and no carry-forward. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 - **The 1% TDS still applies.** Transfers above the threshold still attract 1% TDS, deducted by the exchange or the buyer. The proposed 0.01% rate is a recommendation, not a notification.
 - **No bill or budget announcement has adopted the report.** Parliament has not passed anything and the Finance Ministry has not announced a change.
 - **Filing obligations are unchanged.** Income from crypto must still be reported, TDS credits must still be claimed through the normal return, and the records you keep this year should assume the current rules apply.

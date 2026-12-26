@@ -108,7 +108,7 @@ Beginners often lump every cost into "fees," which makes it impossible to fix th
 
 A painful trade usually involves all three stacking: a 0.5% exchange fee plus a 1% spread plus 3% slippage means 4.5% gone before the market even moves. Seeing the stack clearly is what turns "trading feels expensive" into "I know exactly which cost to attack." For Indian traders, remember there is a fourth layer — 1% TDS on transfers — making cost-awareness even more valuable.
 
-*Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.*
+*Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.*
 
 ## The Big Picture
 

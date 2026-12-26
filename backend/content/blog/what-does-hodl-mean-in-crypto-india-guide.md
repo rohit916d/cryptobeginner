@@ -96,7 +96,7 @@ For Indian beginners, HODLing has a practical side that has nothing to do with m
 
 Under India's crypto tax rules, gains from selling crypto are taxed at a flat 30%, with no deduction except the cost of buying, and losses cannot be set off against gains or carried forward. A 1% TDS also applies on most sales above a threshold. That means HODLing has a real tax advantage: while you hold and do not sell, you do not trigger a taxable event. But the moment you sell — even to switch from one coin to another — tax applies.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 A few India-specific points to keep in mind:
 

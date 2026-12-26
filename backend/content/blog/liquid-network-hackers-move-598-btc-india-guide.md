@@ -93,7 +93,7 @@ The direct effect on an Indian user today is small. Liquid is infrastructure use
 
 **Third, the boring safety habits are the ones that work.** No Indian user can fix a sidechain's software, and no Indian user can trace 598.5 BTC through a CoinJoin. What an Indian user can do is the same checklist this site repeats after every hack: keep only trading funds on an exchange, keep long-term holdings in a wallet you control, keep your seed phrase offline and never share it, and enable every security feature the exchange offers. The users who lost least in the September Liquid attack were not the ones who predicted it — they were the ones whose coins were not sitting in the affected system in the first place.
 
-Indian crypto tax rules are unchanged by anything that happened on the Liquid Network: gains from transferring crypto assets are taxed at a flat 30%, with 1% TDS on transfers, and losses cannot be set off. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Indian crypto tax rules are unchanged by anything that happened on the Liquid Network: gains from transferring crypto assets are taxed at a flat 30%, with 1% TDS on transfers, and losses cannot be set off. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## What Happens Next
 

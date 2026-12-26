@@ -101,7 +101,7 @@ Act in this order, and act quickly:
 
 Speed matters because the attacker's advantage is temporary. Every minute you shorten their window reduces what they can reach.
 
-If any crypto is moved during such an incident, keep records of dates, amounts in INR, and transaction IDs for your filings. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+If any crypto is moved during such an incident, keep records of dates, amounts in INR, and transaction IDs for your filings. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Frequently Asked Questions
 

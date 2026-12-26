@@ -78,7 +78,7 @@ For bitcoin, check the exchange trading fee, the spread between buy and sell pri
 
 Do not apply crypto tax rules to gold, or gold rules to crypto. They are separate.
 
-For bitcoin and other virtual digital assets in India, gains on transfer are generally taxed at a flat 30%, and 1% TDS applies on consideration for transfers in many situations. Losses on one virtual digital asset generally cannot be set off against gains on another in the way many beginners assume, so accurate records matter. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+For bitcoin and other virtual digital assets in India, gains on transfer are generally taxed at a flat 30%, and 1% TDS applies on consideration for transfers in many situations. Losses on one virtual digital asset generally cannot be set off against gains on another in the way many beginners assume, so accurate records matter. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 Digital gold is not taxed under that 30% crypto rule. Buying digital gold generally involves GST and the provider's spread, and selling gains follow the general tax treatment that applies to gold for your holding period and facts. Those rules and rates differ from crypto, and they too can change. Keep invoices showing date, grams, amount paid in INR, GST and charges for digital gold, and exchange statements showing date, amount, fees and TDS for bitcoin. If your amounts are significant or your case is mixed, a qualified Indian tax professional is worth consulting before filing.
 

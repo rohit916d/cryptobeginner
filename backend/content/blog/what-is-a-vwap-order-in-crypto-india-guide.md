@@ -104,7 +104,7 @@ VWAP is useful, but it has real limits — and the hype around it on social medi
 - **It resets every day.** Yesterday's VWAP is irrelevant today. That makes it useless for judging anything beyond a single session.
 - **It lags during fast moves.** In a sudden crash or spike, the current price can sit far from VWAP for a long time, because the line is anchored by the whole day's volume.
 - **It is less reliable on thin pairs.** On low-volume INR pairs, a handful of large trades can drag VWAP around, making it a poor benchmark. The most reliable VWAP readings come from deep, high-volume pairs such as BTC/INR and ETH/INR on large exchanges.
-- **It ignores fees and taxes.** Your real cost includes the spread, the exchange fee, and India's 1% TDS on the transaction. VWAP measures none of these. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+- **It ignores fees and taxes.** Your real cost includes the spread, the exchange fee, and India's 1% TDS on the transaction. VWAP measures none of these. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 The biggest mistake beginners make with VWAP is treating it as a buy or sell signal. A price crossing above VWAP is not a green light, and a price falling below it is not a red light. It is simply information about where the day's volume-weighted average sits.
 

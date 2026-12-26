@@ -154,7 +154,7 @@ Practical habits that help at filing time:
 - **Save exchange statements too.** Download your monthly statements and keep them with the journal. The journal is your summary; the statements are your proof.
 - **Keep records for at least eight years.** Tax records should be retained well beyond the filing year, and a journal costs nothing to keep.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Five-Minute Setup Checklist
 

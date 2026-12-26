@@ -126,7 +126,7 @@ For Indian investors, correlation has a few practical wrinkles worth knowing.
 
 **Every sale is a taxable event.** In India, gains from virtual digital assets are taxed at 30% under Section 115BBH, with 1% TDS on transfers above the threshold, and losses cannot be set off against gains. Rebalancing a portfolio to change its correlation profile therefore has real tax consequences. Selling one coin to buy another is not a free reshuffle — each sale is recorded and taxed separately.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 **Keep records of every trade.** Because correlation analysis often leads people to trade more, it is worth keeping clean records — dates, amounts, prices in INR, and the exchange used. These records are needed for Schedule VDA in your income tax return, and they also help you see whether your trading actually improved your results or just added costs.
 

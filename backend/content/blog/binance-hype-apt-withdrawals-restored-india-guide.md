@@ -86,7 +86,7 @@ If you hold HYPE or APT on Binance, or you are waiting for another asset to retu
 
 **Fourth, keep the tax picture straight.** Moving crypto off an exchange is not, by itself, a sale. But selling crypto for rupees, or swapping one crypto for another, is a taxable event in India. Gains are taxed at a flat 30% with 1% TDS on sales, and you still need to report the income when you file your return — whichever exchange you use, and wherever it is based.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## What Is Still Not Back
 

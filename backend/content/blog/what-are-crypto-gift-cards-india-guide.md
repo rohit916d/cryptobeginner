@@ -10,7 +10,7 @@ faqs:
   - question: "Are crypto gift cards safe to use in India?"
     answer: "They can be, if you buy from a well-known exchange or platform and follow basic safety steps: buy only from the official site or app, redeem the code quickly, and never share the code publicly. The main risks are buying from an unknown seller, leaving a loaded card unredeemed for months, and falling for fake-card scams on WhatsApp and Telegram. A gift card is only as trustworthy as the platform that issued it — check that the platform is registered with FIU-IND before you trust it with your money."
   - question: "Do I pay tax if I receive crypto as a gift card in India?"
-    answer: "Receiving a gift itself is not taxed the same way as selling. Under India's gift rules, crypto received as a gift can be taxable in the receiver's hands if its value exceeds ₹50,000 in a financial year and the giver is not a specified relative or the gift is not on an occasion like marriage. When you later sell the gifted crypto, profits are taxed at a flat 30%, plus surcharge and cess, and a 1% TDS may apply on the transfer. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "Receiving a gift itself is not taxed the same way as selling. Under India's gift rules, crypto received as a gift can be taxable in the receiver's hands if its value exceeds ₹50,000 in a financial year and the giver is not a specified relative or the gift is not on an occasion like marriage. When you later sell the gifted crypto, profits are taxed at a flat 30%, plus surcharge and cess, and a 1% TDS may apply on the transfer. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
   - question: "What happens if a crypto gift card expires or the code is lost?"
     answer: "It depends on the issuer's terms. Some cards expire after a set period and the value may be lost or charged a dormancy fee; others never expire but the issuer can change its terms. If you lose the code before redeeming it, recovery is usually impossible — the code is the key, and there is no 'forgot password' for a voucher. Always redeem promptly, store the code like cash, and read the expiry and refund terms before buying."
 ---
@@ -131,7 +131,7 @@ Gifting crypto in India has tax consequences for both sides, and gift cards do n
 
 **Record-keeping.** Both sides should save screenshots or receipts of the purchase, the code (after redemption), the redemption confirmation, and the rupee value on the day of the gift. These records feed directly into Schedule VDA in the income tax return, where each crypto transfer must be reported.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. Tax rules are complicated, and this guide is educational, not tax advice — for a large gift, or if you are unsure, speak to a qualified tax professional.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. Tax rules are complicated, and this guide is educational, not tax advice — for a large gift, or if you are unsure, speak to a qualified tax professional.
 
 ## How to Use a Crypto Gift Card Safely
 

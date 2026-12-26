@@ -88,7 +88,7 @@ The second reason is the phishing wave that usually follows a breach like this. 
 
 The third reason is tax and record-keeping. If you used a crypto card and you are an Indian resident, your tax obligations do not depend on which card or platform you used. Gains on crypto are taxed at a flat 30% with 1% TDS on sales, and you still need to report the income when you file your return — including any crypto you spent through a card, which counts as a disposal for tax purposes.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## A Checklist If You Used Gnosis Pay — or Any Crypto Card
 

@@ -74,7 +74,7 @@ There are quieter risks too. The sidechain version of a coin is a representation
 
 Most Indian users do not seek out a sidechain deliberately — they meet one at an exchange withdrawal screen. You buy crypto on an Indian exchange using INR through UPI or a bank transfer, choose to withdraw, and the app asks which network to use. Choosing a sidechain network can cut the fee sharply, but the receiving wallet or exchange must support that exact network, and the deposit address network must match the withdrawal network exactly.
 
-Three habits protect you here. First, always send a small test amount before a large transfer. Second, check which token pays the fee on the destination chain, so your funds do not arrive stranded. Third, keep a record of every cross-chain move — date, amount, both networks, and the transaction ID. If you later sell or swap the asset, Indian tax rules apply to that disposal wherever it happens. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Three habits protect you here. First, always send a small test amount before a large transfer. Second, check which token pays the fee on the destination chain, so your funds do not arrive stranded. Third, keep a record of every cross-chain move — date, amount, both networks, and the transaction ID. If you later sell or swap the asset, Indian tax rules apply to that disposal wherever it happens. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## A Five-Point Check Before Using Any Sidechain
 

@@ -12,7 +12,7 @@ faqs:
   - question: "Can beginners in India use a crypto OTC desk?"
     answer: "In practice, OTC desks are designed for institutions, funds, businesses and very large holders, and most have high minimum trade sizes that put them out of reach for ordinary beginners. Indian users should also be cautious: a genuine OTC service is a regulated, registered business, while many Telegram and WhatsApp groups calling themselves 'OTC desks' are unregulated and sometimes outright scams. For most Indian beginners, a FIU-IND registered Indian exchange with UPI or bank transfer is the safer and simpler route."
   - question: "Is using an OTC desk legal in India?"
-    answer: "Buying and selling crypto itself is not banned in India, but there is no dedicated crypto law and no specific OTC licensing framework for retail users. Large trades done through OTC desks still create tax obligations — gains on crypto are taxed at 30% plus applicable surcharge and cess, 1% TDS applies to transfers above the threshold, and losses cannot be set off. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "Buying and selling crypto itself is not banned in India, but there is no dedicated crypto law and no specific OTC licensing framework for retail users. Large trades done through OTC desks still create tax obligations — gains on crypto are taxed at 30% plus applicable surcharge and cess, 1% TDS applies to transfers above the threshold, and losses cannot be set off. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
 ---
 
 A crypto OTC desk is one of those terms that sounds like it belongs only to institutions — and mostly, it does. But if you have ever wondered how a fund buys crores of rupees worth of Bitcoin without crashing the price, or why some large trades never appear on an exchange's order book, the answer is usually an OTC desk. This guide explains what a crypto OTC desk is, how a trade works, how it differs from buying on an exchange, and what Indian beginners should know before ever dealing with one.
@@ -117,7 +117,7 @@ Some beginners confuse OTC desks with P2P (peer-to-peer) trading on exchanges. T
 
 Whether you trade on an exchange, through an OTC desk or privately, the tax treatment in India is the same. Gains from transferring crypto are taxed at a flat 30% plus applicable surcharge and cess, 1% TDS applies on transfers above the threshold, and losses cannot be set off against gains or carried forward. OTC trades must be reported in Schedule VDA of your income tax return, with the acquisition and transfer dates, cost and sale consideration for each transfer.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Risks of Using an OTC Desk
 

@@ -60,7 +60,7 @@ You will encounter screeners in three places. First, inside exchange apps: most 
 
 The India angle matters here. A global screener may highlight a coin that is not listed on any FIU-IND registered Indian exchange, has no INR pair, and can only be bought through offshore or peer-to-peer routes with extra risk and complexity. Before getting interested in any screener result, check the practical questions: Can I buy and sell this on a platform I trust, using INR through normal banking or UPI deposit routes? What are the spreads on that pair? If the answer is complicated, the coin is probably not beginner territory, whatever the screener says.
 
-Tax is the other India-specific layer. Screening itself has no tax consequences — looking at data is free — but acting on it does. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. In practice, that means frequent small trades suggested by screener-chasing can create a long list of taxable transfers and TDS deductions to reconcile at filing time, even if the amounts involved are small.
+Tax is the other India-specific layer. Screening itself has no tax consequences — looking at data is free — but acting on it does. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. In practice, that means frequent small trades suggested by screener-chasing can create a long list of taxable transfers and TDS deductions to reconcile at filing time, even if the amounts involved are small.
 
 ## How Screener Numbers Can Mislead You
 

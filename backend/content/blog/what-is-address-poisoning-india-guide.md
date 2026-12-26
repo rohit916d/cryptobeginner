@@ -110,7 +110,7 @@ Act quickly, but understand the reality first: a confirmed blockchain transfer c
 4. **Report the incident** on India's national cybercrime portal (cybercrime.gov.in) or helpline 1930.
 5. **Rebuild your address book** from original sources — the receiver's own app or device — never from history.
 
-Keep those records for your filings as well. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Keep those records for your filings as well. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Frequently Asked Questions
 

@@ -93,7 +93,7 @@ The return of a platform after a breach is exactly when scammers are most active
 
 **3. Change your password, and check your email security.** Encrypted account passwords were among the potentially exposed details. When the platform returns, change your Unocoin password to something unique, and make sure the email account tied to it has its own strong password and two-factor authentication. If you reused the Unocoin password anywhere else, change it there too.
 
-**4. Keep your own records.** Before and after the return, keep screenshots of your holdings, deposit history and any emails from Unocoin, so you have your own account of what you held. If a balance looks wrong on 4 December, your own records are the evidence you will need. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+**4. Keep your own records.** Before and after the return, keep screenshots of your holdings, deposit history and any emails from Unocoin, so you have your own account of what you held. If a balance looks wrong on 4 December, your own records are the evidence you will need. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 **5. Do not rush the first withdrawal.** If withdrawals return in stages, or if the platform is slow on day one, do not panic and do not pay anyone who offers to speed things up. A staged return is normal after a rebuild. Check that your balance displays correctly first, then move funds in the ordinary way.
 

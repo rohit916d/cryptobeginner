@@ -119,7 +119,7 @@ A buyback does not change how your own trades are taxed in India. The tax rules 
 - Buying tokens because a buyback was announced does not create any tax benefit. There is no deduction for buying, and losses from one crypto cannot be set off against gains from another.
 - Keep records of every trade: the date, the amount, the price in INR, and the exchange used. If a buyback tempts you to trade more often, your record-keeping needs to keep up.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## The Bottom Line
 

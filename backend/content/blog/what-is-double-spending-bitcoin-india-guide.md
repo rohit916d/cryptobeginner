@@ -84,7 +84,7 @@ Where the concept genuinely matters is in scam defence. Fraudsters in India regu
 
 A second practical point is about records. Every confirmed transaction leaves a permanent trail on the blockchain, which is useful at tax time. Keeping your own record of deposits, withdrawals, and trades — dates, amounts in INR, and transaction IDs — makes filing far easier later.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. Transfers between your own wallets are not sales, but selling crypto for INR or swapping one crypto for another can be a taxable event, so keep records even when nothing seems to have been "sold" in the everyday sense.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. Transfers between your own wallets are not sales, but selling crypto for INR or swapping one crypto for another can be a taxable event, so keep records even when nothing seems to have been "sold" in the everyday sense.
 
 ## The Bigger Picture
 

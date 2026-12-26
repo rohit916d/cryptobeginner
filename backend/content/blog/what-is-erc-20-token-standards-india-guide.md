@@ -12,7 +12,7 @@ faqs:
   - question: "Is an ERC-20 token the same as Ethereum (ETH)?"
     answer: "No. ETH is Ethereum's own coin, used to pay network fees, while an ERC-20 token is created by a project using a smart contract on top of Ethereum. Think of Ethereum as the road network and ERC-20 tokens as different vehicles that travel on it while following the same traffic rules."
   - question: "Are ERC-20 token transfers taxable in India?"
-    answer: "Selling or transferring crypto, including ERC-20 tokens, is a taxable event under India's virtual digital asset rules, and exchanges may deduct TDS on sales. Keep records of every transfer with dates and rupee values. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "Selling or transferring crypto, including ERC-20 tokens, is a taxable event under India's virtual digital asset rules, and exchanges may deduct TDS on sales. Keep records of every transfer with dates and rupee values. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
 ---
 
 # What Is an ERC-20 Token? Token Standards Explained
@@ -87,7 +87,7 @@ For Indian users, ERC-20 usually appears at three moments: depositing to an exch
 
 Remember the fee side too. Moving an ERC-20 token requires ETH for gas, and that fee changes with network demand. On a small transfer, the fee can feel large compared with the amount moved — one more reason to always make a small test transfer first when using a new wallet or network.
 
-On tax, treat ERC-20 tokens like any other crypto: profits on sale or transfer fall under India's virtual digital asset rules, and TDS can apply on exchange sales. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. Keeping the date, token name, quantity, and rupee value of each transfer makes filing far easier later.
+On tax, treat ERC-20 tokens like any other crypto: profits on sale or transfer fall under India's virtual digital asset rules, and TDS can apply on exchange sales. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. Keeping the date, token name, quantity, and rupee value of each transfer makes filing far easier later.
 
 ## Two Risks Every Beginner Should Know
 

@@ -12,7 +12,7 @@ faqs:
   - question: "When does the FDIC stablecoin rule take effect?"
     answer: "The FDIC board approved the final rule on 10 December 2026, and it takes effect on 18 January 2027, the same day as the GENIUS Act it implements. Approval of the framework is not approval of any individual bank or token; each bank must still apply."
   - question: "Does the FDIC rule change stablecoin rules in India?"
-    answer: "No. Indian users remain under Indian law, where crypto assets are virtual digital assets for tax, gains face the flat 30% tax and sales can attract 1% TDS above thresholds. The US rule may shape which dollar stablecoins global platforms offer, but it does not change Indian tax or exchange obligations. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "No. Indian users remain under Indian law, where crypto assets are virtual digital assets for tax, gains face the flat 30% tax and sales can attract 1% TDS above thresholds. The US rule may shape which dollar stablecoins global platforms offer, but it does not change Indian tax or exchange obligations. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
 ---
 
 # What FDIC's Final Stablecoin Rule Means for India Users
@@ -75,7 +75,7 @@ For India, there is also a policy contrast worth noticing. The United States is 
 
 ## What This Means for Indian Users
 
-Directly, nothing in your Indian tax or exchange obligations changes. Crypto assets remain **virtual digital assets** for Indian tax: gains on transfer face the flat **30% tax** plus surcharge and cess where applicable, with only the cost of acquisition deductible and no set-off of virtual digital asset losses against other income. Separately, **1% TDS** applies on sale consideration above the relevant thresholds — ₹10,000 generally, or ₹50,000 for specified persons meeting the conditions. Swapping one stablecoin for another, or a stablecoin for Bitcoin, is still a transfer to track in rupees. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Directly, nothing in your Indian tax or exchange obligations changes. Crypto assets remain **virtual digital assets** for Indian tax: gains on transfer face the flat **30% tax** plus surcharge and cess where applicable, with only the cost of acquisition deductible and no set-off of virtual digital asset losses against other income. Separately, **1% TDS** applies on sale consideration above the relevant thresholds — ₹10,000 generally, or ₹50,000 for specified persons meeting the conditions. Swapping one stablecoin for another, or a stablecoin for Bitcoin, is still a transfer to track in rupees. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 Indirectly, three habits become more valuable:
 
@@ -92,7 +92,7 @@ Also keep the India-specific risks in view. Holding dollar stablecoins does not 
 3. **How is backing proven?** Look for dated, examined reserve reports rather than screenshots.
 4. **How do you exit?** Check redemption rights, fees, minimums and timelines before you need them.
 5. **Is yield being promised?** Under the GENIUS framework, issuers cannot pay yield simply for holding. A product paying you to hold a "stablecoin" is something else — understand what.
-6. **What is the Indian tax record?** Note rupee values on every buy, swap and sale; the 30% rule and 1% TDS do not care that the token was designed to be stable. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+6. **What is the Indian tax record?** Note rupee values on every buy, swap and sale; the 30% rule and 1% TDS do not care that the token was designed to be stable. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## The Bigger Picture
 
@@ -109,7 +109,7 @@ No. Reports on the final rule say deposit insurance on reserve deposits protects
 The FDIC board approved the final rule on 10 December 2026, and it takes effect on 18 January 2027, the same day as the GENIUS Act it implements. Approval of the framework is not approval of any individual bank or token; each bank must still apply.
 
 **Does the FDIC rule change stablecoin rules in India?**
-No. Indian users remain under Indian law, where crypto assets are virtual digital assets for tax, gains face the flat 30% tax and sales can attract 1% TDS above thresholds. The US rule may shape which dollar stablecoins global platforms offer, but it does not change Indian tax or exchange obligations. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+No. Indian users remain under Indian law, where crypto assets are virtual digital assets for tax, gains face the flat 30% tax and sales can attract 1% TDS above thresholds. The US rule may shape which dollar stablecoins global platforms offer, but it does not change Indian tax or exchange obligations. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Keep Learning
 

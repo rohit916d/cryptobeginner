@@ -109,7 +109,7 @@ Next, save your evidence: the contract address, transaction records, screenshots
 
 Be honest with yourself about recovery. In almost every case, money lost to a honeypot token cannot be recovered — the creator is usually anonymous, the funds move quickly, and there is no central authority that can reverse a blockchain transaction. That is a hard lesson, but it is also the reason prevention matters so much. Treat the loss as tuition, learn the checks above, and apply them every single time before buying a new token.
 
-One more thing worth knowing: buying a honeypot token still counts as a crypto transaction for tax purposes in India. Any gain you made before the trap closed — for example, if you sold a different token to fund the purchase — is still taxable. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. Keep your transaction records even for losses, because your records are what a tax professional or the authorities will ask for.
+One more thing worth knowing: buying a honeypot token still counts as a crypto transaction for tax purposes in India. Any gain you made before the trap closed — for example, if you sold a different token to fund the purchase — is still taxable. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. Keep your transaction records even for losses, because your records are what a tax professional or the authorities will ask for.
 
 ## How to Stay Safe With New Tokens in India
 

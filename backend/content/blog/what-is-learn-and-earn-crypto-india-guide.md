@@ -10,7 +10,7 @@ faqs:
   - question: "Is learn-and-earn crypto really free?"
     answer: "The lessons and quizzes themselves are usually free, and you do not pay to join a genuine programme. But the rewards are small, often just a few dollars' worth of tokens, and some programmes ask you to complete identity verification first. Any programme that asks you to pay a fee, deposit crypto, or share your recovery phrase to unlock rewards is not genuine — it is a scam."
   - question: "Do I have to pay tax on learn-and-earn rewards in India?"
-    answer: "Yes, in most cases the rewards count as income when you receive them, and selling them later can trigger the flat 30% tax on virtual digital asset transfers plus 1% TDS on the sale. Keep a record of every reward — the date, the token, and its rupee value at the time — so you can report it correctly. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "Yes, in most cases the rewards count as income when you receive them, and selling them later can trigger the flat 30% tax on virtual digital asset transfers plus 1% TDS on the sale. Keep a record of every reward — the date, the token, and its rupee value at the time — so you can report it correctly. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
   - question: "Can I earn a living from learn-and-earn crypto?"
     answer: "No. Learn-and-earn rewards are designed as a small incentive to learn, not as an income source. Most programmes pay only a small amount per course, and the popular courses run out of reward funds quickly. Treat it as a free way to learn and collect a tiny amount of crypto while doing so, not as a job or a side income."
 ---
@@ -108,7 +108,7 @@ Rewards you receive are not tax-free just because they were free to earn. In Ind
 
 Because the amounts are small, many beginners ignore the record-keeping — and that is a mistake. Keep a simple note for every reward: the date, the token name, the amount, and its approximate rupee value on the day you received it. That one line per reward makes tax filing straightforward later, and it is exactly the kind of record the Schedule VDA section of your income tax return asks for.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## A Sensible Way to Use Learn-and-Earn
 

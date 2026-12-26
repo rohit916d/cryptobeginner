@@ -117,7 +117,7 @@ Third, use regulated routes for any buying or selling. Indian exchanges register
 
 Finally, the tax angle. If you do buy or sell crypto, keep a record of every transaction — date, amount, price in rupees, and the exchange or wallet used. Gains from crypto are taxed at a flat 30% in India, with 1% TDS deducted on transfers, and losses cannot be set off against gains.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## What a Good Roadmap Actually Looks Like
 

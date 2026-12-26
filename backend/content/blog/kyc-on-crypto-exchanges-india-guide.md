@@ -93,7 +93,7 @@ Sharing PAN and Aadhaar copies deserves caution, but the answer depends entirely
 
 KYC is also why accurate tax reporting matters. Because your PAN is attached to your exchange account, your trades are visible in your tax records, and TDS deducted by the exchange appears in your Annual Information Statement. Filing honestly is not optional just because trades feel small or informal.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 Keep your own records too — download trade statements regularly rather than trusting that an exchange will always be available to provide them.
 

@@ -98,7 +98,7 @@ Understanding those ideas will serve you far better than trying to guess what an
 
 And one India-specific note: if you hold Bitcoin on an Indian exchange through a halving, nothing changes about your holdings — the event affects *new supply creation*, not existing coins. Your tax obligations also remain exactly the same: 30% on profits when you sell, with 1% TDS on transactions. Protocol events do not create tax events.
 
-*Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.*
+*Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.*
 
 Want to understand the mining process that halvings regulate? Continue with [our free beginner track](/learn), which explains mining, blocks, and supply from absolute zero.
 
@@ -126,7 +126,7 @@ For **holders**, including the many Indians who hold Bitcoin on domestic exchang
 
 A small number of Indians also mine, usually at a very small scale. For them the halving's lesson is a budgeting one: mining income denominated in Bitcoin halves overnight at each event, while electricity bills do not. Anyone evaluating mining should model the *next* halving (~2028, reward 1.5625 BTC) into their costs from day one, rather than being surprised by a date that has been public for years.
 
-*Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.*
+*Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.*
 
 ## Keep Learning
 

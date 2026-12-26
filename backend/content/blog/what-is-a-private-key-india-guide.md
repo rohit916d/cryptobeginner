@@ -94,7 +94,7 @@ Keeping a private key safe is not complicated, but it is unforgiving of shortcut
 
 **6. Test your backup before you need it.** When you first write down your seed phrase, verify it by restoring the wallet on a second device or after a reinstall, using a small test amount first. Discovering a wrongly copied word during a calm afternoon is a minor fix; discovering it during an emergency is a disaster.
 
-**7. Keep records for tax, separately from secrets.** India taxes crypto gains at a flat 30% with 1% TDS on transfers, and every sale needs to be reported in Schedule VDA of your income tax return. Keep a separate, safe record of your transactions — dates, amounts, and exchange statements — so you can file accurately. Your transaction records and your private key should never live in the same place. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+**7. Keep records for tax, separately from secrets.** India taxes crypto gains at a flat 30% with 1% TDS on transfers, and every sale needs to be reported in Schedule VDA of your income tax return. Keep a separate, safe record of your transactions — dates, amounts, and exchange statements — so you can file accurately. Your transaction records and your private key should never live in the same place. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Common Private Key Scams Targeting Indians
 

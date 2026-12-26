@@ -97,7 +97,7 @@ For Indian users, block time shows up in everyday situations more often than mos
 
 **Costs of speed.** Faster chains are not free. Their low fees and quick confirmations come with different trade-offs: fewer validators, more complex software, and occasionally network outages. None of this makes them bad choices, but it is worth understanding before you pick a network for a transfer.
 
-**Tax note:** crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. A transfer between your own wallets is not a sale, but a sale on an exchange is a taxable event, so keep records of every deposit and withdrawal with dates, amounts, and network details.
+**Tax note:** crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. A transfer between your own wallets is not a sale, but a sale on an exchange is a taxable event, so keep records of every deposit and withdrawal with dates, amounts, and network details.
 
 ## A 5-Minute Block Time Routine
 

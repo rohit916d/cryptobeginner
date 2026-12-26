@@ -10,7 +10,7 @@ faqs:
   - question: "Are crypto airdrops really free, or is there a catch?"
     answer: "Legitimate airdrops are genuinely free for eligible users — you don't pay to receive them. The catch is threefold: you had to meet eligibility conditions (like using a product early), claiming may cost you blockchain gas fees, and in India the tokens are taxable income at 30%. The biggest catch of all is that most 'airdrop' messages you see online are scams."
   - question: "Do I have to pay tax on airdropped crypto in India?"
-    answer: "Yes. Airdropped tokens are treated as virtual digital assets, and gains are taxed at a flat 30% plus applicable surcharge and cess, with 1% TDS on transfers. The receipt of tokens can itself be taxable. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "Yes. Airdropped tokens are treated as virtual digital assets, and gains are taxed at a flat 30% plus applicable surcharge and cess, with 1% TDS on transfers. The receipt of tokens can itself be taxable. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
   - question: "How can I tell if an airdrop is a scam?"
     answer: "Any airdrop that asks you to send crypto first, pay an 'activation fee,' or share your seed phrase or private keys is a scam — real airdrops never ask for any of these. Also be wary of announcements from unverified social media accounts, websites with slightly misspelled names, and sites that demand wallet-connection approval before showing you any details."
 ---
@@ -86,7 +86,7 @@ This surprises many Indian beginners: **airdropped tokens are not tax-free.** Un
 
 So that "free" airdrop might come with a real tax bill in INR. Keep records of every airdrop you receive — the date, the token, and its INR value at receipt. A simple spreadsheet maintained from day one will save you enormous trouble at filing time.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Airdrop Scams: The Dark Side of Free
 
@@ -151,7 +151,7 @@ Legitimate airdrops are genuinely free for eligible users — you don't pay to r
 
 ### Do I have to pay tax on airdropped crypto in India?
 
-Yes. Airdropped tokens are treated as virtual digital assets, and gains are taxed at a flat 30% plus applicable surcharge and cess, with 1% TDS on transfers. The receipt of tokens can itself be taxable. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Yes. Airdropped tokens are treated as virtual digital assets, and gains are taxed at a flat 30% plus applicable surcharge and cess, with 1% TDS on transfers. The receipt of tokens can itself be taxable. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ### How can I tell if an airdrop is a scam?
 

@@ -127,7 +127,7 @@ Stablecoins feel safe because their price barely moves on a normal day. But begi
 
 **Scam risk.** Fake stablecoins are a common trap in India. Scammers create lookalike tokens with names like "USDT2" or "USDC Pro" and promote them in Telegram and WhatsApp groups. Always verify the contract address on a block explorer and the official issuer website before accepting any token — a real stablecoin never arrives through a random message.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. Stablecoin-to-stablecoin swaps and stablecoin-to-INR conversions are crypto transfers for tax purposes in India, so keep a record of every transaction, including the date, amount, and INR value.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. Stablecoin-to-stablecoin swaps and stablecoin-to-INR conversions are crypto transfers for tax purposes in India, so keep a record of every transaction, including the date, amount, and INR value.
 
 ## The Bottom Line
 

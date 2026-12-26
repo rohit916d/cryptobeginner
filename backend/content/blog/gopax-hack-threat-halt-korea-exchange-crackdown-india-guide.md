@@ -84,7 +84,7 @@ Four things matter from here. **When Gopax reopens** is the first: the exchange 
 
 There is also a tax point worth repeating for Indian readers. Whatever platform you use, and wherever it is based, your Indian tax obligations do not change. Gains on crypto are taxed at a flat 30% with 1% TDS on sales, and you still need to report the income when you file your return.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## The Bottom Line
 

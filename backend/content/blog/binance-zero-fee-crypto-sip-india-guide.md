@@ -12,7 +12,7 @@ faqs:
   - question: "Is a crypto SIP the same as a mutual fund SIP?"
     answer: "The idea is similar — small, regular investments instead of one big lump sum — but the mechanics are different. A mutual fund SIP buys units of a fund managed by professionals, with a NAV and diversification across many holdings. A crypto SIP is simply an automated recurring purchase of a cryptocurrency on an exchange: you pick the asset, the amount and the schedule, and the exchange executes the buy at the market price on each date. There is no fund manager and no diversification unless you set up plans across several assets yourself. The tax treatment is also different: crypto gains in India face a flat 30% tax plus 1% TDS rules, not mutual-fund capital-gains rules."
   - question: "Do I still pay tax on crypto SIP investments in India?"
-    answer: "Yes. Every SIP purchase is a separate buy with its own cost basis, and the tax rules apply when you sell or swap, not when you buy. Under India's current rules, gains from virtual digital assets are taxed at a flat 30% (plus applicable surcharge and cess), losses cannot be set off against other income, and 1% TDS applies on transfers above the threshold. Because a SIP creates dozens of small purchases over time, keeping clean records matters more than with a single buy — use the exchange's tax reports or a portfolio tracker, and check the latest rules before filing. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "Yes. Every SIP purchase is a separate buy with its own cost basis, and the tax rules apply when you sell or swap, not when you buy. Under India's current rules, gains from virtual digital assets are taxed at a flat 30% (plus applicable surcharge and cess), losses cannot be set off against other income, and 1% TDS applies on transfers above the threshold. Because a SIP creates dozens of small purchases over time, keeping clean records matters more than with a single buy — use the exchange's tax reports or a portfolio tracker, and check the latest rules before filing. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
 ---
 
 ## Binance Zero-Fee Crypto SIP for India: ₹9.39 Minimum
@@ -105,7 +105,7 @@ A zero-fee product does not change the tax rules, and with a SIP the record-keep
 - **1% TDS applies** on transfers above the threshold. For a small SIP the TDS on each individual buy may be tiny, but it still has to be accounted for — and the buyer or the exchange deducts it, depending on the transaction.
 - **Records multiply.** A monthly plan creates 12 purchases a year; a daily plan creates 365. Use the exchange's tax reports or a portfolio tracker, keep them updated, and keep a copy outside the exchange.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 One practical tip: if you run a SIP, decide in advance how you will track it. Download the exchange's transaction history every month, keep a simple spreadsheet of dates, amounts and prices, and do not rely on memory or on the app still showing old history a year later. The tax department does not accept "the app changed" as an explanation.
 
@@ -148,7 +148,7 @@ The idea is similar — small, regular investments instead of one big lump sum �
 
 **Do I still pay tax on crypto SIP investments in India?**
 
-Yes. Every SIP purchase is a separate buy with its own cost basis, and the tax rules apply when you sell or swap, not when you buy. Under India's current rules, gains from virtual digital assets are taxed at a flat 30% (plus applicable surcharge and cess), losses cannot be set off against other income, and 1% TDS applies on transfers above the threshold. Because a SIP creates dozens of small purchases over time, keeping clean records matters more than with a single buy — use the exchange's tax reports or a portfolio tracker, and check the latest rules before filing. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Yes. Every SIP purchase is a separate buy with its own cost basis, and the tax rules apply when you sell or swap, not when you buy. Under India's current rules, gains from virtual digital assets are taxed at a flat 30% (plus applicable surcharge and cess), losses cannot be set off against other income, and 1% TDS applies on transfers above the threshold. Because a SIP creates dozens of small purchases over time, keeping clean records matters more than with a single buy — use the exchange's tax reports or a portfolio tracker, and check the latest rules before filing. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Keep Learning
 

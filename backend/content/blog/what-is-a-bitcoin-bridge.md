@@ -112,7 +112,7 @@ A few India-specific points to keep in mind:
 - **The 30% rule:** Gains on crypto transfers are taxed at a flat 30% (plus applicable surcharge and cess), with no set-off of losses against other income. If bridging is part of a strategy that eventually involves selling or swapping, factor this in from the start.
 - **Documentation:** Indian tax filing for crypto requires clear records — what you bought, when, at what price, and every subsequent movement. A simple spreadsheet with dates, amounts, and transaction IDs covers most beginners' needs.
 
-*Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.*
+*Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.*
 
 ## Do Beginners Actually Need a Bitcoin Bridge?
 

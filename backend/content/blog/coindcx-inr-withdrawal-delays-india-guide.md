@@ -1,11 +1,12 @@
 ---
 title: "CoinDCX INR Withdrawal Delays: What Indian Users Must Know"
 category: "Regulation"
-excerpt: "CoinDCX withdrawal stuck? INR payouts normally take up to 6 hours below ₹5 lakh. INR delay vs crypto-withdrawal (CW) access explained — what to check, and the fake-support trap to avoid."
+excerpt: "CoinDCX INR withdrawal delay kyun hota hai, kitna time lagta hai, aur crypto withdrawal (CW) access ka matlab — India beginners ke liye seedha jawab."
 read_time: 9
 author: Crypto Beginner Editorial Team
 cover_image: "/covers/regulation.jpg"
 created_at: "2026-11-20T03:52:00+00:00"
+updated_at: "2026-12-26"
 faqs:
   - question: "Why is my CoinDCX INR withdrawal taking 4 to 6 hours?"
     answer: "Because CoinDCX's banking partners are rolling out processing changes, and those changes have slowed the payout leg of INR withdrawals. CoinDCX said in a notice on X on 19 November 2026 that most withdrawals are completing within four to six hours, a few may take longer, and all are being processed within the company's stated timelines — under normal conditions, withdrawals below ₹5 lakh take up to 6 hours and larger ones up to 72 hours. Trading is unaffected, and the delay is about how fast rupees move to your bank, not about your crypto balance."
@@ -14,6 +15,9 @@ faqs:
   - question: "Can I still trade and deposit INR on CoinDCX while withdrawals are slow?"
     answer: "Yes, according to CoinDCX's own notice. Trading continues to work normally, and the company has reported no problem with deposits or with crypto withdrawals — only INR withdrawals are slower than usual. That matters for planning: money you deposit or trade now is usable on the platform, but moving rupees back to your bank will take longer than usual until the banking changes settle. CoinDCX has not given a date for when normal speeds return, so check its status page before assuming the delay has ended."
 ---
+
+> **Last checked: 26 December 2026.** Withdrawal status badalta rehta hai — paisa bhejne se pehle CoinDCX app ke andar ka status aur apne bank details dobara check karo. Neeche ke steps aur timelines usi din ke hisaab se hain.
+
 
 **Short answer:** If your CoinDCX INR withdrawal is taking 4–6 hours, you are most likely seeing a banking-partner processing slowdown, not a problem with your account or your funds. CoinDCX said on 19 November 2026 that most INR withdrawals were completing within four to six hours (a few longer, all within its stated timelines — normally up to 6 hours below ₹5 lakh and up to 72 hours above it), that trading works normally, and that user funds are safe. Do not submit a duplicate withdrawal, do not pay anyone to "fast-track" it, and do not trust "customer care" numbers from search results or social media — support inside the app or on the official website is the only safe route. The full explanation, plus a withdrawal and support-safety checklist, is below. *(Checklist added 20 December 2026; the incident details are as reported on 19–20 November 2026 — check CoinDCX's status page for the current position.)*
 
@@ -86,7 +90,7 @@ If you use CoinDCX, or any Indian exchange, and your INR withdrawal is running s
 
 **Do not submit duplicate withdrawal requests.** If your withdrawal is inside the stated timeline — up to six hours for amounts below ₹5 lakh, up to 72 hours for larger amounts — it is probably still being processed. Submitting the same request again can create two payouts, two deductions, and a reconciliation problem that takes longer to fix than the original delay. If the timeline has passed, contact CoinDCX support through the app or the official website, not through a phone number or link sent to you by a stranger.
 
-**Keep records.** Take screenshots of your balance, the withdrawal request, and any confirmation messages, with dates and times visible. If a withdrawal does eventually need to be chased, a dated record is far more useful than a memory. Keep the same records for tax purposes: every crypto transaction in India should be traceable, because gains are taxed at a flat 30% plus a 4% cess, with 1% TDS deducted on covered transfers, and losses cannot be set off against other income. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+**Keep records.** Take screenshots of your balance, the withdrawal request, and any confirmation messages, with dates and times visible. If a withdrawal does eventually need to be chased, a dated record is far more useful than a memory. Keep the same records for tax purposes: every crypto transaction in India should be traceable, because gains are taxed at a flat 30% plus a 4% cess, with 1% TDS deducted on covered transfers, and losses cannot be set off against other income. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 **Plan around the delay, don't fight it.** If you need rupees on a particular day, start the withdrawal earlier than usual while the slowdown lasts, and do not assume a withdrawal started in the morning will reach your bank by the afternoon. That is planning, not a prediction about how long the disruption will last — nobody outside the banks knows that yet, and CoinDCX has not given a date.
 

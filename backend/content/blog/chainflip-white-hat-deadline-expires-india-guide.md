@@ -12,7 +12,7 @@ faqs:
   - question: "How did the attacker get into Chainflip's vaults?"
     answer: "According to Chainflip's incident report, published on 23 November, the attacker registered a validator account with the minimum stake, which was enough for other validators to accept peer-to-peer connections from it. The attacker then exploited a memory-safety flaw in a third-party networking library used by the validator software, ran code on validator machines, and extracted the key shares stored there. On the Ethereum side, the vault executed a transfer carrying a valid signature but with a signing nonce outside the normal sequence — and a review of 299,677 signatures accepted since 2023 found exactly one anomalous case: the drain itself. Chainflip notes some steps of the account are not yet fully confirmed."
   - question: "I use cross-chain protocols — what should I do after an incident like this?"
-    answer: "First, check the protocol's official channels before moving any funds — never trust recovery links, refund forms or support messages that arrive by DM or in random groups, because scammers flood every major hack with fake recovery offers. Second, understand that money parked in a protocol's vaults or liquidity pools is not covered by any Indian deposit protection or exchange insurance; if the protocol loses it, recovery depends entirely on what the team can negotiate or pay from its own resources. Third, keep records of everything you deposit and withdraw, with dates and amounts, because any profit is taxed at a flat 30% in India with 1% TDS rules applying, and the tax rules were current as of September 2026."
+    answer: "First, check the protocol's official channels before moving any funds — never trust recovery links, refund forms or support messages that arrive by DM or in random groups, because scammers flood every major hack with fake recovery offers. Second, understand that money parked in a protocol's vaults or liquidity pools is not covered by any Indian deposit protection or exchange insurance; if the protocol loses it, recovery depends entirely on what the team can negotiate or pay from its own resources. Third, keep records of everything you deposit and withdraw, with dates and amounts, because any profit is taxed at a flat 30% in India with 1% TDS rules applying, and the tax rules were last checked in December 2026."
 ---
 
 ## Chainflip's White-Hat Deadline Has Passed — and Nothing Came Back
@@ -82,7 +82,7 @@ Most Indian readers will never have used Chainflip — it is a niche cross-chain
 
 **Keep records, whatever happens.** If you have ever used a cross-chain protocol, keep a record of what you deposited, what you withdrew, and when. Any profit is taxed at a flat 30% in India, with 1% TDS rules applying in many cases, and losses cannot be set off against gains. Exchange records will not show a protocol transaction — your own notes are the only record.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## How to Judge a Cross-Chain Protocol Before You Trust It
 

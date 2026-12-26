@@ -111,7 +111,7 @@ India has no ban on mining itself, but the practical picture for a home miner is
 
 The tax angle matters too. Crypto earned from mining is treated as income from virtual digital assets in India, taxed at a flat 30% plus applicable surcharge and cess, with 1% TDS applying to transfers in many cases. Mining rewards must be reported, and losses cannot be set off against other income. Keep records of every payout: the date, the coin, the quantity, and its value in rupees at the time you received it. This record is what you will need when filing your return.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 If someone in India promises you mining profits through a WhatsApp group, a Telegram channel, or a "cloud mining" website asking for an upfront payment, treat it as a scam until proven otherwise. Genuine pools earn from a small percentage of your mining, not from an entry fee. Report suspected fraud at cybercrime.gov.in or by calling the national helpline 1930.
 

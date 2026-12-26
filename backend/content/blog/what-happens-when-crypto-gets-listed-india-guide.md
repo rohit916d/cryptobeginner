@@ -12,7 +12,7 @@ faqs:
   - question: "How do I know if a listing announcement is real?"
     answer: "Check the exchange's own website or official social media account first, and cross-check with the project's official channels. Real listings appear on both sides at the same time. If the news only exists in a Telegram group, a WhatsApp forward, or a random influencer's post, treat it as unverified. Never trust a contract address shared in a chat — verify it on a block explorer from the project's official links."
   - question: "What tax applies when I sell a newly listed crypto in India?"
-    answer: "Profits from transferring a virtual digital asset are taxed at a flat 30% in India, plus applicable surcharge and cess, and a 1% TDS applies on the transfer in many cases. Losses cannot be set off against gains from other crypto transfers. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "Profits from transferring a virtual digital asset are taxed at a flat 30% in India, plus applicable surcharge and cess, and a 1% TDS applies on the transfer in many cases. Losses cannot be set off against gains from other crypto transfers. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
 ---
 
 # What Happens When a Crypto Gets Listed on an Exchange?
@@ -99,7 +99,7 @@ For beginners in India, a listing on a domestic, FIU-IND registered exchange is 
 
 **KYC is mandatory.** You will need a verified account — PAN, Aadhaar, and usually a selfie or video verification — before you can trade a newly listed token. If a platform offers you a listed token without KYC, that is a red flag, not a convenience.
 
-**INR pairs save steps, not taxes.** Buying with rupees through UPI is simpler than converting through USDT, but the tax treatment is identical. Profits from transferring a virtual digital asset are taxed at a flat 30%, plus applicable surcharge and cess, and 1% TDS applies on transfers in many cases. Losses cannot be set off against gains from other crypto transfers. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+**INR pairs save steps, not taxes.** Buying with rupees through UPI is simpler than converting through USDT, but the tax treatment is identical. Profits from transferring a virtual digital asset are taxed at a flat 30%, plus applicable surcharge and cess, and 1% TDS applies on transfers in many cases. Losses cannot be set off against gains from other crypto transfers. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 **Not every global listing reaches India.** A token listed on an international exchange may not be available to Indian users, either because the exchange does not serve India or because it has restricted certain tokens here. Do not assume that a listing you read about online is something you can access — check the exchange's India availability first.
 
@@ -145,7 +145,7 @@ Check the exchange's own website or official social media account first, and cro
 
 **What tax applies when I sell a newly listed crypto in India?**
 
-Profits from transferring a virtual digital asset are taxed at a flat 30% in India, plus applicable surcharge and cess, and a 1% TDS applies on the transfer in many cases. Losses cannot be set off against gains from other crypto transfers. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Profits from transferring a virtual digital asset are taxed at a flat 30% in India, plus applicable surcharge and cess, and a 1% TDS applies on the transfer in many cases. Losses cannot be set off against gains from other crypto transfers. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## The Bottom Line
 

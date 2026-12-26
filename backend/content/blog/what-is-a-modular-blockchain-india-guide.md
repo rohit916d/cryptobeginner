@@ -114,7 +114,7 @@ If a project, a YouTube video, or a Telegram group tells you a modular blockchai
 
 Buying, selling, or swapping crypto in India has tax consequences regardless of which blockchain design is underneath. Gains from transferring virtual digital assets are taxed at a flat 30% (plus applicable surcharge and cess), and a 1% TDS applies to many crypto transactions. Moving tokens between networks or layers can itself be a taxable transfer, so keep records of every move — the date, the networks involved, and the amounts.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## The Bottom Line
 

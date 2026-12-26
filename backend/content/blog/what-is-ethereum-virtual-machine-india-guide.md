@@ -87,7 +87,7 @@ The EVM is powerful, but it is worth knowing what it cannot do:
 - **It runs code exactly as written.** Smart contracts do what their code says, not what the developer intended. Bugs in famous contracts have cost users enormous sums, and "the code is the law" means there is no customer-service desk to reverse a mistake.
 - **It does not check identity.** Transactions come from wallet addresses, not names. If you send assets to the wrong address, the EVM will execute your instruction faithfully — and there is no undo button.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described on this site were current as of September 2026. If you transact on EVM-compatible networks, keep your own records of each transfer, because the compliance responsibility is the same regardless of which chain you use. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described on this site were last checked in December 2026. If you transact on EVM-compatible networks, keep your own records of each transfer, because the compliance responsibility is the same regardless of which chain you use. Verify the latest rules before filing.
 
 ## Conclusion: The Engine You Never See
 

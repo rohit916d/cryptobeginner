@@ -6,6 +6,7 @@ read_time: 9
 author: Crypto Beginner Editorial Team
 cover_image: "/covers/regulation.jpg"
 created_at: "2026-12-10T05:22:31+00:00"
+updated_at: "2026-12-24"
 faqs:
   - question: "Can a crypto tax calculator file my income tax return for me?"
     answer: "No. A calculator only works out the numbers — your gains, losses, and the tax on them. Filing still happens separately, usually through the Income Tax portal or with the help of a chartered accountant. The calculator's output, such as the figures for Schedule VDA, is something you enter into your return yourself. Treat the calculator as a preparation tool, not a filing service, and always check its figures against your own records before you submit anything."

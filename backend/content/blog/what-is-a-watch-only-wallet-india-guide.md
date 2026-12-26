@@ -107,7 +107,7 @@ The defence against all four is one sentence: **your recovery phrase never leave
 
 Watch-only wallets do not change your tax obligations, but they make meeting them easier. Every transfer you make — whether a sale on an exchange or a move between your own wallets — still falls under India's crypto tax framework. Keeping a watch-only history for each self-custody wallet gives you a clean, timestamped record of what moved where, which is exactly what you need when reconciling exchange statements, TDS certificates, and your own records at filing time.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 One caution: moving crypto between your own wallets is not the same as selling it, but beginners often confuse the two in their records. A watch-only view shows movements, not tax events — deciding what counts as a taxable transfer is a job for your records and, when in doubt, your tax professional.
 

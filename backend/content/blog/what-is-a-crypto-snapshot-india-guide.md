@@ -12,7 +12,7 @@ faqs:
   - question: "Can I see a snapshot after it happens?"
     answer: "Often, yes. Projects usually publish the snapshot's block height and sometimes a list of eligible addresses, and anyone can verify the data on a block explorer because the blockchain is public. If a project never publishes the block height or the eligibility list, treat its claims with caution — a genuine snapshot is verifiable by design."
   - question: "Are tokens received from a snapshot-based airdrop taxable in India?"
-    answer: "Yes. Tokens received free through an airdrop are taxed at a flat 30% (plus surcharge and cess) on their value at the time of receipt, and the 1% TDS may apply on later transfers. Keep a record of the receipt date, token name, quantity and value, and check the latest rules before filing. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "Yes. Tokens received free through an airdrop are taxed at a flat 30% (plus surcharge and cess) on their value at the time of receipt, and the 1% TDS may apply on later transfers. Keep a record of the receipt date, token name, quantity and value, and check the latest rules before filing. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
 ---
 
 If you have ever read a crypto announcement that said "snapshot on 15 November" and wondered what that meant, you are not alone. A crypto snapshot is one of the most common — and most misunderstood — ideas in the world of airdrops. It sounds technical, but the idea is simple: a snapshot is a photograph of a blockchain at one exact moment, and that photograph decides who gets rewarded.
@@ -128,7 +128,7 @@ Tokens received free through an airdrop are taxed at a flat 30% (plus applicable
 
 Practical steps: keep a simple record of every airdropped token — the date it arrived, the token name, the quantity, and its value in rupees on that day. If you later sell the tokens, keep the sale records too, including any TDS deducted. A short note in a spreadsheet today can save hours of confusion at filing time.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Conclusion
 

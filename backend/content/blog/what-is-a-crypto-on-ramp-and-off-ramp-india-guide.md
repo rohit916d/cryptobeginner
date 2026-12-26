@@ -119,7 +119,7 @@ Use this checklist every time you try a new on-ramp or off-ramp:
 
 Every time crypto changes hands in India, tax rules apply. Gains from selling crypto are taxed at a flat 30%, and 1% TDS is deducted on many crypto transfers. Losses cannot be set off against gains, and they cannot be carried forward to later years.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 Keep a simple record of every on-ramp and off-ramp movement: the date, the amount in INR, the crypto and quantity, the fees paid, and the TDS deducted. A basic spreadsheet is enough, and it will save you hours when it is time to file your return.
 

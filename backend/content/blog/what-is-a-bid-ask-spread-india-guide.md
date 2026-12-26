@@ -114,7 +114,7 @@ You cannot remove the spread — it is part of how markets work. But you can avo
 4. **Avoid trading in storms.** During extreme volatility, breaking news, or the first hours of a new listing, spreads widen sharply. Waiting for calmer conditions usually costs nothing and saves on spread.
 5. **Compare before you commit.** Spreads differ between exchanges. A quick look at the order book on two FIU-IND registered Indian exchanges can reveal a meaningful difference on the same coin — though always weigh the spread against fees, withdrawal costs, and the exchange's trustworthiness, not the spread alone.
 
-One more habit matters: keep records. Every trade's buy price, sell price, fee, and date feed into your tax reporting. In India, gains from selling crypto are taxed at a flat 30%, with 1% TDS usually applying on sales through Indian exchanges. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. Good records turn tax season from a scramble into a routine.
+One more habit matters: keep records. Every trade's buy price, sell price, fee, and date feed into your tax reporting. In India, gains from selling crypto are taxed at a flat 30%, with 1% TDS usually applying on sales through Indian exchanges. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. Good records turn tax season from a scramble into a routine.
 
 ## The Bottom Line
 

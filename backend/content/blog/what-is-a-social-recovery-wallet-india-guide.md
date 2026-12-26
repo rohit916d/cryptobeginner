@@ -87,7 +87,7 @@ Social recovery removes one single point of failure and adds several smaller one
 
 For Indian users, the usual considerations still apply: buying on an Indian exchange in INR through UPI, completing KYC, and keeping purchase and sale records. Moving crypto from an exchange to your own wallet is a transfer, not a sale, but keep the record — it matters at filing time.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 There is also a family angle: many Indian users want a setup a spouse or parent could use if something happened to them. Social recovery can help, but it is not a legal inheritance plan — guardians are not nominees, and recovery does not settle ownership. Pair any setup with proper documentation and professional advice.
 

@@ -12,7 +12,7 @@ faqs:
   - question: "Can a limit order remain unfilled on an Indian exchange?"
     answer: "Yes. If the market price never reaches your limit price before the order expires or you cancel it, the order stays open and no trade happens. Check your open orders regularly, because a forgotten limit order can fill later at a moment you are no longer watching."
   - question: "Do market and limit orders have different tax treatment in India?"
-    answer: "No. The order type does not change the tax rule — tax is based on the completed sale or exchange of crypto. Profits on transfers of virtual digital assets are taxed at 30% and 1% TDS applies on sale consideration, whichever order type you used. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "No. The order type does not change the tax rule — tax is based on the completed sale or exchange of crypto. Profits on transfers of virtual digital assets are taxed at 30% and 1% TDS applies on sale consideration, whichever order type you used. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
 ---
 
 # Market Order vs Limit Order: Crypto Orders Explained
@@ -71,7 +71,7 @@ Neither row in this table is "better" in general. They solve different problems.
 
 Indian exchanges charge a trading fee on completed trades, and many fee schedules distinguish between makers and takers. A maker adds a waiting order to the book — which a resting limit order usually does. A taker removes a waiting order by trading against it immediately — which a market order usually does. On some exchanges the maker fee is slightly lower than the taker fee; on others it is the same. Check the fee page of the platform you use, because the labels matter more than the order button's name.
 
-Two India-specific costs sit on top of the trading fee. First, INR pairs can be thinner than global dollar pairs, especially for smaller coins, so slippage on a market order in a BTC/INR or similar pair can be larger than the headline fee. Second, tax applies to completed sales regardless of order type. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. In practice that means 1% TDS is deducted on sale consideration and profits are taxed at 30%, whether the sale happened through a market order or a limit order that filled while you were asleep — one more reason to review open orders before leaving them unattended.
+Two India-specific costs sit on top of the trading fee. First, INR pairs can be thinner than global dollar pairs, especially for smaller coins, so slippage on a market order in a BTC/INR or similar pair can be larger than the headline fee. Second, tax applies to completed sales regardless of order type. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. In practice that means 1% TDS is deducted on sale consideration and profits are taxed at 30%, whether the sale happened through a market order or a limit order that filled while you were asleep — one more reason to review open orders before leaving them unattended.
 
 ## When Each Order Type Is Commonly Used
 
@@ -111,7 +111,7 @@ Yes. If the market price never reaches your limit price before the order expires
 
 ### Do market and limit orders have different tax treatment in India?
 
-No. The order type does not change the tax rule — tax is based on the completed sale or exchange of crypto. Profits on transfers of virtual digital assets are taxed at 30% and 1% TDS applies on sale consideration, whichever order type you used. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+No. The order type does not change the tax rule — tax is based on the completed sale or exchange of crypto. Profits on transfers of virtual digital assets are taxed at 30% and 1% TDS applies on sale consideration, whichever order type you used. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Conclusion
 

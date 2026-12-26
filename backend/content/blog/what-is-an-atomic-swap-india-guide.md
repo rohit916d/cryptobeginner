@@ -10,7 +10,7 @@ faqs:
   - question: "What is an atomic swap in simple terms?"
     answer: "An atomic swap is a direct trade of crypto between two people on different blockchains, with no exchange in the middle. The trade is 'atomic' because it either completes fully for both sides or it does not happen at all — there is no halfway state where one person is paid and the other is not. It works through a smart-contract trick called a hash time-locked contract, which holds both sides' coins until the swap is ready, then releases them together."
   - question: "Can Indians use atomic swaps?"
-    answer: "Atomic swaps are a technical method, not a licensed platform, so there is no India-specific atomic swap service to register with. In practice, they are still experimental and difficult for beginners to use, so most Indian users trade through FIU-IND-registered exchanges with UPI and INR pairs instead. If you ever do a swap, keep records of both sides of the trade, because any profit is taxed at a flat 30% with 1% TDS rules applying, and the tax rules were current as of September 2026."
+    answer: "Atomic swaps are a technical method, not a licensed platform, so there is no India-specific atomic swap service to register with. In practice, they are still experimental and difficult for beginners to use, so most Indian users trade through FIU-IND-registered exchanges with UPI and INR pairs instead. If you ever do a swap, keep records of both sides of the trade, because any profit is taxed at a flat 30% with 1% TDS rules applying, and the tax rules were last checked in December 2026."
   - question: "Is an atomic swap safer than using an exchange?"
     answer: "It removes one risk — the exchange holding your coins and possibly getting hacked or freezing withdrawals — but it adds others. A failed swap can lock your coins until a time limit expires, you need to run or connect to compatible wallet software, and there is no customer support if you make a mistake. For most beginners, a registered exchange is simpler and easier to recover from, while atomic swaps suit advanced users who value not trusting a middleman."
 ---
@@ -119,7 +119,7 @@ There is no India-specific atomic swap platform, and no Indian law that specific
 
 What does apply in India is the tax treatment. A swap is still a transfer of a virtual digital asset, so any profit is taxed at a flat 30%, with 1% TDS rules applying in many cases, and losses cannot be set off against gains. Both sides of the swap need to be recorded — what you gave, what you received, and the dates — because your exchange records will not show the trade.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 For most Indian users, the sensible route remains: buy through an FIU-IND-registered exchange with UPI, keep good records, and treat atomic swaps as an advanced technique to study, not a first step.
 

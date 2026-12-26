@@ -86,7 +86,7 @@ This is the part most people get wrong, so read it carefully. In India, donating
 
 **Keep records either way.** Note the date, the coin, the quantity, the value in rupees on the day of the donation, the charity's name and wallet address, and the transaction ID. If the tax department ever asks, these records are your answer.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## How to Donate Crypto Safely
 

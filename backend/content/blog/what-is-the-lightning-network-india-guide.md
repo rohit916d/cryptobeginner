@@ -96,7 +96,7 @@ First, buying bitcoin on an Indian exchange means completing KYC and paying thro
 
 Second, tax still applies. Gains from transferring virtual digital assets are taxed at a flat 30% in India, plus a 1% TDS on transfers above the threshold, and losses cannot be set off against gains. Moving bitcoin between your own wallets is generally not a sale, but selling it or spending it can be a taxable event — and Lightning payments are still bitcoin payments.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 Third, crypto is not legal tender in India, so Lightning is best understood as a way to move bitcoin cheaply and quickly — for learning, for sending value to friends and family who also use Bitcoin, or for receiving small payments — rather than as a replacement for UPI at a shop. Keep records of every Lightning transaction, including the date, amount in INR, and purpose, so your tax filing stays simple.
 

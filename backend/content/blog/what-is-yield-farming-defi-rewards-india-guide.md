@@ -12,7 +12,7 @@ faqs:
   - question: "Where do yield farming rewards actually come from?"
     answer: "Rewards usually come from three sources: trading fees paid by users of a pool, interest paid by borrowers, or new tokens issued by a protocol to attract deposits. If a reward cannot be explained by fees or interest, it is often paid from token issuance, which can lose value quickly if many people sell it."
   - question: "How is yield farming taxed in India?"
-    answer: "Indian users should record the date, amount, and INR value of every deposit, reward, and withdrawal, because transfers of virtual digital assets can have tax consequences. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing, and consider professional tax advice for DeFi activity."
+    answer: "Indian users should record the date, amount, and INR value of every deposit, reward, and withdrawal, because transfers of virtual digital assets can have tax consequences. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing, and consider professional tax advice for DeFi activity."
 ---
 
 # What Is Yield Farming? DeFi Rewards and Risks Explained
@@ -84,7 +84,7 @@ A useful habit is to ask three questions about any displayed rate. First, in whi
 
 Most Indian beginners first buy crypto in INR on an exchange such as CoinDCX, WazirX, or ZebPay, paying by UPI or bank transfer. Yield farming itself does not happen there. It happens in self-custody wallets connected to DeFi protocols, which means you must withdraw crypto to your own wallet, choose the correct network, and manage your own security. There is no customer support desk that can reverse a wrong-network transfer or a malicious approval.
 
-Records matter from the very first step. Save the exchange receipt for your INR purchase, the withdrawal details, each deposit and withdrawal from a pool, and the INR value of rewards when you receive and when you later transfer them. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. In practice, gains on transfers of virtual digital assets are taxed at a flat 30% in India and 1% TDS applies on consideration for transfers in many situations, while the treatment of DeFi rewards can be fact-specific. Because losses generally cannot be set off in the usual way, a farming result that looks positive on a protocol dashboard can look very different after tax. Keep clean records and take professional advice for your own situation rather than relying on social media summaries.
+Records matter from the very first step. Save the exchange receipt for your INR purchase, the withdrawal details, each deposit and withdrawal from a pool, and the INR value of rewards when you receive and when you later transfer them. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. In practice, gains on transfers of virtual digital assets are taxed at a flat 30% in India and 1% TDS applies on consideration for transfers in many situations, while the treatment of DeFi rewards can be fact-specific. Because losses generally cannot be set off in the usual way, a farming result that looks positive on a protocol dashboard can look very different after tax. Keep clean records and take professional advice for your own situation rather than relying on social media summaries.
 
 Also check platform status carefully. Offshore and decentralised services may not be registered in the same way as Indian exchanges, and rules around access can change. Understanding the mechanism first, with the official documentation open, is safer than copying a wallet address or a strategy from a video comment.
 
@@ -104,7 +104,7 @@ Rewards usually come from three sources: trading fees paid by users of a pool, i
 
 ### How is yield farming taxed in India?
 
-Indian users should record the date, amount, and INR value of every deposit, reward, and withdrawal, because transfers of virtual digital assets can have tax consequences. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing, and consider professional tax advice for DeFi activity.
+Indian users should record the date, amount, and INR value of every deposit, reward, and withdrawal, because transfers of virtual digital assets can have tax consequences. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing, and consider professional tax advice for DeFi activity.
 
 ## Conclusion
 

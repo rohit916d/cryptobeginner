@@ -12,7 +12,7 @@ faqs:
   - question: "Can I lose money using a yield aggregator?"
     answer: "Yes. The value of your deposit can fall if the tokens involved drop in price, if the underlying farm is exploited, or if a smart-contract bug drains the vault. Aggregators automate compounding, but they cannot remove market risk or smart-contract risk. Some platforms show very high APYs that come from newly issued tokens, and those rewards can lose most of their value quickly. Never deposit money you cannot afford to lose."
   - question: "How are yield aggregator earnings taxed in India?"
-    answer: "Gains from crypto, including rewards earned through DeFi platforms, generally fall under India's 30% tax on virtual digital assets, and a 1% TDS may apply on transfers above the threshold. Keep a record of every deposit, reward and withdrawal, because the tax is calculated per transaction. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "Gains from crypto, including rewards earned through DeFi platforms, generally fall under India's 30% tax on virtual digital assets, and a 1% TDS may apply on transfers above the threshold. Keep a record of every deposit, reward and withdrawal, because the tax is calculated per transaction. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
 ---
 
 A yield aggregator is a DeFi tool that takes the rewards you earn from yield farming and reinvests them for you, automatically and repeatedly. Instead of claiming small rewards yourself, paying gas fees each time and depositing them back by hand, you put your funds into a "vault" and the aggregator does the repetitive work. The idea is simple: your rewards buy more of the same asset, which then earns more rewards, and the cycle repeats — compounding without you having to watch the screen all day.
@@ -91,7 +91,7 @@ For Indian users, the practical picture has a few extra layers. Most yield aggre
 
 Tax is the part beginners most often forget. Rewards earned through a vault, and any gains when you withdraw, generally fall under India's 30% tax on virtual digital assets, and a 1% TDS may apply on transfers above the threshold. Because a vault compounds many small rewards automatically, the number of taxable events can grow quickly — and each one should be recorded with its date and value in rupees. Keep a simple spreadsheet: deposit date and amount, vault name, each withdrawal, and the rupee value at the time. Our guide on keeping crypto tax records has a field-by-field template you can copy.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 Also beware of India-targeted scams that use the aggregator name. Fake Telegram groups promise "guaranteed daily returns" from a vault, fake websites copy a real aggregator's design and ask you to connect your wallet, and fake support accounts ask for your seed phrase to "fix" a stuck deposit. A real aggregator never asks for your seed phrase, never guarantees returns, and never runs its support through random Telegram messages. If a link arrives in a message, type the site's address yourself instead of clicking it.
 
@@ -120,7 +120,7 @@ Yes. The value of your deposit can fall if the tokens involved drop in price, if
 
 **How are yield aggregator earnings taxed in India?**
 
-Gains from crypto, including rewards earned through DeFi platforms, generally fall under India's 30% tax on virtual digital assets, and a 1% TDS may apply on transfers above the threshold. Keep a record of every deposit, reward and withdrawal, because the tax is calculated per transaction. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Gains from crypto, including rewards earned through DeFi platforms, generally fall under India's 30% tax on virtual digital assets, and a 1% TDS may apply on transfers above the threshold. Keep a record of every deposit, reward and withdrawal, because the tax is calculated per transaction. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## The Bottom Line
 

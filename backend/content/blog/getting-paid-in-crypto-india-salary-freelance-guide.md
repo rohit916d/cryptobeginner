@@ -87,7 +87,7 @@ Watch for costs that quietly shrink your pay: network fees, trading fees, the ga
 
 ## Tax Basics You Must Not Ignore
 
-Tax is where crypto pay gets genuinely complicated, so treat this section as a starting map, not a final answer. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax is where crypto pay gets genuinely complicated, so treat this section as a starting map, not a final answer. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 The key idea is that there can be two separate tax questions. First, the payment itself: salary or freelance income is normally taxable as income, and receiving it in crypto does not automatically make it tax-free. Second, the later sale or swap: when you transfer a virtual digital asset, the gain is taxed at a flat 30% under Indian rules, losses cannot be set off against other income or carried forward, and 1% TDS rules may apply. So you need two values for every payment: the INR value when you received it, and the INR value when you sold or swapped it.
 

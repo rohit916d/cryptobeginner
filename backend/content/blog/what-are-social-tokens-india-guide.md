@@ -107,7 +107,7 @@ Social tokens carry all the usual crypto risks, plus a few of their own:
 
 India has no dedicated law for social tokens, but the general crypto rules still apply:
 
-- **Tax:** Social tokens are virtual digital assets (VDAs). Gains are taxed at a flat 30%, losses cannot be set off against gains, and a 1% TDS applies to many transfers. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+- **Tax:** Social tokens are virtual digital assets (VDAs). Gains are taxed at a flat 30%, losses cannot be set off against gains, and a 1% TDS applies to many transfers. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 - **Exchanges:** Most social tokens are not listed on Indian exchanges such as CoinDCX, WazirX, or ZebPay. They are usually bought on decentralised exchanges, which means you need a self-custody wallet and must be careful about the correct network and contract address.
 - **Regulation:** Social tokens are unregulated in India. That means no licensing, no investor protection, and no guaranteed recourse if something goes wrong. Be extra cautious about tokens promoted by Indian influencers — paid promotions are common, and the promoter may not disclose that they were paid.
 - **Scams:** Fake creator tokens, impersonator Telegram groups, and "guaranteed 10x" promises are common in India. If someone promises a return, that is a red flag, not a selling point.

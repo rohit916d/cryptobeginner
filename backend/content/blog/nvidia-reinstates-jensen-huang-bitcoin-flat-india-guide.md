@@ -12,7 +12,7 @@ faqs:
   - question: "Why didn't Bitcoin follow the Nasdaq higher after the Nvidia news?"
     answer: "Bitcoin and US tech stocks often move together, but they do not always do so — and on 23 November they split. While the Nasdaq surged 6.51%, Bitcoin stayed near $61,000, roughly flat on the day. The reason is that the two markets were reacting to different things: Nvidia's jump was driven by a company-specific leadership reversal, while Bitcoin was still weighed down by its own pressures — expectations of further US interest-rate rises, heavy spot Bitcoin ETF outflows in November, and extreme-fear sentiment after a month in which it fell about 24%. A single stock's good news does not automatically fix those separate pressures."
   - question: "I am an Indian crypto investor — does Nvidia's CEO change affect my holdings?"
-    answer: "There is no direct link between who runs Nvidia and the price of any cryptocurrency you hold in India, and nothing about the reinstatement changes Indian crypto rules: profits on virtual digital assets are still taxed at a flat 30% in India, with 1% TDS rules applying in many cases, and those rules were current as of September 2026. What the episode does show is how quickly sentiment can swing in the AI trade that has driven crypto lower for weeks — and how Bitcoin can ignore even a very strong day for US stocks when its own macro pressures, like the coming US inflation data on 25 November, are still unresolved. Keep records of every trade, because your own notes are the only complete record for tax filing."
+    answer: "There is no direct link between who runs Nvidia and the price of any cryptocurrency you hold in India, and nothing about the reinstatement changes Indian crypto rules: profits on virtual digital assets are still taxed at a flat 30% in India, with 1% TDS rules applying in many cases, and those rules were last checked in December 2026. What the episode does show is how quickly sentiment can swing in the AI trade that has driven crypto lower for weeks — and how Bitcoin can ignore even a very strong day for US stocks when its own macro pressures, like the coming US inflation data on 25 November, are still unresolved. Keep records of every trade, because your own notes are the only complete record for tax filing."
 ---
 
 ## Nvidia Brought Jensen Huang Back — and Bitcoin Barely Blinked
@@ -97,7 +97,7 @@ Most Indian readers will never own Nvidia shares, and the reinstatement changes 
 
 **The tax rules have not changed.** Any profit on virtual digital assets in India is taxed at a flat 30%, with 1% TDS rules applying in many cases, and losses cannot be set off against gains. A good day for Nvidia shares does not change that, and neither does a flat day for Bitcoin. Keep a record of every trade, with dates and amounts, because your own notes are the only complete record for filing.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## The Bottom Line
 

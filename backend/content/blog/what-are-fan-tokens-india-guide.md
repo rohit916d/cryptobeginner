@@ -126,7 +126,7 @@ Here is what the Indian context means in practice:
 - **Tax:** Fan tokens are virtual digital assets under Indian tax law. Gains are taxed at a flat 30%, plus applicable surcharge and cess, and a 1% TDS applies on transfers above the threshold. You cannot set off losses against other income, and you cannot carry losses forward. Keep a record of every buy, sell and transfer — you will need it when filing your ITR, where crypto income goes in Schedule VDA.
 - **Regulation:** There is no dedicated law for fan tokens in India, and no regulator has approved or endorsed them. That means there is no investor protection if a platform fails or a token collapses.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## A 5-Minute Checklist Before Buying Any Fan Token
 

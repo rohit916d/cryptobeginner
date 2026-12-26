@@ -147,7 +147,7 @@ So, are crypto faucets legit? A few are — the long-running, ad-supported ones 
 
 The rule to carry forward: **the smaller and more boring the promise, the more likely it is real.** Any faucet promising meaningful money for trivial effort is not generous — it is hunting for something of yours that is worth far more than the "free" coins.
 
-> **Tax note:** in India, even free crypto tokens can have tax implications — crypto tax rules can change, and the 30% rate and 1% TDS described on this site were current as of September 2026. Verify the latest rules with a tax professional before filing.
+> **Tax note:** in India, even free crypto tokens can have tax implications — crypto tax rules can change, and the 30% rate and 1% TDS described on this site were last checked in December 2026. Verify the latest rules with a tax professional before filing.
 
 ## Frequently Asked Questions
 

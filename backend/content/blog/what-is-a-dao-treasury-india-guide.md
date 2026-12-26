@@ -12,7 +12,7 @@ faqs:
   - question: "Can a DAO treasury lose money?"
     answer: "Yes. Treasury funds can fall in value when the tokens they hold drop in price, can be stolen through smart contract bugs or compromised signer keys, and can be drained by a malicious governance proposal that voters approve without reading it. That is why treasuries are usually spread across stablecoins and other assets instead of holding a single token."
   - question: "Does India's crypto tax apply to DAO treasury payouts?"
-    answer: "If you receive a payment from a DAO, such as a grant, bounty or salary, it counts as income from virtual digital assets for you personally, and the 30% tax on gains and 1% TDS rules can apply to later sales. A DAO treasury itself has no special Indian tax status. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "If you receive a payment from a DAO, such as a grant, bounty or salary, it counts as income from virtual digital assets for you personally, and the 30% tax on gains and 1% TDS rules can apply to later sales. A DAO treasury itself has no special Indian tax status. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
 ---
 
 # What Is a DAO Treasury? How Crypto Projects Manage Funds
@@ -106,7 +106,7 @@ For readers in India, DAO treasuries are mostly something to understand and eval
 
 First, participating in a DAO — voting, receiving a grant or getting paid for work — is still a personal activity for tax purposes. If you receive tokens or crypto from a DAO treasury as payment, that income is treated like any other crypto income you receive, and the 30% tax on gains and 1% TDS rules can apply when you later sell or convert it. Keep records of every payment you receive: the date, the amount, the token, and what it was for. Good records make Schedule VDA filing far easier.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 Second, money sent to a DAO treasury is not protected the way money in an Indian bank account is. There is no DICGC insurance, no ombudsman and no guaranteed recovery if the treasury is hacked or the project disappears. Never send crypto to a project treasury expecting a return — legitimate DAOs do not ask random users to fund their treasury.
 

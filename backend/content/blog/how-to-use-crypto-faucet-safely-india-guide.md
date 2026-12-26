@@ -12,7 +12,7 @@ faqs:
   - question: "Do I need KYC to use a crypto faucet in India?"
     answer: "Most simple faucet claims do not need full KYC, and you should be cautious about any faucet demanding Aadhaar, PAN, or a selfie for tiny free amounts. KYC belongs on regulated Indian exchanges where you deposit rupees, not on an unknown free-coins website."
   - question: "Is faucet income taxable in India?"
-    answer: "Crypto received from a faucet is still a virtual digital asset, and its tax treatment can depend on how and when you later sell or transfer it. Keep a simple record of each claim and withdrawal. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "Crypto received from a faucet is still a virtual digital asset, and its tax treatment can depend on how and when you later sell or transfer it. Keep a simple record of each claim and withdrawal. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
 ---
 
 # How to Use a Crypto Faucet Safely: Step-by-Step Guide
@@ -93,7 +93,7 @@ For Indian users, keep the route simple: practise receiving into your own practi
 
 Small amounts still deserve a small record. Note the faucet name, date, coin, amount claimed and withdrawn, wallet used, and transaction ID, and save it alongside your CoinDCX, WazirX, or ZebPay statements if you use an Indian exchange.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. In general, profits on the transfer of a virtual digital asset are taxed under India's VDA rules, and TDS can apply on transfers. A faucet receipt itself is not a trading profit, but what you later do with the coins may matter — a chartered accountant can advise on your facts.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. In general, profits on the transfer of a virtual digital asset are taxed under India's VDA rules, and TDS can apply on transfers. A faucet receipt itself is not a trading profit, but what you later do with the coins may matter — a chartered accountant can advise on your facts.
 
 ## When to Stop Immediately
 

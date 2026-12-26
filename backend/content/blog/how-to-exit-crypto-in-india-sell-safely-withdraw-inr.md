@@ -10,7 +10,7 @@ faqs:
   - question: "How long does it take to withdraw INR from a crypto exchange to my bank account?"
     answer: "Most Indian exchanges process INR withdrawals within a few minutes to a few hours via UPI or IMPS once the sale is complete. NEFT transfers can take a few hours to one working day. Delays usually happen when your bank account name does not match your exchange KYC name, or during a bank holiday. If a withdrawal is pending for more than 24 hours, contact the exchange support with your transaction reference number."
   - question: "Do I pay tax when I sell crypto and withdraw INR in India?"
-    answer: "Yes. Gains from selling crypto are taxed at a flat 30% (plus applicable surcharge and cess), and no deduction is allowed except the cost of acquisition. The exchange also deducts 1% TDS on the sale value above the threshold. You must report the sale in Schedule VDA of your ITR even if you made a loss, because crypto losses cannot be set off against other income or carried forward. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "Yes. Gains from selling crypto are taxed at a flat 30% (plus applicable surcharge and cess), and no deduction is allowed except the cost of acquisition. The exchange also deducts 1% TDS on the sale value above the threshold. You must report the sale in Schedule VDA of your ITR even if you made a loss, because crypto losses cannot be set off against other income or carried forward. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
   - question: "Can I sell crypto directly to someone for cash instead of using an exchange?"
     answer: "You can, but it is one of the riskiest ways to exit. Cash deals have no receipt, no escrow and no dispute process, so fake-payment and robbery scams are common. A safer route is to sell on a FIU-IND registered Indian exchange and withdraw INR to your own bank account, which leaves a clean paper trail for your tax records. If you ever use peer-to-peer trading, use the exchange's own escrow system and never release crypto before the payment is confirmed in your bank account."
 ---
@@ -60,7 +60,7 @@ First, any gain from selling crypto is taxed at a flat 30% (plus applicable surc
 
 Second, the exchange deducts 1% TDS (tax deducted at source) on the sale value when it crosses the threshold. This TDS is not an extra tax — it is advance tax that appears in your Form 26AS and AIS, and you can claim credit for it when filing your return. But it does reduce the cash you receive, so do not be surprised when the amount credited to your bank is slightly less than the sale value.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 Keep records of every exit: the date, the coin, the quantity sold, the sale value in rupees, the fees paid, and the TDS deducted. Your exchange usually provides a downloadable transaction statement and a TDS certificate — download both and store them safely. Good records make filing your return far easier and protect you if the tax department ever asks questions.
 

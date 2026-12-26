@@ -75,7 +75,7 @@ Beginners spread themselves too thin — watching 30 coins, chasing every trend.
 - **Trade only what you understand.** If you cannot explain what a coin does in two sentences, do not trade it.
 - **Avoid leverage until much later.** Futures and margin trading multiply losses as fast as gains. Spot trading on an Indian exchange is enough while you learn.
 
-Tax note: crypto profits in India are taxed at 30% plus applicable surcharge, with 1% TDS on transfers. Tax rules can change — the figures described here were current as of September 2026. Verify the latest rules before filing. Your plan should include tracking every trade (dates, amounts, fees) so taxes do not become a nightmare later.
+Tax note: crypto profits in India are taxed at 30% plus applicable surcharge, with 1% TDS on transfers. Tax rules can change — the figures described here were last checked in December 2026. Verify the latest rules before filing. Your plan should include tracking every trade (dates, amounts, fees) so taxes do not become a nightmare later.
 
 ## Step 4: Write Your Entry Rules
 

@@ -129,7 +129,7 @@ On small or thinly traded pairs, there may not be enough buyers near your prices
 
 Every filled OCO leg is a trade, so the exchange's trading fee applies, and the sale is a taxable event. In India, gains from selling crypto are taxed at a flat 30%, and a 1% TDS is deducted on many crypto transactions. An OCO that sells your coins does not change any of that — so keep the order confirmation and the sale record for your tax filing.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ### 5. Not every exchange offers OCO
 

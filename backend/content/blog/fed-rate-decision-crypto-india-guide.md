@@ -1,7 +1,7 @@
 ---
 title: "Why the Fed Rate Decision Moves Crypto Prices in India"
 category: "Trading"
-excerpt: "The US Federal Reserve decides interest rates today, 28 October 2026, and crypto is watching closely. Learn what the FOMC is, why its words move Bitcoin, and what Indian beginners should watch."
+excerpt: "The US Federal Reserve decides interest rates today, 28 October 2026, and crypto is watching closely. Learn what the FOMC is, why its words move Bitcoin…"
 read_time: 10
 author: Crypto Beginner Editorial Team
 cover_image: "/covers/regulation.jpg"
@@ -83,7 +83,7 @@ For Indian readers, three practical points matter more than the Washington timet
 
 First, timing. The decision lands at 11:30 p.m. IST and the press conference at midnight. If you check prices first thing in the morning, you are seeing the overnight reaction, not a live event. Avoid making a rushed decision on a half-read headline before you have seen the full statement and the press conference summary.
 
-Second, tax does not change on Fed day. India taxes crypto gains at a flat 30%, with 1% TDS on many transactions, under rules that are separate from anything the Fed does. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. If you do trade around a volatile event, keep clean records of every transaction in INR, because your tax calculation will depend on them later, not on the dollar price you saw on a chart.
+Second, tax does not change on Fed day. India taxes crypto gains at a flat 30%, with 1% TDS on many transactions, under rules that are separate from anything the Fed does. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. If you do trade around a volatile event, keep clean records of every transaction in INR, because your tax calculation will depend on them later, not on the dollar price you saw on a chart.
 
 Third, use only verified, FIU-registered Indian platforms and beware of Fed-day scams. Volatile news days are prime time for impersonators: fake "Fed announcement" trading groups, fake exchange support accounts promising to "protect" your funds, and social-media posts claiming the Fed Chair said something he did not. The Fed does not message individual investors, does not offer crypto schemes, and does not ask you to move coins anywhere. If a message claims otherwise, it is a scam.
 

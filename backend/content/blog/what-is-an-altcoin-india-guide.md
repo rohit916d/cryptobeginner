@@ -101,7 +101,7 @@ Altcoins carry every risk Bitcoin carries, plus several of their own. Understand
 
 **Regulatory uncertainty.** India taxes crypto gains at a flat 30% with 1% TDS on transfers, and exchanges must register with FIU-IND. There is still no dedicated crypto law, and rules can change. A coin that is easy to buy today could face restrictions tomorrow.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## A 5-Minute Altcoin Check for Beginners
 

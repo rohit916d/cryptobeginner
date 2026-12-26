@@ -57,7 +57,7 @@ Also keep in mind that your bank itself may have its own view. Some Indian banks
 
 India taxes gains from virtual digital assets (VDAs), which include cryptocurrencies, at a flat rate of 30%, plus applicable surcharge and cess. A 1% tax deducted at source (TDS) applies to transfers of VDAs above the threshold. Losses from crypto cannot be set off against other income or against other crypto gains, and they cannot be carried forward to future years.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 For NRIs, three extra complications apply:
 

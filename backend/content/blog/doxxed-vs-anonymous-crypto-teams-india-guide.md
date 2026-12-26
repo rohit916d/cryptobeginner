@@ -99,7 +99,7 @@ But the team behind the token you are buying may be anywhere in the world, and m
 
 Before using any exchange, check that it is registered with FIU-IND (India's Financial Intelligence Unit), which is the basic compliance check for crypto platforms operating in India. And remember that if you are cheated by a project — doxxed or anonymous — you can report it on the National Cybercrime Reporting Portal at cybercrime.gov.in or by calling the 1930 helpline.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. In India, gains from selling crypto are taxed at a flat 30%, with 1% TDS deducted on transfers above the threshold, and losses cannot be set off against other income. Keep records of every transaction, including the date, amount, and platform, so your tax filing is straightforward.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. In India, gains from selling crypto are taxed at a flat 30%, with 1% TDS deducted on transfers above the threshold, and losses cannot be set off against other income. Keep records of every transaction, including the date, amount, and platform, so your tax filing is straightforward.
 
 ## How to Weigh the Team in Your Decision
 

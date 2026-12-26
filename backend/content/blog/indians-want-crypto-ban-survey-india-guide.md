@@ -98,7 +98,7 @@ The current Indian rules, in brief:
 - **Exchanges must register with FIU-IND** (the Financial Intelligence Unit) and follow anti-money-laundering rules, including KYC.
 - **Crypto is not legal tender.** It cannot be used to settle debts in the way rupees can, and the Supreme Court's 2020 decision that struck down the RBI's 2018 banking ban did not make crypto a currency — it restored banking access to crypto businesses.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 If the government ever did move towards a ban, it would need Parliament to pass a law. A bill to prohibit private cryptocurrencies was listed for introduction in 2021 and never passed. Since then, the government's approach has been taxation and regulation through FIU-IND, not prohibition — and the 59% figure, while politically significant, does not by itself change that approach. What it does change is the politics: a government considering liberalisation now knows that a majority of surveyed citizens would prefer the opposite, and a government considering tougher rules knows it has public support for them.
 

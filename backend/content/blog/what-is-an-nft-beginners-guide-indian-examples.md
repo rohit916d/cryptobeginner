@@ -109,7 +109,7 @@ In India, NFTs fall under the same virtual digital asset (VDA) tax rules as cryp
 
 Keep records of every purchase, sale, and swap — the purchase price in INR, the sale price, and dates. At tax time, your future self will thank you.
 
-*Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.*
+*Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.*
 
 ## Should You Buy an NFT? An Honest Framework
 

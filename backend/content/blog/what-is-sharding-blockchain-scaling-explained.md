@@ -92,7 +92,7 @@ What you *should* watch for:
 
 - **Scam alerts:** every big blockchain upgrade spawns fake "shard claim" websites, airdrop scams, and fake apps. You never need to enter a seed phrase or send funds to "activate" sharding. This follows the same playbook as other upgrade-time scams — verify announcements only through the project's official channels.
 - **New network names:** just as Polygon and Layer 2s introduced new networks you had to select correctly when withdrawing, sharded ecosystems may add new network identifiers. Always match the network on both sides of any transfer.
-- **Tax records:** India's 30% crypto tax on transfers and 1% TDS don't pause for upgrades. Cheaper transactions may actually mean *more* transactions — and each one needs a record for your tax filing. (Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.)
+- **Tax records:** India's 30% crypto tax on transfers and 1% TDS don't pause for upgrades. Cheaper transactions may actually mean *more* transactions — and each one needs a record for your tax filing. (Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.)
 
 ## Sharding in One Paragraph
 

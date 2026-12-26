@@ -12,7 +12,7 @@ faqs:
   - question: "Is spot trading safer than futures trading for beginners?"
     answer: "Spot trading is generally simpler and carries fewer ways to lose money suddenly, because you cannot be liquidated and you never owe more than you put in. That said, spot trading is not risk-free: the coins you buy can still fall sharply in value, and keeping them on an exchange carries its own custody risk. Beginners usually start with spot trading while they learn, before considering anything more complex."
   - question: "Do I pay tax on spot crypto trades in India?"
-    answer: "Yes. In India, gains from selling crypto are taxed at a flat 30% under the virtual digital asset rules, and a 1% TDS usually applies when you sell on an Indian exchange. Moving crypto between your own wallets is not a sale, but selling for INR is. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "Yes. In India, gains from selling crypto are taxed at a flat 30% under the virtual digital asset rules, and a 1% TDS usually applies when you sell on an Indian exchange. Moving crypto between your own wallets is not a sale, but selling for INR is. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
 ---
 
 # Spot Trading Explained: Buying Crypto You Actually Own
@@ -71,7 +71,7 @@ A spot trade is not free, and the costs are worth understanding before your firs
 - **Deposit and withdrawal fees:** Depositing INR via UPI is often free on Indian exchanges, but withdrawing crypto to your own wallet usually carries a network fee that varies by coin.
 - **1% TDS:** On Indian exchanges, a 1% tax deducted at source usually applies when you sell crypto. This is not an extra cost on top of your 30% tax — it is an advance payment that you reconcile when you file your return.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 Small fees add up if you trade frequently. Someone who buys and sells ten times a month pays ten rounds of fees and spreads, which is one reason frequent trading eats into returns even before price movements are considered.
 
@@ -129,7 +129,7 @@ Spot trading is generally simpler and carries fewer ways to lose money suddenly,
 
 ### Do I pay tax on spot crypto trades in India?
 
-Yes. In India, gains from selling crypto are taxed at a flat 30% under the virtual digital asset rules, and a 1% TDS usually applies when you sell on an Indian exchange. Moving crypto between your own wallets is not a sale, but selling for INR is. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Yes. In India, gains from selling crypto are taxed at a flat 30% under the virtual digital asset rules, and a 1% TDS usually applies when you sell on an Indian exchange. Moving crypto between your own wallets is not a sale, but selling for INR is. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 Spot trading by hand is slow by design compared with automated sniping; [crypto sniper bots](/blog/what-are-sniper-bots-in-crypto-india-guide/) explains the speed game and its scam versions.
 

@@ -61,7 +61,7 @@ For Indian users, stablecoins usually arrive through INR pairs on domestic excha
 
 If you receive freelance payments in stablecoins, a depeg changes the rupee value of what you hold even if you never intended to speculate. If you send stablecoins elsewhere, double-check the network, address, and amount — a depeg is a bad moment to compound a price loss with an irreversible wrong-network transfer. Unusually high returns for holding a particular stablecoin are a question, not a selling point.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. Converting a stablecoin back to rupees is a transfer of a virtual digital asset, so keep records of purchase price, sale price, dates, fees, and TDS deducted. Losses on crypto generally cannot be set off against other income under current rules; for complex cases, speak to a qualified tax professional.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. Converting a stablecoin back to rupees is a transfer of a virtual digital asset, so keep records of purchase price, sale price, dates, fees, and TDS deducted. Losses on crypto generally cannot be set off against other income under current rules; for complex cases, speak to a qualified tax professional.
 
 ## A Five-Minute Peg Check
 

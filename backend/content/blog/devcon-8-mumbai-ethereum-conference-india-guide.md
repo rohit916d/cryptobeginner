@@ -79,7 +79,7 @@ If you are curious about attending a future Devcon rather than this one, the tic
 
 That price gap carries a tax lesson worth knowing. Paying for something with ETH is not like paying with rupees: under Indian tax law, spending a virtual digital asset counts as a transfer of that asset, so any gain over your purchase cost can be taxed at 30% plus cess, with 1% TDS rules also in play for certain transfers. In other words, the cheaper ETH ticket price could still come with a tax bill that a card payment would not create.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 For most beginners, the sensible way to follow Devcon is free: read the coverage, watch published talks afterwards, and join local learning communities. You do not need a ticket to learn from a conference whose whole purpose is open, public discussion.
 

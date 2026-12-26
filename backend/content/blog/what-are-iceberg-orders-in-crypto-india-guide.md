@@ -117,7 +117,7 @@ First, **liquidity on INR pairs is thinner than on global USD pairs**. On a BTC/
 
 Second, **the 1% TDS applies to every sale**, whether it is a single order or an iceberg split into twenty slices. Each slice that sells is a sale for tax purposes, and the exchange deducts TDS on it. Keep records of all your trades, including the slices, so your tax filing matches your exchange statements.
 
-Third, **tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.** The flat 30% tax on crypto gains (plus applicable surcharge and cess) and the 1% TDS on transfers apply regardless of order type. Using an iceberg order does not change your tax treatment.
+Third, **tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.** The flat 30% tax on crypto gains (plus applicable surcharge and cess) and the 1% TDS on transfers apply regardless of order type. Using an iceberg order does not change your tax treatment.
 
 Finally, **watch out for scams that misuse the term**. Scammers in India have used trading jargon — including iceberg orders, "whale walls" and "hidden liquidity" — to sell paid signal groups, bots and "insider" tips. Real iceberg orders are a standard exchange feature, not a secret money-making trick. Nobody can guarantee profits from spotting or using them, and anyone who promises that is trying to sell you something.
 

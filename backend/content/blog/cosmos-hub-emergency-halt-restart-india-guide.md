@@ -1,7 +1,7 @@
 ---
 title: "Cosmos Hub Emergency Halt: 12-Hour Patch Explained"
 category: "Security"
-excerpt: "Cosmos Hub halted for about 12 hours on 30 Nov–1 Dec 2026 to patch a security flaw. What happened, why the fix shipped unreadable, and what Indian ATOM holders should check."
+excerpt: "Cosmos Hub halted for about 12 hours on 30 Nov–1 Dec 2026 to patch a security flaw. What happened, why the fix shipped unreadable, and what Indian ATOM…"
 read_time: 10
 author: Crypto Beginner Editorial Team
 cover_image: "/covers/blockchain.jpg"
@@ -87,7 +87,7 @@ ATOM is a small holding for most Indian crypto users — the token traded around
 
 **4. Staking keeps working, but rewards pause.** Validators earn no rewards while no blocks are produced, and neither do the people who delegated ATOM to them. The Figment validator incident report noted no missed rewards for its delegators in a meaningful sense, because no blocks were produced network-wide — there was nothing to miss. But a 12-hour halt is still 12 hours of no staking yield, and longer or repeated halts would add up.
 
-**5. The tax rules do not change.** A chain halt does not create a taxable event, and it does not change the tax treatment of ATOM you already hold. When you do sell or swap, India's rules still apply: gains from virtual digital assets are taxed at a flat 30% (plus applicable surcharge and cess), losses cannot be set off against other income, and 1% TDS applies on transfers above the threshold. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+**5. The tax rules do not change.** A chain halt does not create a taxable event, and it does not change the tax treatment of ATOM you already hold. When you do sell or swap, India's rules still apply: gains from virtual digital assets are taxed at a flat 30% (plus applicable surcharge and cess), losses cannot be set off against other income, and 1% TDS applies on transfers above the threshold. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## How This Compares With Other Recent Chain Halts
 

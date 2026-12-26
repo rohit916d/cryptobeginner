@@ -78,7 +78,7 @@ For Indian users, there are a few extra things to keep in mind:
 
 - **Most FIU-IND registered Indian exchanges offer spot trading only.** Perpetual contracts are generally found on offshore platforms. Before using any platform, check whether it is FIU-IND registered and whether it accepts Indian users — using an unregistered offshore platform carries compliance and fund-recovery risks.
 - **Funding is charged in crypto, not rupees.** Payments are usually settled in the contract's quote asset, such as USDT, which adds a conversion step if you eventually want rupees.
-- **Funding stacks with other costs.** Trading fees, spreads, and — for Indian tax purposes — the 1% TDS deducted on crypto transfers by registered exchanges all sit on top of funding costs. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+- **Funding stacks with other costs.** Trading fees, spreads, and — for Indian tax purposes — the 1% TDS deducted on crypto transfers by registered exchanges all sit on top of funding costs. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 - **The cost is silent.** Unlike a trading fee that appears on an order ticket, funding payments are deducted automatically from your margin at each funding time. Many beginners only notice them when their position balance has quietly shrunk.
 
 The honest summary: funding rates are a real, recurring cost of holding perpetual positions. They are easy to ignore and expensive to ignore.

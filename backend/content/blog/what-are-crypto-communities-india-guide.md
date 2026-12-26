@@ -117,7 +117,7 @@ India has one of the largest crypto communities in the world, and the Indian exp
 
 A few India-specific points to keep in mind:
 
-- **No community can change your tax obligations.** Gains from selling crypto in India are taxed at a flat 30% (plus applicable surcharge and cess), with 1% TDS on transfers, and losses cannot be set off against gains. A group admin who tells you a "trick" to avoid this is either wrong or describing tax evasion. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+- **No community can change your tax obligations.** Gains from selling crypto in India are taxed at a flat 30% (plus applicable surcharge and cess), with 1% TDS on transfers, and losses cannot be set off against gains. A group admin who tells you a "trick" to avoid this is either wrong or describing tax evasion. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 - **Regulated exchanges are your safest on-ramp.** Buying through an FIU-IND-registered Indian exchange with UPI or bank transfer keeps a clean record and a real support team. A Telegram seller offering "cheaper rates" via P2P cash deals has no such protection.
 - **Report scams through official channels.** If you lose money to a crypto scam, report it at cybercrime.gov.in or call the national helpline 1930, and inform your bank and the exchange involved. Reporting also helps others avoid the same trap.
 - **Language is not a safety signal.** A scam in fluent Hindi from a friendly-sounding "sir" is still a scam. Judge the message by what it asks you to do, not by how familiar it feels.

@@ -83,7 +83,7 @@ If any check fails, walk away. There will always be another NFT; there is no ref
 
 ## NFTs and Tax in India: The Part Beginners Forget
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 In India, NFTs are treated as virtual digital assets for tax purposes. That means gains from selling an NFT are generally taxed at a flat 30%, with no set-off of losses against other income and no benefit of indexation, and a 1% TDS may apply on the sale consideration above the applicable threshold. Buying an NFT with rupees on an Indian platform, paying gas fees in crypto, and later selling for a different crypto can each be separate taxable events, so keep a simple record of every transaction: date, amount in rupees, platform or wallet used, and the transaction hash. A clean record is also your best evidence if you ever need to report a scam.
 

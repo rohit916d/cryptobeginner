@@ -76,7 +76,7 @@ For Indian beginners, the practical lessons are about preparation rather than pr
 - **Know your exit route in advance.** Understand whether you would sell on an exchange, convert to INR, or transfer elsewhere — and what fees, spreads, and limits apply — before you ever need to act quickly.
 - **Check the issuer, not just the ticker.** Look for regular reserve disclosures, who holds the reserves, and how redemption works. A familiar name is not a substitute for reading.
 - **Be careful with "stablecoin yield" offers.** Platforms promising high returns on stablecoins add another layer of risk on top of the token itself. If an offer sounds like a fixed deposit with crypto-level returns, treat it as a warning sign.
-- **Keep records.** Selling or converting a stablecoin is a crypto transaction. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. Save trade confirmations, dates, and INR values for every conversion.
+- **Keep records.** Selling or converting a stablecoin is a crypto transaction. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. Save trade confirmations, dates, and INR values for every conversion.
 
 ## How to respond calmly if a run starts
 

@@ -12,7 +12,7 @@ faqs:
   - question: "Is participating in a TGE safe?"
     answer: "A genuine TGE is a normal technical event, but the days around one are prime time for scams — fake claim pages, impersonator accounts, and wallet drainers that copy the project's branding. Never connect your wallet through a link from a random post or direct message, and never pay a fee to 'claim' tokens you were supposedly given for free. If in doubt, wait and verify through the project's official website or social accounts."
   - question: "Do I pay tax in India on tokens received at a TGE?"
-    answer: "Tokens received for free, such as through an airdrop linked to a TGE, are generally treated as income at their market value when received, and any later sale can trigger the flat 30% tax on crypto gains, with 1% TDS applying to many transfers. Losses cannot be set off against gains. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing, and keep a record of every token you receive."
+    answer: "Tokens received for free, such as through an airdrop linked to a TGE, are generally treated as income at their market value when received, and any later sale can trigger the flat 30% tax on crypto gains, with 1% TDS applying to many transfers. Losses cannot be set off against gains. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing, and keep a record of every token you receive."
 ---
 
 A crypto project you follow online announces its TGE date. Your timeline fills with countdown posts, "TGE soon" memes, and people asking where to claim their tokens. If you are new to crypto, the excitement can make it feel like a launch party you cannot afford to miss. In reality, a token generation event is a technical milestone, not a celebration — and understanding what actually happens on that day is the difference between making an informed decision and getting swept up in someone else's hype. This guide explains what a TGE is, how one works step by step, how it differs from ICOs, IDOs and airdrops, and the red flags Indian beginners should watch for before touching one.
@@ -100,7 +100,7 @@ Five minutes of checking will not make a bad project good, but it will keep you 
 
 For Indian users, a TGE raises two practical questions: tax and access.
 
-**Tax.** Tokens you receive for free — for example through an airdrop tied to a TGE — are generally treated as income at their market value when received, and a later sale can trigger the flat 30% tax on crypto gains, with 1% TDS applying to many transfers. Losses cannot be set off against gains, and every receipt and sale should be recorded for your income tax return, including in Schedule VDA. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+**Tax.** Tokens you receive for free — for example through an airdrop tied to a TGE — are generally treated as income at their market value when received, and a later sale can trigger the flat 30% tax on crypto gains, with 1% TDS applying to many transfers. Losses cannot be set off against gains, and every receipt and sale should be recorded for your income tax return, including in Schedule VDA. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 **Access.** Indian users typically reach new tokens through FIU-IND registered exchanges or through decentralised exchanges, where buying requires a compatible wallet and a network fee. Some new tokens are only available on offshore platforms or decentralised exchanges that Indian exchanges do not list, and availability can change quickly. Buying a token on an unregistered platform, or through a channel that bypasses KYC, carries its own risks — including frozen funds and no way to complain. If a TGE token is not available on a platform you can verify, waiting is usually the safer choice.
 
@@ -118,7 +118,7 @@ A genuine TGE is a normal technical event, but the days around one are prime tim
 
 ### Do I pay tax in India on tokens received at a TGE?
 
-Tokens received for free, such as through an airdrop linked to a TGE, are generally treated as income at their market value when received, and any later sale can trigger the flat 30% tax on crypto gains, with 1% TDS applying to many transfers. Losses cannot be set off against gains. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing, and keep a record of every token you receive.
+Tokens received for free, such as through an airdrop linked to a TGE, are generally treated as income at their market value when received, and any later sale can trigger the flat 30% tax on crypto gains, with 1% TDS applying to many transfers. Losses cannot be set off against gains. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing, and keep a record of every token you receive.
 
 ## The Bottom Line
 

@@ -65,7 +65,7 @@ Stop-limit orders are not only for selling. A **buy stop-limit** triggers when t
 
 **Assuming it protects coins everywhere.** The order lives on one exchange, against the balance held there. Coins moved to your own wallet, or held on another platform, are not covered by it.
 
-**Ignoring costs on the fill.** When the order does execute, it is a real sale: exchange fees apply, and in India 1% TDS is generally deducted on the sale consideration by the exchange. A fill at ₹885 is not ₹885 in hand. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+**Ignoring costs on the fill.** When the order does execute, it is a real sale: exchange fees apply, and in India 1% TDS is generally deducted on the sale consideration by the exchange. A fill at ₹885 is not ₹885 in hand. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 **Practising with real size first.** Order screens differ between CoinDCX, WazirX, ZebPay and others, and labels vary — "stop-limit," "trigger order," and similar names. The first time you use one, use the smallest amount the exchange allows and watch what the open-orders tab shows.
 

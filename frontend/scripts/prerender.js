@@ -107,6 +107,9 @@ function buildPage(tpl, opts) {
   if (opts.ogImage) h = setMeta(h, "property", "og:image", opts.ogImage);
   h = setCanonical(h, opts.url);
   if (opts.jsonLd) {
+    // Template ships Organization/WebSite JSON-LD; page-level schema replaces
+    // it so pages don't carry duplicate Organization blocks.
+    h = h.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>\s*/, "");
     h = h.replace(
       "</head>",
       `<script type="application/ld+json">${opts.jsonLd}</script>\n</head>`
@@ -117,9 +120,12 @@ function buildPage(tpl, opts) {
   if (start === -1 || end === -1 || end <= start) return h;
   const tail = h.slice(start, end);
   const tailScripts = (tail.match(/<script[^>]*src="[^"]+"[^>]*>\s*<\/script>/g) || []).join("\n");
+  // Prerendered footer: trust-page links + author line must be in the HTML
+  // crawlers receive (React footer only renders after JS).
+  const footerHtml = `<footer class="max-w-6xl mx-auto px-4 sm:px-6 py-10 border-t border-white/5 text-sm text-zinc-500"><p>Crypto Beginner — beginner crypto guides for India, founded and edited by <a href="/about/" class="text-zinc-300">Rohit Prajapati</a>. Educational content only, not financial advice.</p><nav class="mt-4 flex flex-wrap gap-x-5 gap-y-2"><a href="/about/">About</a><a href="/editorial-policy/">Editorial Policy</a><a href="/corrections/">Corrections</a><a href="/affiliate-disclosure/">Affiliate Disclosure</a><a href="/disclaimer/">Disclaimer</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/contact/">Contact</a></nav></footer>`;
   h =
     h.slice(0, start) +
-    `<div id="root">${opts.bodyHtml}</div>\n` +
+    `<div id="root">${opts.bodyHtml}${footerHtml}</div>\n` +
     (tailScripts ? tailScripts + "\n" : "") +
     h.slice(end);
   return h;
@@ -319,7 +325,7 @@ ${relatedHtml}
 <p><a href="/learn" class="text-sm text-zinc-400">← Back to all lessons</a></p>
 <div class="text-xs font-bold uppercase tracking-[0.15em] text-[#C8F169]">${esc(l.fm.level || "")} lesson</div>
 <h1 class="mt-3 text-4xl md:text-5xl font-normal text-white tracking-tight leading-tight">${esc(l.fm.title)}</h1>
-<div class="mt-4 flex flex-wrap items-center gap-4 text-xs text-zinc-500"><span>${esc(l.fm.read_time || "")} min read</span><span>${esc(l.fm.author || "Crypto Beginner Editorial Team")}</span></div>
+<div class="mt-4 flex flex-wrap items-center gap-4 text-xs text-zinc-500"><span>${esc(l.fm.read_time || "")} min read</span><span>By <a href="/about/" class="text-zinc-300 hover:text-[#C8F169]">Rohit Prajapati</a>, Founder &amp; Editor</span></div>
 <div class="prose-amber mt-10">${renderMarkdown(l.body)}</div>
 ${
   next
@@ -327,6 +333,31 @@ ${
     : ""
 }
 </article>`,
+      jsonLd: JSON.stringify({
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Article",
+            headline: l.fm.title,
+            description: l.fm.summary || "",
+            author: { "@type": "Person", name: "Rohit Prajapati", jobTitle: "Founder & Editor", url: `${ORIGIN}/about/` },
+            publisher: { "@type": "Organization", name: "Crypto Beginner", url: `${ORIGIN}/` },
+            mainEntityOfPage: url,
+            inLanguage: "en-IN",
+          },
+          ...(Array.isArray(l.fm.faqs) && l.fm.faqs.length
+            ? [{
+                "@type": "FAQPage",
+                mainEntity: l.fm.faqs.map((f) => ({
+                  "@type": "Question",
+                  name: f.question,
+                  acceptedAnswer: { "@type": "Answer", text: f.answer },
+                })),
+              }]
+            : []),
+        ],
+      }),
+      ogType: "article",
     });
   }
   if (lessons.length) {
@@ -416,7 +447,7 @@ ${groups}
       updated: "December 2026",
       sections: [
         ["What this disclosure covers", "Crypto Beginner (cryptobeginner.in) is free to read. Some links on our Recommendations page — and only there — are affiliate or referral links to services such as crypto exchanges and wallets. If you sign up through one of those links, we may earn a commission or referral reward at no extra cost to you."],
-        ["Where affiliate links appear", "Affiliate links appear only on the Recommendations page, where they are disclosed on the page itself and marked as sponsored links. Our educational guides, lessons and dictionary entries never contain paid placements, and no company can pay to be mentioned, ranked or reviewed favourably in a guide."],
+        ["Where affiliate links appear", "Affiliate links appear mainly on the Recommendations page, and occasionally inside a guide where the tool is directly relevant (for example a tax-reporting tool in a tax guide). Every affiliate link is disclosed on the page where it appears and marked as a sponsored link. No company can pay to be mentioned, ranked or reviewed favourably in a guide."],
         ["How recommendations are chosen", "Services are listed based on criteria that matter to Indian beginners: whether they serve Indian users, KYC and INR deposit options, fees, security practices and ease of use. A commission never decides whether a service is listed, and we remove listings when a service stops meeting those criteria."],
         ["Not financial advice", "A listing on the Recommendations page is not financial advice and not a guarantee that a service is right for you. Cryptocurrency is a high-risk asset class. Always do your own research, check a platform's current fees and regulatory status yourself, and consult a qualified professional before investing."],
         ["Questions", "If anything about how we earn money is unclear, email hello@cryptobeginner.in and we will explain it plainly."],
@@ -538,7 +569,7 @@ ${groups}
   /* ---------------- Tools: USDT premium calculator ---------------- */
   writePage(tpl, "tools/usdt-premium-calculator", {
     title: "USDT Premium Calculator India — Check the Real Cost — Crypto Beginner",
-    desc: "Free USDT premium calculator for India: enter the USDT price on your exchange and today's USD/INR rate to see the premium %, your effective cost per dollar, and how much extra you pay.",
+    desc: "Free USDT premium calculator for India: enter the exchange USDT price and today's USD/INR rate to see the premium % and extra rupees you pay.",
     url: `${ORIGIN}/tools/usdt-premium-calculator/`,
     jsonLd: JSON.stringify({
       "@context": "https://schema.org",

@@ -121,7 +121,7 @@ If you have already paid, act within hours:
 5. **Warn others.** Report the Telegram group or WhatsApp number, and tell friends and family — the same gang will target people around you.
 6. **Do not trust "recovery" offers.** A second wave of scammers contacts victims promising to recover lost money for a fee. That is the same scam wearing a new mask.
 
-Tax note: if you received any crypto payments in the process, keep records of every transaction. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: if you received any crypto payments in the process, keep records of every transaction. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Protecting Yourself Going Forward
 

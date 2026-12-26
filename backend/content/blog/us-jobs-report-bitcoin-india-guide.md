@@ -101,7 +101,7 @@ For an Indian reader, the jobs report is a useful case study in how global macro
 
 **Know the next two dates.** The next US jobs report is due on 4 December 2026, and the Federal Reserve's rate decision follows on 8–9 December. Those are the two dates where the expectations built up by this report will be tested. The December jobs report comes just five days before the Fed meeting, so it could matter even more than this one.
 
-**Remember the Indian tax picture.** None of this changes how crypto is taxed in India. Gains on crypto are taxed at a flat 30%, plus a 1% TDS on transfers above the threshold, and losses cannot be set off against other income. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+**Remember the Indian tax picture.** None of this changes how crypto is taxed in India. Gains on crypto are taxed at a flat 30%, plus a 1% TDS on transfers above the threshold, and losses cannot be set off against other income. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 **Do not trade the headline.** The most useful lesson from this report is how little Bitcoin actually moved after a near-three-times beat. Markets are noisy, fast, and often already positioned for the news. A single strong jobs print is not a reason to buy or sell in a hurry — it is a reason to understand the rate environment you are investing in.
 

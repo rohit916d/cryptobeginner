@@ -103,7 +103,7 @@ Here is a practical checklist, in order:
 
 **7. Watch for phishing, not just for a breach.** In the days after a claim like this, expect a wave of fake emails and messages claiming your data was leaked and asking you to "verify" your account or "claim" compensation. Binance will not ask for your password or your seed phrase by email or message. If you receive a suspicious message, report it through Binance's official support channels and, in India, through the National Cyber Crime Reporting Portal at cybercrime.gov.in or the 1930 helpline.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## What to Watch Next
 

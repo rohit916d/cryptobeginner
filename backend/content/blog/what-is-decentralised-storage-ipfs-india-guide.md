@@ -112,7 +112,7 @@ You do not need to buy anything to learn. Start by reading: open a public gatewa
 
 If you want to go further, you can run your own node on a computer, but that is optional and not needed for understanding. Before uploading anything, decide whether the file is truly meant to be public, whether you are comfortable with copies spreading, and who will pin it afterwards. A good first upload is a small, non-sensitive test file — never a personal document.
 
-Keep your records as you would for any crypto activity. If you later buy, sell, or receive tokens or NFTs connected to files stored on IPFS, keep notes of the dates, amounts in INR, and transaction references. Tax note: crypto tax rules can change — the 30% tax rate and 1% TDS described on this site were current as of September 2026. Verify the latest rules before filing.
+Keep your records as you would for any crypto activity. If you later buy, sell, or receive tokens or NFTs connected to files stored on IPFS, keep notes of the dates, amounts in INR, and transaction references. Tax note: crypto tax rules can change — the 30% tax rate and 1% TDS described on this site were last checked in December 2026. Verify the latest rules before filing.
 
 ## Conclusion: The Question to Ask About Any "Decentralised" Claim
 

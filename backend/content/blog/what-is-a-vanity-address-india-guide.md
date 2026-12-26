@@ -114,7 +114,7 @@ If you still want one, follow these rules:
 5. **Verify the full address every time.** Before sending funds, check every character, not just the familiar beginning.
 6. **Use a separate wallet for small amounts.** If you experiment with a vanity address, do not put your main holdings in it.
 
-And remember the Indian context: a vanity address changes nothing about tax or regulation. Crypto gains are taxed at 30% with 1% TDS on transfers, and keeping clean records matters just as much for a custom address as for a random one. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+And remember the Indian context: a vanity address changes nothing about tax or regulation. Crypto gains are taxed at 30% with 1% TDS on transfers, and keeping clean records matters just as much for a custom address as for a random one. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## How Scammers Use Vanity Addresses Against You
 

@@ -119,7 +119,7 @@ Red flags for a recovery scam: a guarantee of recovery, an upfront fee (often ca
 
 ## Tax Note: Reporting Fraud Does Not Change Your Tax Position
 
-A brief but important qualifier. In India, crypto gains are taxed at a flat 30% and most transfers attract 1% TDS, and losses from crypto generally cannot be set off against other income or carried forward. Losing money to fraud does not automatically create a tax deduction, and filing a police complaint does not change that treatment on its own. Keep your complaint copies, transaction records, and bank statements together with your other crypto records — they are part of your financial history even if they do not change your tax bill. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing, and speak to a tax professional about your specific situation.
+A brief but important qualifier. In India, crypto gains are taxed at a flat 30% and most transfers attract 1% TDS, and losses from crypto generally cannot be set off against other income or carried forward. Losing money to fraud does not automatically create a tax deduction, and filing a police complaint does not change that treatment on its own. Keep your complaint copies, transaction records, and bank statements together with your other crypto records — they are part of your financial history even if they do not change your tax bill. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing, and speak to a tax professional about your specific situation.
 
 ## FAQs
 

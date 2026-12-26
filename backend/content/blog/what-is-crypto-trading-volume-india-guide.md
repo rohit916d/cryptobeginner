@@ -112,7 +112,7 @@ You do not need advanced tools to use volume well. These five habits cover most 
 
 For Indian traders, volume has one more practical consequence that is easy to overlook: every trade counts for tax purposes, regardless of how busy the market was. Crypto gains in India are taxed at a flat 30% rate, and a 1% TDS is typically deducted on trades above the applicable threshold, with no set-off of losses against gains. High-volume, frequent trading therefore creates a long trail of taxable transactions — and a 1% TDS deduction on each sale, even a loss-making one.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 That reality makes volume awareness doubly useful. Beyond avoiding thin markets, understanding volume helps you avoid over-trading: every extra trade is another taxable event and another TDS entry to reconcile. Many beginners who trade actively in high-volume markets are surprised at filing time by how much paperwork their activity created. Trading less, in liquid markets, with a clear reason for each trade, is kinder to both your portfolio and your tax file.
 

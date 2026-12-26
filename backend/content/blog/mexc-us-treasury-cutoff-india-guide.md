@@ -78,7 +78,7 @@ The FinCEN order binds only US financial institutions, so it does not change wha
 
 **2. Your tax obligations do not depend on the platform.** Whether you trade on an Indian exchange or an offshore one, Indian law still applies to you. Gains on crypto are taxed at a flat 30% plus a 4% cess — 31.2% in total — with no set-off of losses, and every sale attracts 1% TDS. Those rules follow the Indian resident, not the exchange. Using an offshore platform does not change what you owe, and it does not remove the need to report crypto income when you file your return.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 **3. Check whether your exchange is FIU-IND registered.** Indian exchanges must register with the Financial Intelligence Unit (FIU-IND) and follow know-your-customer and anti-money-laundering rules. Offshore exchanges that serve Indian users without that registration sit outside the framework Indian regulators can see — which is exactly the gap the ED's recent searches are about. Before using any platform, check whether it is FIU-IND registered, read its terms on withdrawals and account freezes, and keep your own records of deposits, trades and withdrawals. If a platform will not tell you plainly how it handles your funds, that is information in itself.
 

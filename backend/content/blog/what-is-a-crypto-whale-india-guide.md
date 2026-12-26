@@ -72,7 +72,7 @@ You do not need to ignore whale news entirely. You need a routine that stops it 
 
 Fourth, keep position sizes small — a useful beginner rule is that no single holding should be large enough that one bad day causes real financial stress. Fifth, keep your own records: if you trade on an Indian exchange, record every deposit, trade, and withdrawal, including the 1% TDS deducted on transfers. Records matter for tax filing regardless of what whales are doing.
 
-Tax note: crypto tax rules can change — the 30% rate on crypto gains and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate on crypto gains and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Whales and Indian Beginners: What Is Different Here
 

@@ -112,7 +112,7 @@ For Indian users, signatures matter in two practical ways beyond security. First
 
 Second, if something goes wrong — a scam, a drained wallet, a fake approval — the signature trail is evidence. When you report crypto fraud on the National Cybercrime Reporting Portal (cybercrime.gov.in) or the 1930 helpline, the transaction hash and the signed transaction details help investigators trace where the funds went. Save screenshots, transaction hashes, and the addresses involved before you report.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. Gains from crypto transfers are taxed at a flat 30% in India, losses cannot be set off against other income, and a 1% TDS applies on most transfers above the threshold. Keep records of every signed transaction so your filing matches your actual activity.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. Gains from crypto transfers are taxed at a flat 30% in India, losses cannot be set off against other income, and a 1% TDS applies on most transfers above the threshold. Keep records of every signed transaction so your filing matches your actual activity.
 
 ## Conclusion: Your Signature Is Your Word
 

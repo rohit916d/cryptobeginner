@@ -97,7 +97,7 @@ There is also a timing factor. The keynote came days after one of the largest cr
 
 None of this means India is about to change its crypto rules because of a speech, or that Indian regulators will adopt Buterin's framework. Regulation in India remains its own process, with its own institutions — the Reserve Bank of India, the Financial Intelligence Unit, and the tax framework that applies a 30% tax on crypto gains and 1% TDS on transfers. A keynote does not alter any of that, and this guide does not suggest otherwise.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 What the keynote does offer Indian beginners is a way of thinking that applies regardless of what the rules say: prefer tools you can check over tools you must blindly trust, keep your private data to yourself, and be sceptical of hype — whether it comes from a corporation, an influencer, or a viral post.
 

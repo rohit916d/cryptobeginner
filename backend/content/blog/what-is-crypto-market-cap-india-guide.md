@@ -96,7 +96,7 @@ Watch out for these traps. The "cheap coin" trap assumes a coin priced in paise 
 
 If a coin cannot be sold easily, its displayed market cap is meaningless in practice. Always check for active, genuine trading on an FIU-registered Indian exchange before trusting any number.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. In India, profits from transferring crypto are taxed at 30%, and 1% TDS may apply on certain transactions, regardless of a coin's market cap. Keep complete INR records of every transaction for filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. In India, profits from transferring crypto are taxed at 30%, and 1% TDS may apply on certain transactions, regardless of a coin's market cap. Keep complete INR records of every transaction for filing.
 
 ## Conclusion: Use Market Cap as Your First Reality Check
 

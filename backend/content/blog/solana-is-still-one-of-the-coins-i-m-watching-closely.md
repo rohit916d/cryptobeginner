@@ -76,7 +76,7 @@ Solana's speed is genuinely interesting technology. But SOL, the coin, can move 
 3. **Ignoring fees and taxes in India.** Selling crypto in India attracts a 30% tax on gains plus 1% TDS on transactions on Indian exchanges like CoinDCX or CoinSwitch. Frequent trading of a volatile coin like SOL can rack up a real tax bill even when profits look good on screen.
 4. **Keeping everything on an exchange.** If you hold SOL long term, learn about self-custody wallets. Exchanges can freeze withdrawals, get hacked, or face regulatory trouble.
 
-*Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.*
+*Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.*
 
 ## How to Approach Solana as a Beginner
 
@@ -96,6 +96,6 @@ Continue with [our free beginner track](/learn) to build your crypto knowledge f
 
 If you found this guide useful, these related guides will help you go deeper:
 
-- [Why a Low Coin Price Doesn't Mean a Good Deal: Market Cap Explained for Beginners](https://cryptobeginner.in/blog/best-low-price-crypto-coins-in-2026-which-coins-could-have-strong-growth-potenti)
+- [Why a Low Coin Price Doesn't Mean a Good Deal: Market Cap Explained for Beginners](/blog/what-is-crypto-market-cap-india-guide)
 - [Stablecoins Explained: USDT, USDC, and Beyond](https://cryptobeginner.in/blog/stablecoins-explained)
 - [What Is Polygon? India's Own Blockchain, Explained Simply](https://cryptobeginner.in/blog/polygon-explained-india-blockchain-beginners-guide)

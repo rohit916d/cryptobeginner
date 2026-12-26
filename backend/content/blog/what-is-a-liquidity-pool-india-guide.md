@@ -123,7 +123,7 @@ Any gains from crypto in India are taxed at a flat 30%, with a 1% TDS deducted o
 
 Because DEX activity happens outside Indian exchanges, keeping records is entirely your responsibility. Save the transaction hash, the date, the amounts of both assets, and the rupee value at the time of the transaction for every swap and every withdrawal. Without those records, filing your return becomes guesswork — and guesswork is expensive when the tax department asks questions.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Frequently Asked Questions
 

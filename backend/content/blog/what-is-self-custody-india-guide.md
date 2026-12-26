@@ -83,7 +83,7 @@ Expect the exchange to charge a withdrawal fee, which varies by coin and network
 
 Moving crypto between an exchange and your own wallet is a transfer of your own asset, but good records still matter. Keep statements from the exchange and screenshots or notes of each withdrawal, so you can show where funds went if questions ever arise.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 As a general picture, profits on selling crypto in India are taxed at a flat 30%, and 1% TDS applies to sale consideration on exchanges. A transfer to your own wallet is not a sale, but the records you keep are what prove that — so treat record-keeping as part of self-custody itself.
 

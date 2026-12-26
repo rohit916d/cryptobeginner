@@ -109,7 +109,7 @@ The two stories do share one lesson, and it is the lesson that keeps repeating i
 
 A security warning is not a tax change, and it is not a regulation change, so the rules Indian crypto users live under are untouched by this story.
 
-Gains on transferring virtual digital assets are still taxed at a flat 30% plus a 4% cess — 31.2% in total — with no set-off of losses, and sales still attract 1% TDS under Section 194S. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. Exchanges registered with FIU-IND still have the same reporting obligations, and the Enforcement Directorate's ongoing investigations into Indian exchanges are a separate matter from this iOS flaw.
+Gains on transferring virtual digital assets are still taxed at a flat 30% plus a 4% cess — 31.2% in total — with no set-off of losses, and sales still attract 1% TDS under Section 194S. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. Exchanges registered with FIU-IND still have the same reporting obligations, and the Enforcement Directorate's ongoing investigations into Indian exchanges are a separate matter from this iOS flaw.
 
 What has changed is the risk picture for one specific group: iPhone users who hold crypto and have sideloaded apps, or who store seed phrases in plain files on their phones. For everyone else, the warning is a reminder rather than an emergency — but it is a reminder worth acting on, because the fix is free and takes minutes.
 

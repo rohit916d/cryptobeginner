@@ -121,7 +121,7 @@ You do not need to run a node to use light clients safely. This short routine co
 3. **Keep it updated.** Light-client software improves constantly. Updates often fix verification bugs and close security holes, so install them promptly.
 4. **Verify big payments twice.** For a large deposit, check the transaction on a block explorer as well as in your wallet. Two independent views are much harder to fake than one.
 5. **Wait for confirmations.** A payment in the latest block is a good sign, not a guarantee. Waiting for a few more blocks is cheap insurance, especially on a first transfer with someone new.
-6. **Keep records.** Whether you verify with a light client, an exchange, or a block explorer, save the transaction ID and a screenshot of the confirmation. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. Good records make filing under Schedule VDA far simpler.
+6. **Keep records.** Whether you verify with a light client, an exchange, or a block explorer, save the transaction ID and a screenshot of the confirmation. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. Good records make filing under Schedule VDA far simpler.
 
 ## Frequently asked questions
 

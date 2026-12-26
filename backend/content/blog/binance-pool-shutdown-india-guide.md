@@ -89,7 +89,7 @@ If you used Binance Pool, Cloud Mining or Pool Savings, work through this checkl
 
 ## The Tax Angle for Indian Miners
 
-Mining rewards are crypto income, and Indian tax law treats them as such. Gains on transferring virtual digital assets are taxed at a flat 30% plus a 4% cess — 31.2% in total — with no set-off of losses, and sales attract 1% TDS under Section 194S. That applies to mining rewards you sell or swap just as it applies to crypto you buy on an exchange. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Mining rewards are crypto income, and Indian tax law treats them as such. Gains on transferring virtual digital assets are taxed at a flat 30% plus a 4% cess — 31.2% in total — with no set-off of losses, and sales attract 1% TDS under Section 194S. That applies to mining rewards you sell or swap just as it applies to crypto you buy on an exchange. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 The shutdown itself creates a small piece of tax housekeeping. If you earned mining rewards through Binance Pool or Cloud Mining during 2026, keep the final reward figures and the dates you received them — they are part of your income record for the year, and the pool pages go offline on 24 November. Export or screenshot your history now rather than trying to reconstruct it from wallet records months later. If you are unsure how mining income should be reported, speak to a qualified tax professional; this guide is educational, not tax advice.
 

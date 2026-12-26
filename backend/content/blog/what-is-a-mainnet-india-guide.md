@@ -100,7 +100,7 @@ Before you send money to any new mainnet, spend five minutes on these checks:
 
 For Indian users, a mainnet launch has a few practical consequences worth knowing. When you receive new mainnet coins — through a swap, an airdrop, or a reward — keep a record of the date, the amount, and the value in rupees at the time you received them. This record matters at tax time.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. In India, gains from selling or swapping crypto are generally taxed at a flat 30%, and a 1% TDS may apply on transfers. A token swap during a mainnet migration can itself be a taxable event, so keep your records and consider speaking to a tax professional if the amounts are significant.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. In India, gains from selling or swapping crypto are generally taxed at a flat 30%, and a 1% TDS may apply on transfers. A token swap during a mainnet migration can itself be a taxable event, so keep your records and consider speaking to a tax professional if the amounts are significant.
 
 Also remember that using a new mainnet usually means using Indian exchanges or wallets that support it. If your exchange does not support the new network yet, do not try to send coins to it anyway — sending tokens on an unsupported network is one of the most common ways beginners lose funds. Wait for official support, and use a small test transfer first when it arrives.
 

@@ -12,7 +12,7 @@ faqs:
   - question: "Are zero-knowledge proofs actually used in real cryptocurrencies?"
     answer: "Yes. The most common real-world use is in zk-rollups, a type of Layer 2 network that processes many transactions off the main blockchain and submits one proof that they are all valid. Some privacy-focused designs also use zero-knowledge techniques to hide transaction details. You do not need to use or buy any particular token to benefit from this technology — many of these proofs run quietly behind exchanges and wallet apps."
   - question: "Does using zero-knowledge privacy technology affect crypto tax in India?"
-    answer: "No. Privacy technology does not change your tax obligations. If you earn profits from virtual digital assets, India's 30% tax and the 1% TDS on transfers apply regardless of whether the transaction used zero-knowledge proofs. Keep records of all your transactions as normal. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "No. Privacy technology does not change your tax obligations. If you earn profits from virtual digital assets, India's 30% tax and the 1% TDS on transfers apply regardless of whether the transaction used zero-knowledge proofs. Keep records of all your transactions as normal. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
 ---
 
 # What Is a Zero-Knowledge Proof? Privacy Tech Explained
@@ -125,7 +125,7 @@ Yes. The most common real-world use is in zk-rollups, a type of Layer 2 network 
 
 ### Does using zero-knowledge privacy technology affect crypto tax in India?
 
-No. Privacy technology does not change your tax obligations. If you earn profits from virtual digital assets, India's 30% tax and the 1% TDS on transfers apply regardless of whether the transaction used zero-knowledge proofs. Keep records of all your transactions as normal. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+No. Privacy technology does not change your tax obligations. If you earn profits from virtual digital assets, India's 30% tax and the 1% TDS on transfers apply regardless of whether the transaction used zero-knowledge proofs. Keep records of all your transactions as normal. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Keep Learning
 

@@ -87,7 +87,7 @@ A third mistake is panic-selling or panic-buying around an unlock date based on 
 
 For Indian users, unlocks do not change the tax rules — but they do affect your record-keeping. When you buy a token on an Indian exchange, the purchase itself is recorded by the exchange, and transfers on Indian platforms attract 1% TDS. Tokens that unlock into your own wallet, however, are a different matter: if you later sell them, you will need a clear record of when you received them, what you paid (if anything), and when you sold, to report the transaction correctly.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 There is also a practical point for Indian buyers. Many tokens are bought on Indian exchanges in INR pairs, but unlock schedules and tracker data are usually published in global terms. Before buying, confirm that the token listed on your exchange is the same token whose schedule you researched — contract address, network, and ticker should all match. Copycat tokens with similar names are a real scam risk, and buying the wrong one has nothing to do with unlocks and everything to do with verification.
 

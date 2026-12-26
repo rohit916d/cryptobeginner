@@ -126,7 +126,7 @@ Do this slowly the first few times. After a handful of practice runs on well-kno
 
 If you buy, sell or receive tokens, keep a record of every transaction — the date, the token, the amount, the value in rupees, and the contract address. Indian exchanges provide downloadable statements, and a block explorer page can confirm what actually happened on-chain. Good records make tax filing far easier, and they are your evidence if anything ever goes wrong.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. Gains from crypto are taxed at a flat 30% in India, losses cannot be set off against gains, and 1% TDS applies on transfers in many cases. A quick screenshot of the token page, saved with your records, costs nothing and can be useful later.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. Gains from crypto are taxed at a flat 30% in India, losses cannot be set off against gains, and 1% TDS applies on transfers in many cases. A quick screenshot of the token page, saved with your records, costs nothing and can be useful later.
 
 If you receive tokens you did not ask for, do not interact with them. Unsolicited tokens are a common scam: the token page may contain a link, and the website it leads to may try to drain your wallet. Leave the tokens alone and never approve a transaction you do not understand.
 

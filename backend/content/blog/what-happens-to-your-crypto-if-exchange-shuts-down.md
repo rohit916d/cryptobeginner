@@ -84,7 +84,7 @@ India's crypto landscape adds some specific wrinkles worth understanding.
 
 **Your tax obligations don't disappear.** If you traded or sold crypto before the shutdown, the tax liability on those transactions still exists. India's crypto tax framework — 30% tax on gains and 1% TDS on transfers — applies based on what you *did*, not on whether you later got your money out.
 
-*Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.*
+*Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.*
 
 **Keep your records independent of the exchange.** This is a practical point most beginners miss: if the exchange's app goes dark, you lose access to your transaction history too. Download your trade history, deposit records, and tax reports regularly — monthly is a good habit. If you ever need to file a claim in insolvency proceedings or prove your holdings to tax authorities, these records are your evidence.
 

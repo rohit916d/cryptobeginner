@@ -100,7 +100,7 @@ For an Indian beginner, hash rate is most useful as a concept to understand, not
 
 **Cloud mining and "hash rate rental" offers are a scam hotspot.** You will see websites and Telegram groups offering to sell you hash rate or a share in a mining farm, often promising fixed daily returns. Many of these are outright frauds: there is no farm, and early payouts come from later victims' deposits. A legitimate mining operation does not need to promise guaranteed returns on WhatsApp. Treat any such offer with the same caution as any other too-good-to-be-true crypto scheme.
 
-**Tax applies to mining income too.** In India, rewards earned from mining are taxed as income at a flat 30% (plus applicable surcharge and cess), and transfers of crypto attract 1% TDS. Losses cannot be set off against other income. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+**Tax applies to mining income too.** In India, rewards earned from mining are taxed as income at a flat 30% (plus applicable surcharge and cess), and transfers of crypto attract 1% TDS. Losses cannot be set off against other income. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 **You do not need to mine to use crypto.** Most Indian users simply buy crypto on a registered Indian exchange using UPI or bank transfer, or hold it in a wallet. Understanding hash rate helps you read the news and judge a network's health — it does not obligate you to run hardware.
 

@@ -12,7 +12,7 @@ faqs:
   - question: "Do crypto index funds reduce risk?"
     answer: "They spread risk across several coins instead of one, so a sharp fall in a single coin hurts less. But they do not remove risk: the whole basket can still fall together, because crypto markets often move in the same direction. Index funds also add their own risks, such as fees, tracking error, and the platform or smart contract holding the basket."
   - question: "How are crypto index funds taxed in India?"
-    answer: "Gains from crypto, including gains from index-style products, are taxed at a flat 30% plus applicable surcharge and cess, with no set-off of losses and no benefit of indexation. A 1% TDS also applies on crypto transfers above the threshold. Keep records of every purchase, sale and fee. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "Gains from crypto, including gains from index-style products, are taxed at a flat 30% plus applicable surcharge and cess, with no set-off of losses and no benefit of indexation. A 1% TDS also applies on crypto transfers above the threshold. Keep records of every purchase, sale and fee. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
 ---
 
 # What Are Crypto Index Funds? Basket Investing Explained
@@ -101,7 +101,7 @@ The third benefit is discipline. An index follows a rule, not a mood. It does no
 
 **6. How will you exit?** Check you can sell easily and withdraw in rupees through UPI or bank transfer. Some products are easy to enter and hard to leave.
 
-**7. What are the tax implications?** Gains from crypto are taxed at a flat 30% plus applicable surcharge and cess, with no set-off of losses and no indexation benefit. A 1% TDS applies on crypto transfers above the threshold. Keep a record of every purchase, sale and fee. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+**7. What are the tax implications?** Gains from crypto are taxed at a flat 30% plus applicable surcharge and cess, with no set-off of losses and no indexation benefit. A 1% TDS applies on crypto transfers above the threshold. Keep a record of every purchase, sale and fee. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 **8. Is it a scam check?** Be cautious of any "index fund" promoted through Telegram groups, WhatsApp forwards or influencers promising fixed monthly returns. Real index products do not promise returns. If it promises fixed profits, it is not an investment — it is a trap.
 
@@ -117,7 +117,7 @@ They spread risk across several coins, so one coin's sharp fall hurts less. But 
 
 ### How are crypto index funds taxed in India?
 
-Gains from crypto are taxed at a flat 30% plus applicable surcharge and cess, with no set-off of losses and no indexation benefit, and a 1% TDS applies on transfers above the threshold. Keep records of every purchase, sale and fee. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Gains from crypto are taxed at a flat 30% plus applicable surcharge and cess, with no set-off of losses and no indexation benefit, and a 1% TDS applies on transfers above the threshold. Keep records of every purchase, sale and fee. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Conclusion
 

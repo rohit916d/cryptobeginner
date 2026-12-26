@@ -80,7 +80,7 @@ Use exchanges registered with FIU-IND, India's Financial Intelligence Unit — t
 
 Be careful with **breakout signal groups** on Telegram and WhatsApp. A common scam promises "guaranteed breakout calls" for a fee. No one can guarantee a breakout, and anyone selling certainty in crypto is selling something that does not exist.
 
-Finally, remember the tax picture. In India, gains from selling crypto are taxed at a flat 30%, and a 1% TDS applies on many transactions. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Finally, remember the tax picture. In India, gains from selling crypto are taxed at a flat 30%, and a 1% TDS applies on many transactions. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Frequently Asked Questions
 

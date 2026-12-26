@@ -10,7 +10,7 @@ faqs:
   - question: "Are crypto faucets or airdrops better for beginners in India?"
     answer: "For most Indian beginners, airdrops are the better option — they reward real activity you were going to do anyway, like using a wallet or testing a new app, and the payouts can be meaningfully larger. Faucets are safer and more predictable, but the amounts are so tiny that the time investment rarely makes sense. Whichever you choose, never pay a fee or share your seed phrase to claim anything — that is always a scam."
   - question: "Do I have to pay tax in India on free crypto from faucets and airdrops?"
-    answer: "Yes — crypto received for free, including faucet drips and airdrops, is treated as taxable income in India. In addition, any later gain when you sell or swap those tokens is taxed at 30% plus applicable surcharge and cess. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "Yes — crypto received for free, including faucet drips and airdrops, is treated as taxable income in India. In addition, any later gain when you sell or swap those tokens is taxed at 30% plus applicable surcharge and cess. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
   - question: "How can I tell a fake airdrop or faucet scam in India?"
     answer: "The biggest red flags are the same for both: anyone asking for your seed phrase or private key, claims that require an upfront payment or deposit to unlock a reward, links shared in Telegram or WhatsApp groups, and lookalike websites with slightly misspelled domain names. Real airdrops come from a project's official channels, and real faucets never ask for your keys. When in doubt, skip it — legitimate opportunities never expire in ten minutes."
 ---
@@ -66,7 +66,7 @@ Tokens received from faucets and airdrops are treated as taxable income in India
 
 Practically, this means your ₹150 of faucet drips creates a compliance headache far out of proportion to its value — you are supposed to track and report every receipt. Airdrop tokens add another wrinkle: if an airdrop is worth ₹5,000 when it lands in your wallet and later drops to ₹500, you may owe tax on the value at receipt, not at sale. Nobody enjoys filing taxes on free tokens that lost 90% of their value, but that is how the framework works today.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. If free-crypto earnings ever become material for you, consider speaking with a chartered accountant who understands virtual digital assets.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. If free-crypto earnings ever become material for you, consider speaking with a chartered accountant who understands virtual digital assets.
 
 ## So Which One Is Worth Your Time?
 
@@ -98,7 +98,7 @@ Run through this list every time, no exceptions:
 For most Indian beginners, airdrops are the better option — they reward real activity you were going to do anyway, like using a wallet or testing a new app, and the payouts can be meaningfully larger. Faucets are safer and more predictable, but the amounts are so tiny that the time investment rarely makes sense. Whichever you choose, never pay a fee or share your seed phrase to claim anything — that is always a scam.
 
 **Do I have to pay tax in India on free crypto from faucets and airdrops?**
-Yes — crypto received for free, including faucet drips and airdrops, is treated as taxable income in India. In addition, any later gain when you sell or swap those tokens is taxed at 30% plus applicable surcharge and cess. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Yes — crypto received for free, including faucet drips and airdrops, is treated as taxable income in India. In addition, any later gain when you sell or swap those tokens is taxed at 30% plus applicable surcharge and cess. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 **How can I tell a fake airdrop or faucet scam in India?**
 The biggest red flags are the same for both: anyone asking for your seed phrase or private key, claims that require an upfront payment or deposit to unlock a reward, links shared in Telegram or WhatsApp groups, and lookalike websites with slightly misspelled domain names. Real airdrops come from a project's official channels, and real faucets never ask for your keys. When in doubt, skip it — legitimate opportunities never expire in ten minutes.

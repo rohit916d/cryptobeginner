@@ -81,7 +81,7 @@ If you hold ETH through an Indian exchange such as CoinDCX, WazirX or ZebPay, no
 
 The story is still worth understanding for three practical reasons. First, it corrects a common beginner assumption that a decentralised network means every part of it is evenly spread. Ethereum's validator set is large, yet block assembly has concentrated into very few hands — decentralisation is a spectrum, and different layers concentrate differently. Second, if you ever use DeFi apps directly from your own wallet, transaction ordering affects you personally: it is part of why a swap can execute at a slightly worse price than the one you saw, a cost sometimes described as slippage or MEV. Third, it explains headlines you will keep seeing — about relays, builders, inclusion lists and proposer-builder separation — in the language of one concrete example.
 
-None of this changes India's tax treatment, either. Gains from virtual digital assets are generally taxed at a flat 30% rate in India, and 1% tax deducted at source (TDS) applies on transfers in many situations, whether the asset sat on an exchange or in your own wallet. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+None of this changes India's tax treatment, either. Gains from virtual digital assets are generally taxed at a flat 30% rate in India, and 1% tax deducted at source (TDS) applies on transfers in many situations, whether the asset sat on an exchange or in your own wallet. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## What to Watch Next
 

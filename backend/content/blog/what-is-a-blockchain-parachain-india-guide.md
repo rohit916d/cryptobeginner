@@ -109,7 +109,7 @@ India has no dedicated law for parachains, crowdloans, or Polkadot specifically,
 
 First, buying and selling crypto in India generally happens through Indian exchanges that are registered with FIU-IND and complete KYC. If you buy DOT or a parachain token on such an exchange, the usual process — PAN verification, bank account linking, and UPI or bank transfer deposits — applies.
 
-Second, tax. Gains from selling or swapping crypto are generally taxed at a flat 30% in India, plus applicable surcharge and cess, and a 1% TDS may apply on transfers. Crowdloan rewards, airdrops, and tokens received for participating in a project are also generally treated as income when received. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Second, tax. Gains from selling or swapping crypto are generally taxed at a flat 30% in India, plus applicable surcharge and cess, and a 1% TDS may apply on transfers. Crowdloan rewards, airdrops, and tokens received for participating in a project are also generally treated as income when received. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 Third, be careful with the "free tokens" angle. Parachain projects sometimes promise tokens to crowdloan supporters or early users. In India, that promise is a common hook for scams: fake crowdloan pages, fake airdrop claim sites, and Telegram groups that ask you to "verify" your wallet by entering your seed phrase. A genuine project never asks for your seed phrase. If a page asks for it, close it immediately.
 

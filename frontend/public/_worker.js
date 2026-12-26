@@ -36,7 +36,7 @@ const REDIRECTS = {
   "/blog/what-is-crypto-slippage-why-your-trade-price-changes": "/blog/what-is-crypto-slippage-a-beginner-s-guide/",
   "/blog/what-is-dusting-attack-in-crypto-small-coin-scams-explained": "/blog/what-is-a-dusting-attack-india-guide/",
   "/blog/what-is-a-testnet-practice-crypto-without-real-money": "/blog/what-is-a-crypto-testnet-safe-practice-networks-explained/",
-  "/blog/what-is-a-crypto-memo-or-tag-the-missing-label": "/blog/how-to-buy-your-first-bitcoin-in-india/",
+  "/blog/what-is-a-crypto-memo-or-tag-the-missing-label": "/blog/what-is-a-crypto-wallet-address-a-beginner-s-guide/",
   "/blog/what-is-crypto-liquidity-market-depth-explained": "/blog/what-is-crypto-liquidity-a-beginner-s-guide/",
   "/blog/what-is-gas-fee-in-crypto-transaction-costs-explained": "/blog/what-is-gas-fee-in-crypto-fees-explained-simply/",
   "/blog/what-is-crypto-public-key-cryptography-explained": "/blog/what-is-a-public-key-india-guide/",
@@ -97,9 +97,32 @@ export default {
       return Response.redirect(url.toString(), 301);
     }
 
-    if (url.pathname === "/sitemap.xml" || url.pathname.startsWith("/api/")) {
+    if (url.pathname === "/feed.xml" || url.pathname.startsWith("/api/")) {
       const target = BACKEND + url.pathname + url.search;
       return fetch(target, request);
+    }
+
+    if (url.pathname === "/sitemap.xml") {
+      // Backend sitemap is built from the DB and still lists the 28
+      // redirecting duplicate-variant URLs above; strip them so the
+      // sitemap only contains canonical 200 URLs. Fail open to original.
+      try {
+        const res = await fetch(BACKEND + "/sitemap.xml", request);
+        if (!res.ok) return res;
+        let xml = await res.text();
+        for (const path of Object.keys(REDIRECTS)) {
+          const loc = `https://cryptobeginner.in${path}`;
+          xml = xml.replace(
+            new RegExp(`<url>\\s*<loc>${loc.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}/?</loc>[\\s\\S]*?</url>\\s*`, "g"),
+            ""
+          );
+        }
+        const headers = new Headers(res.headers);
+        headers.delete("content-length");
+        return new Response(xml, { status: res.status, headers });
+      } catch (e) {
+        return fetch(BACKEND + "/sitemap.xml", request);
+      }
     }
 
     const redirectPath = url.pathname.length > 1 ? url.pathname.replace(/\/+$/, "") : url.pathname;

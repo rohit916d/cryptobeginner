@@ -59,7 +59,7 @@ Example: you hold ETH on a centralised exchange, withdraw it to your wallet, and
 
 Every swap also carries gas costs plus, on the centralised side, trading fees and 1% TDS on crypto transfers. A better price can offset some friction, but not the tax rules: every swap is a transfer of a virtual digital asset, taxed the same on a centralised exchange, a DEX, or an aggregator.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## The Risks Beginners Must Understand
 

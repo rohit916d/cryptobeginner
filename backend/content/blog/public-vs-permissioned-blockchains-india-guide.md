@@ -96,7 +96,7 @@ These questions cut through most marketing, whether the pitch comes from a gloss
 
 ## The Tax Angle for Indian Users
 
-Permissioned blockchains rarely create tax events for individuals, because there is no coin to buy or sell. Public-blockchain crypto is different. In India, gains on crypto (virtual digital assets) are taxed at 30%, and 1% TDS applies on transfers above the applicable threshold, with no set-off of losses against other income. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing, and keep records of every buy, sell, and swap in INR terms.
+Permissioned blockchains rarely create tax events for individuals, because there is no coin to buy or sell. Public-blockchain crypto is different. In India, gains on crypto (virtual digital assets) are taxed at 30%, and 1% TDS applies on transfers above the applicable threshold, with no set-off of losses against other income. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing, and keep records of every buy, sell, and swap in INR terms.
 
 ## Conclusion: Two Tools, Two Jobs
 

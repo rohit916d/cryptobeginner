@@ -93,7 +93,7 @@ Enforcement news about a platform you use is unsettling, even when the allegatio
 
 **Keep records of everything.** If you trade crypto in India, keep a simple record of every deposit, trade and withdrawal — dates, amounts in rupees, and the platform used. This matters for tax filing, and it matters even more if a platform you use ever faces an investigation: clear records are the fastest way to show your own transactions were ordinary.
 
-**Remember the Indian tax picture.** None of this changes how crypto is taxed in India. Gains on crypto are taxed at a flat 30%, plus a 1% TDS on transfers above the threshold, and losses cannot be set off against other income. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+**Remember the Indian tax picture.** None of this changes how crypto is taxed in India. Gains on crypto are taxed at a flat 30%, plus a 1% TDS on transfers above the threshold, and losses cannot be set off against other income. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## What Happens Next
 

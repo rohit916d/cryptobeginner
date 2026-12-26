@@ -117,7 +117,7 @@ There is no India-specific restaking product, and Indian exchanges do not offer 
 
 Tax is the other India-specific point. Any rewards you earn from restaking are crypto income. Under India's current rules, gains from transferring virtual digital assets are taxed at a flat 30%, plus applicable surcharge and cess, and a 1% TDS applies on transfers above the threshold. You cannot set off crypto losses against other income, and you cannot carry crypto losses forward. Restaking rewards, LRT swaps, and unstaking events can each create a taxable event, so keep a record of every transaction — date, platform, amounts, and the INR value at the time.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 Indian users should also watch for two practical traps. First, many restaking platforms ask you to connect a wallet and approve transactions — a fake website that looks identical to the real one can drain your wallet with one approval. Always reach a platform from its official link, never from a message, advertisement, or search result you have not verified. Second, "restaking points" and "airdrop" promotions are a favourite cover for scams in India, often spread through Telegram and WhatsApp groups promising guaranteed returns. No legitimate restaking service guarantees returns.
 

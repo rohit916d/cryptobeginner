@@ -12,7 +12,7 @@ faqs:
   - question: "Is WBTC the same as real Bitcoin?"
     answer: "No. WBTC is a separate token on Ethereum whose value is intended to track Bitcoin because each WBTC is backed by Bitcoin held by a custodian. Holding WBTC means trusting that backing, the custodian, and the smart contracts involved. Real Bitcoin held in your own wallet on the Bitcoin network does not carry those extra layers of trust."
   - question: "How are wrapped tokens taxed in India?"
-    answer: "Wrapping, unwrapping, or swapping into a wrapped token can involve a transfer, so Indian users should keep records of dates, amounts, and values in INR for every step. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "Wrapping, unwrapping, or swapping into a wrapped token can involve a transfer, so Indian users should keep records of dates, amounts, and values in INR for every step. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
 ---
 
 # What Are Wrapped Tokens? WBTC Explained for Beginners
@@ -94,7 +94,7 @@ This table contains the single most important lesson of this guide: a wrapped to
 
 Most Indian beginners will first encounter wrapped tokens inside a wallet or a DeFi app rather than on a regular exchange order book, where you normally trade the original coins against INR after depositing through UPI or bank transfer. If an app shows WBTC instead of BTC, that is your signal that you are dealing with the Ethereum representation, not Bitcoin itself.
 
-Tax and records need care. Wrapping, unwrapping, and swapping between a coin and its wrapped version can involve transfers, and transfers are where Indian tax rules bite. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. Keep a record of every step — date, amount, value in INR, sending and receiving addresses, and fees — because reconstructing a wrap-and-swap trail months later from memory is nearly impossible, and gains on crypto transfers are generally taxed at a flat 30% with losses that cannot be set off in the usual way.
+Tax and records need care. Wrapping, unwrapping, and swapping between a coin and its wrapped version can involve transfers, and transfers are where Indian tax rules bite. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. Keep a record of every step — date, amount, value in INR, sending and receiving addresses, and fees — because reconstructing a wrap-and-swap trail months later from memory is nearly impossible, and gains on crypto transfers are generally taxed at a flat 30% with losses that cannot be set off in the usual way.
 
 Finally, beware of fake wrapped tokens. Anyone can create a token and name it "WBTC" on a decentralised exchange. Before interacting with any wrapped asset, verify the contract address from the project's official documentation and check that the token in your wallet is the genuine one, not a copycat with the same name and logo.
 
@@ -114,7 +114,7 @@ No. WBTC is a separate token on Ethereum whose value is intended to track Bitcoi
 
 ### How are wrapped tokens taxed in India?
 
-Wrapping, unwrapping, or swapping into a wrapped token can involve a transfer, so Indian users should keep records of dates, amounts, and values in INR for every step. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Wrapping, unwrapping, or swapping into a wrapped token can involve a transfer, so Indian users should keep records of dates, amounts, and values in INR for every step. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Conclusion
 

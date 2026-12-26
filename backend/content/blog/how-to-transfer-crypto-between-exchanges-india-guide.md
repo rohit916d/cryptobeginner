@@ -10,7 +10,7 @@ faqs:
   - question: "How long does it take to transfer crypto between exchanges?"
     answer: "It depends on the network and how many confirmations the receiving exchange requires. Fast networks can credit a deposit within a few minutes, while Bitcoin transfers often take longer, especially when the network is busy. Always wait for the receiving exchange to show the deposit as confirmed before assuming anything has gone wrong."
   - question: "Is transferring crypto between my own exchanges taxable in India?"
-    answer: "Moving crypto between two accounts that both belong to you is a transfer, not a sale, so it does not by itself create a taxable gain. Tax applies when you sell or exchange crypto for value. Keep records of every transfer anyway, because you will need a clear trail of purchase prices and movements when you file. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "Moving crypto between two accounts that both belong to you is a transfer, not a sale, so it does not by itself create a taxable gain. Tax applies when you sell or exchange crypto for value. Keep records of every transfer anyway, because you will need a clear trail of purchase prices and movements when you file. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
   - question: "What happens if I choose the wrong network for a transfer?"
     answer: "Your crypto may arrive at an address the receiving exchange cannot credit, or it may be effectively stranded on a network the platform does not support. Recovery is sometimes possible with the exchange's help, but it is never guaranteed and can take a long time. This is why matching the network on both sides and sending a small test transfer first are so important."
 ---
@@ -92,7 +92,7 @@ A transfer between exchanges has one main cost: the withdrawal fee charged by th
 
 Timing varies by network. Some networks confirm in minutes; Bitcoin can take considerably longer when busy, and each exchange adds its own confirmation requirement before crediting. A transfer that is "still processing" after twenty minutes is often normal, not lost. Check the status with the TXID on a block explorer before worrying.
 
-One India-specific point: moving crypto between your own exchange accounts is a transfer, not a sale, so it does not itself trigger the tax on gains. Tax applies when you sell or swap crypto for value. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. Keeping clean transfer records is what lets you prove which movements were transfers and which were sales.
+One India-specific point: moving crypto between your own exchange accounts is a transfer, not a sale, so it does not itself trigger the tax on gains. Tax applies when you sell or swap crypto for value. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. Keeping clean transfer records is what lets you prove which movements were transfers and which were sales.
 
 ## Safety Rules for Every Exchange-to-Exchange Transfer
 
@@ -114,7 +114,7 @@ It depends on the network and how many confirmations the receiving exchange requ
 
 ### Is transferring crypto between my own exchanges taxable in India?
 
-Moving crypto between two accounts that both belong to you is a transfer, not a sale, so it does not by itself create a taxable gain. Tax applies when you sell or exchange crypto for value. Keep records of every transfer anyway, because you will need a clear trail of purchase prices and movements when you file. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Moving crypto between two accounts that both belong to you is a transfer, not a sale, so it does not by itself create a taxable gain. Tax applies when you sell or exchange crypto for value. Keep records of every transfer anyway, because you will need a clear trail of purchase prices and movements when you file. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ### What happens if I choose the wrong network for a transfer?
 

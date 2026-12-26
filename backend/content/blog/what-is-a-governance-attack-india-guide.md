@@ -142,7 +142,7 @@ Second, if you vote, vote carefully. Read the proposal description, check how lo
 
 Third, be careful with airdrop claim pages and governance links shared in Telegram and WhatsApp groups. Attackers sometimes use fake governance votes as bait, linking to pages that drain wallets instead. Always reach a project's voting page from its official website or official social media account, never from a forwarded message.
 
-Finally, keep records. If you buy, sell, or receive governance tokens, note the dates and amounts. Under Indian tax rules, crypto gains are taxed at 30% and a 1% TDS applies on transfers, with no set-off of losses against other income. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Finally, keep records. If you buy, sell, or receive governance tokens, note the dates and amounts. Under Indian tax rules, crypto gains are taxed at 30% and a 1% TDS applies on transfers, with no set-off of losses against other income. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Governance Is Still Worth Having
 

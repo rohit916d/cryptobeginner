@@ -12,7 +12,7 @@ faqs:
   - question: "Can I earn a living by walking with a move-to-earn app?"
     answer: "No. Move-to-earn rewards are designed as a small incentive to move more, not as an income source. Daily earning caps, repair costs, withdrawal fees, and swings in the reward token's value keep most users' earnings very small. Treat it as a fitness nudge that sometimes pays a little, never as a job, a salary, or a way to pay bills."
   - question: "Do I have to pay tax on move-to-earn rewards in India?"
-    answer: "In most cases, yes. Rewards you receive generally count as income, and selling them later can trigger the flat 30% tax on virtual digital asset transfers plus 1% TDS on the sale. Keep a record of every reward — the date, the token, and its rupee value at the time — so you can report it correctly. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "In most cases, yes. Rewards you receive generally count as income, and selling them later can trigger the flat 30% tax on virtual digital asset transfers plus 1% TDS on the sale. Keep a record of every reward — the date, the token, and its rupee value at the time — so you can report it correctly. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
 ---
 
 Your phone already counts your steps. Now imagine an app that pays you in crypto for every walk you take. That is the promise of move-to-earn crypto: turn your daily movement into digital tokens. The idea spread quickly in India, where morning walks, evening strolls, and fitness challenges are already part of daily life. It sounds like free money for something you do anyway — and in its simplest form, it can be a fun nudge to move more. But the rewards are usually far smaller than the advertisements suggest, some apps ask you to pay before you can earn anything, and scammers have built fake versions designed to steal your money or your data. This guide explains what move-to-earn crypto is, how it works, what you can realistically expect in India, and how to stay safe.
@@ -128,7 +128,7 @@ Rewards you receive generally count as income when you receive them, and selling
 
 When you convert tokens into rupees, use an exchange that is registered with FIU-IND and accepts INR deposits and withdrawals through UPI or bank transfer. Avoid converting through unknown Telegram contacts or cash deals — those are common scam routes, and they leave you with no record of the transaction.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 One more practical point: move-to-earn apps collect your location data continuously. Under India's data protection rules, you have the right to know what an app collects, but enforcement against an overseas app is difficult in practice. The simplest protection is to only grant location access while using the app, and to remove apps you no longer use.
 
@@ -144,7 +144,7 @@ No. Move-to-earn rewards are designed as a small incentive to move more, not as 
 
 **Do I have to pay tax on move-to-earn rewards in India?**
 
-In most cases, yes. Rewards you receive generally count as income, and selling them later can trigger the flat 30% tax on virtual digital asset transfers plus 1% TDS on the sale. Keep a record of every reward — the date, the token, and its rupee value at the time — so you can report it correctly. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+In most cases, yes. Rewards you receive generally count as income, and selling them later can trigger the flat 30% tax on virtual digital asset transfers plus 1% TDS on the sale. Keep a record of every reward — the date, the token, and its rupee value at the time — so you can report it correctly. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## The Bottom Line
 

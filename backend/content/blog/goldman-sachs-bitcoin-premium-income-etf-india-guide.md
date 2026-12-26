@@ -77,7 +77,7 @@ First, **read past the product name**. "Premium income" sounds calm; the underly
 
 Second, **a filing is not a launch**. Eight months of registration, seven delays, and then withdrawal a day before effectiveness — the same pattern can apply to any announced crypto product, exchange feature or fund, in any country. Wait for the product to actually exist, with published fees and terms, before treating it as real.
 
-Third, **mind the Indian tax frame for what you do hold**. If you sell, swap or otherwise transfer crypto in India, gains from virtual digital assets are generally taxed at a flat 30% rate, and 1% TDS applies on transfers in many situations. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. How foreign ETF distributions or gains are taxed for an Indian resident is a separate matter from domestic crypto transfers, and it is worth getting proper advice rather than assuming the same rules apply.
+Third, **mind the Indian tax frame for what you do hold**. If you sell, swap or otherwise transfer crypto in India, gains from virtual digital assets are generally taxed at a flat 30% rate, and 1% TDS applies on transfers in many situations. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. How foreign ETF distributions or gains are taxed for an Indian resident is a separate matter from domestic crypto transfers, and it is worth getting proper advice rather than assuming the same rules apply.
 
 ## Conclusion
 

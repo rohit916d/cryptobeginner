@@ -76,7 +76,7 @@ Volatility is not only about the headline price. It quietly changes what a trade
 
 First, the spread — the gap between buying and selling prices on platforms such as CoinDCX, WazirX, or ZebPay — can widen during fast moves. Second, slippage can occur: the price you finally get can differ from the price shown when you tapped, because trades ahead of you moved the market in between.
 
-Third, the usual charges still apply on top: exchange trading fees, network fees on withdrawals, and taxes. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. In India, gains on crypto transfers are generally taxed at a flat 30%, and 1% TDS applies on sale consideration in many cases, so frequent reacting to every swing also creates frequent taxable events and records to maintain.
+Third, the usual charges still apply on top: exchange trading fees, network fees on withdrawals, and taxes. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. In India, gains on crypto transfers are generally taxed at a flat 30%, and 1% TDS applies on sale consideration in many cases, so frequent reacting to every swing also creates frequent taxable events and records to maintain.
 
 ## Calm Habits That Help Beginners Handle Volatility
 

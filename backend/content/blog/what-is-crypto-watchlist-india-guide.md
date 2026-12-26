@@ -106,7 +106,7 @@ A watchlist by itself has no tax consequence in India, because no transaction ha
 
 When real transactions do happen, Indian rules are strict, so keeping records from the start matters. Note the date, asset, quantity, price in INR, fees and the exchange used for every transaction. Your watchlist notes can even help you remember why you were interested in an asset, but they are not a substitute for official exchange statements.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. If your situation involves anything beyond simple buying and selling, speaking to a qualified tax professional in India is a sensible step.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. If your situation involves anything beyond simple buying and selling, speaking to a qualified tax professional in India is a sensible step.
 
 ## A Calm Weekly Watchlist Routine
 

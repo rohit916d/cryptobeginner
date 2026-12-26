@@ -8,7 +8,7 @@ cover_image: "/covers/trading-basics.jpg"
 created_at: "2026-11-28T21:25:00+00:00"
 faqs:
   - question: "Is copy trading legal in India?"
-    answer: "There is no dedicated Indian law on crypto copy trading as of late 2026. What matters is where you do it: use an exchange registered with India's Financial Intelligence Unit (FIU-IND), keep records of every trade, and remember that profits from crypto transfers are taxed at a flat 30% plus 1% TDS on transfers. Copy trading does not change your tax duties at all. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "There is no dedicated Indian law on crypto copy trading as of late 2026. What matters is where you do it: use an exchange registered with India's Financial Intelligence Unit (FIU-IND), keep records of every trade, and remember that profits from crypto transfers are taxed at a flat 30% plus 1% TDS on transfers. Copy trading does not change your tax duties at all. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
   - question: "Can you lose money with copy trading?"
     answer: "Yes — easily. Copy trading copies the trader's losses exactly as it copies their wins. Past performance is not a promise of future results, and a trader who did well last month can have a bad month next. You can also lose more than expected through slippage, fees, and leverage the trader uses. Never copy trade with money you cannot afford to lose."
   - question: "How much money do I need to start copy trading?"
@@ -115,7 +115,7 @@ Copy trading in India sits in a grey area. There is no dedicated Indian law that
 - **No SEBI-registered copy-trading service exists for crypto in India.** SEBI regulates registered investment advisers and research analysts for securities — crypto copy traders are not in that framework. Anyone claiming SEBI approval for a crypto copy-trading service is misrepresenting their status.
 - **UPI deposits have limits.** If you fund your account via UPI, remember that banks may set daily limits, and some banks decline crypto-related transfers. Have a backup payment method ready.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## A 5-Minute Check Before You Copy Anyone
 

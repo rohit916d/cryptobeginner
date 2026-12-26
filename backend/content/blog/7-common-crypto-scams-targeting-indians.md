@@ -6,6 +6,7 @@ read_time: 8
 author: Crypto Beginner Editorial Team
 cover_image: "/covers/security.jpg"
 created_at: "2026-09-29T21:30:00+00:00"
+updated_at: "2026-12-21"
 faqs:
   - question: "I already sent crypto to a scammer. Can I get it back?"
     answer: "Unfortunately, crypto transactions are usually irreversible — once sent, coins cannot be recalled by any bank or exchange. Your best move is to act fast: report the fraud on India's National Cyber Crime portal (cybercrime.gov.in) or call the helpline 1930, and file a complaint with your local cyber cell. Also report the scammer's wallet address and any Telegram/WhatsApp numbers to the platform and to your exchange. If the scammer used an Indian exchange account, authorities may be able to freeze it."

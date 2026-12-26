@@ -95,7 +95,7 @@ Binance and OKX are among the most widely used offshore exchanges for Indian tra
 
 **This does not change Indian crypto rules.** Nothing about a Colorado court order changes the position in India: crypto is not legal tender, trading on offshore exchanges carries its own FEMA questions, and the 30% tax plus 1% TDS framework still applies to gains. What the case does change is the risk picture for anyone using an offshore exchange — a foreign court can reach into your account without your government being involved at all.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## The Bottom Line
 

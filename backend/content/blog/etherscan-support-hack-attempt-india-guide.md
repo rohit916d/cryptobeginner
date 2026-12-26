@@ -91,7 +91,7 @@ What does change is how you treat messages that claim to come from Etherscan or 
 - **Review your wallet approvals.** If you have ever connected your wallet to a site you no longer trust, revoke the approval. This site has covered how to check approvals before; a support-system scare is a good reminder to do it.
 - **Watch your email for phishing, not just your wallet.** The Coinone and Plotline cases both exposed names and email addresses. The practical consequence of that kind of exposure is a wave of convincing scam emails in the weeks that follow, not an immediate theft.
 
-On the money side, there is no tax angle to this story and no change to the rules: crypto gains in India remain taxed at a flat 30% with 1% TDS on covered transfers, and losses cannot be set off against other income. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+On the money side, there is no tax angle to this story and no change to the rules: crypto gains in India remain taxed at a flat 30% with 1% TDS on covered transfers, and losses cannot be set off against other income. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## What Etherscan Has Not Said
 

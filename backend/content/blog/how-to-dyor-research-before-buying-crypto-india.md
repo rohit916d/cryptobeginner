@@ -1,7 +1,7 @@
 ---
 title: "How to Do Your Own Research (DYOR) Before Buying Any Crypto"
 category: "Security"
-excerpt: "Learn how to research any cryptocurrency before buying it — a practical DYOR checklist for Indian beginners covering team, tokenomics, scams, and India-specific red flags."
+excerpt: "Learn how to research any cryptocurrency before buying it — a practical DYOR checklist for Indian beginners covering team, tokenomics, scams, and…"
 read_time: 8
 author: Crypto Beginner Editorial Team
 cover_image: "/covers/blockchain.jpg"
@@ -105,7 +105,7 @@ Before buying from India, add these checks:
 - **INR exit path:** Can you convert it back to INR easily? Some tokens are easy to buy but hard to sell in India.
 - **Tax impact:** Remember that India taxes crypto profits at 30% (plus applicable surcharge and cess) with 1% TDS on transfers, and losses cannot be offset. Research includes doing the maths on whether a trade even makes sense after tax.
 
-> **Tax note:** crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+> **Tax note:** crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Step 8: Compare With Competitors
 

@@ -12,7 +12,7 @@ faqs:
   - question: "What is the difference between SMA and EMA in crypto?"
     answer: "A simple moving average (SMA) gives every price in its window equal weight, so it moves slowly and steadily. An exponential moving average (EMA) gives recent prices more weight, so it reacts faster to a sudden move. Beginners usually start with the SMA because it is easier to understand, and move to the EMA only after they are comfortable reading charts. Neither is better in every situation — the faster EMA also gives more false signals in choppy markets."
   - question: "Can a moving average help me decide when to buy crypto in India?"
-    answer: "A moving average can help you understand the trend, but it cannot tell you when to buy or sell, and it should never be used on its own. Any trade you make on an Indian exchange is taxed at a flat 30% on gains with 1% TDS, and losses cannot be set off against other gains. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "A moving average can help you understand the trend, but it cannot tell you when to buy or sell, and it should never be used on its own. Any trade you make on an Indian exchange is taxed at a flat 30% on gains with 1% TDS, and losses cannot be set off against other gains. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
 ---
 
 Open any crypto chart on an Indian exchange and you will see a smooth coloured line winding through the jagged price candles. That line is a moving average — one of the oldest and most widely used tools in trading. It does not predict the future, it does not pick winners, and it will not make you rich. What it does, quietly and reliably, is turn a noisy price chart into a readable trend. This guide explains what a moving average is, how it is calculated, the difference between SMA and EMA, the crossovers traders talk about, and — just as importantly — what moving averages cannot do.
@@ -87,7 +87,7 @@ This is the section that matters most. Moving averages are popular precisely bec
 
 **They say nothing about why.** A moving average cannot tell you whether a price moved because of a genuine change, a rumour, a large seller, or a thin market on a quiet Sunday. It cannot distinguish a healthy pullback from the start of a collapse. It is a summary of prices, not an explanation of them.
 
-**They are not a strategy.** "Buy when the price crosses above the 50-day average" is not a plan — it is a sentence. A real plan also covers how much to risk, when to exit, what fees and taxes apply, and what to do when the signal is wrong. In India, that last part matters more than most beginners realise: every profitable sale is taxed at a flat 30% with 1% TDS, losses cannot be set off against other gains, and frequent trading multiplies both the tax paperwork and the trading costs. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+**They are not a strategy.** "Buy when the price crosses above the 50-day average" is not a plan — it is a sentence. A real plan also covers how much to risk, when to exit, what fees and taxes apply, and what to do when the signal is wrong. In India, that last part matters more than most beginners realise: every profitable sale is taxed at a flat 30% with 1% TDS, losses cannot be set off against other gains, and frequent trading multiplies both the tax paperwork and the trading costs. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Moving Averages on Indian Exchanges
 
@@ -120,7 +120,7 @@ A moving average is the average closing price of a crypto asset over a set numbe
 A simple moving average (SMA) gives every price in its window equal weight, so it moves slowly and steadily. An exponential moving average (EMA) gives recent prices more weight, so it reacts faster to a sudden move. Beginners usually start with the SMA because it is easier to understand, and move to the EMA only after they are comfortable reading charts. Neither is better in every situation — the faster EMA also gives more false signals in choppy markets.
 
 **Can a moving average help me decide when to buy crypto in India?**
-A moving average can help you understand the trend, but it cannot tell you when to buy or sell, and it should never be used on its own. Any trade you make on an Indian exchange is taxed at a flat 30% on gains with 1% TDS, and losses cannot be set off against other gains. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+A moving average can help you understand the trend, but it cannot tell you when to buy or sell, and it should never be used on its own. Any trade you make on an Indian exchange is taxed at a flat 30% on gains with 1% TDS, and losses cannot be set off against other gains. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## The Bottom Line
 

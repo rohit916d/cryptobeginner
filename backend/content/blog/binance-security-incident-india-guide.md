@@ -1,7 +1,7 @@
 ---
 title: "Binance Security Incident: What Indian Users Should Know"
 category: "Security"
-excerpt: "Binance reported a security incident on 30 October 2026, froze billions in assets and paused withdrawals. What happened, what it means for Indian users, and how to check your funds."
+excerpt: "Binance reported a security incident on 30 October 2026, froze billions in assets and paused withdrawals. What happened, what it means for Indian users, and…"
 read_time: 11
 author: Crypto Beginner Editorial Team
 cover_image: "/covers/security.jpg"
@@ -56,7 +56,7 @@ Binance is a foreign exchange. It is not one of the FIU-IND registered Indian ex
 
 **Can I still access my funds?** During the suspension, deposits and withdrawals were paused, so the answer during the incident window was no — not until Binance reopened them. Binance said user funds were safe and that losses would be covered, but a paused withdrawal window is itself a real inconvenience, and for traders with open positions it can be costly. Check Binance's official status page and announcements rather than social-media rumours for the current state of withdrawals.
 
-**Does the 30% tax and 1% TDS change anything here?** No. India's crypto tax rules — a flat 30% tax on gains from virtual digital assets, plus 1% TDS on many transactions — apply to your trades and transfers regardless of which exchange you use. An exchange security incident does not change your tax obligations, and a loss caused by an exchange incident is not the same thing as a trading loss for tax purposes. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+**Does the 30% tax and 1% TDS change anything here?** No. India's crypto tax rules — a flat 30% tax on gains from virtual digital assets, plus 1% TDS on many transactions — apply to your trades and transfers regardless of which exchange you use. An exchange security incident does not change your tax obligations, and a loss caused by an exchange incident is not the same thing as a trading loss for tax purposes. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 **What about FEMA and cross-border rules?** This incident is a security event, not an enforcement action, so it is a different kind of story from the ED's October 2026 searches into alleged unauthorised cross-border transfers. But the two stories share a lesson: using a foreign platform adds layers — foreign-exchange rules, the platform's own jurisdiction, and the practical difficulty of recourse if something goes wrong — that a domestic, FIU-registered exchange does not. That does not make foreign platforms unusable, but it does make it worth understanding exactly how your funds get there and back.
 

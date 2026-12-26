@@ -123,7 +123,7 @@ There is nothing wrong with being curious about automation, as long as you treat
 
 Automation does not change your tax duties — it multiplies the paperwork. Every time a bot sells crypto at a profit, that gain is taxed at a flat 30% under Indian rules, with no set-off against losses and no benefit for holding period. A busy bot can easily generate hundreds of taxable transactions in a month, and each one belongs in your records for Schedule VDA when you file your income tax return. The 1% TDS deducted on transfers also applies, and you should reconcile it against your Form 26AS or AIS.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 Before running any bot, decide how you will keep records: export your exchange's trade history regularly, save it outside the exchange, and keep a simple note of the bot's strategy and settings. If record-keeping sounds like too much work, that is itself a useful signal — a bot that creates a tax mess you cannot track is not worth running.
 

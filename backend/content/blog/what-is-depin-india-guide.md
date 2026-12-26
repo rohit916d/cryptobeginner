@@ -101,7 +101,7 @@ DePIN projects can sound like free money. They are not. Before spending a rupee 
 
 **Regulatory uncertainty in India.** Crypto income in India is taxed at a flat 30% on gains, with 1% TDS on transfers, and losses cannot be set off against gains. Any tokens you earn from a DePIN network count as income, and you need proper records of what you earned and when.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## DePIN in India: What to Know
 
@@ -154,4 +154,4 @@ For Indian beginners, the best approach is to treat DePIN as a topic to learn be
 
 ---
 
-*Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.*
+*Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.*

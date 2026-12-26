@@ -116,7 +116,7 @@ Before you sign a transaction, connect your wallet to a site, or approve a token
 
 Every crypto transfer in India is a taxable event under the current rules: gains are taxed at a flat 30% and a 1% TDS applies to many transfers. Keep a simple record of every buy, sell, swap, and transfer — date, coin, amount, price in rupees, and the exchange or wallet involved. Good records are also your evidence if you ever need to report a fraud.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ### 6. Know how to report fraud
 

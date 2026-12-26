@@ -12,7 +12,7 @@ faqs:
   - question: "What happens if my crypto card stops working in India?"
     answer: "A card issued by a foreign provider can be restricted or deactivated without warning, and any balance held with that provider may be hard to recover quickly. That is why beginners should never load large amounts onto an offshore card or treat it as a bank account. Keep records of every deposit and payment, and keep most of your crypto in a wallet or on a platform you can access independently of the card."
   - question: "Do I have to pay tax when I spend crypto with a card in India?"
-    answer: "Spending crypto is generally treated as disposing of it, which can trigger tax on any gain, and India's crypto tax framework applies a flat 30% rate on gains with 1% TDS on many transfers, with no set-off of losses. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing, and keep a record of every card payment."
+    answer: "Spending crypto is generally treated as disposing of it, which can trigger tax on any gain, and India's crypto tax framework applies a flat 30% rate on gains with 1% TDS on many transfers, with no set-off of losses. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing, and keep a record of every card payment."
 ---
 
 **Short answer:** there is no RBI-licensed crypto card issued in India. The cards some Indian residents use are offshore prepaid cards funded with crypto, and as of November 2026 the RBI and FIU are examining them closely — which means balances on such cards carry regulatory, tax-reporting and sudden-freeze risks that a normal Indian bank debit card does not.
@@ -100,7 +100,7 @@ For most Indian beginners, the second and third rows are the practical, complian
 
 Every time you spend crypto — including through a card — you are generally disposing of it. That matters because India taxes crypto gains at a flat 30%, with 1% TDS applying to many transfers, and losses cannot be set off against other income. A card payment that converts stablecoins may produce little or no gain, since stablecoins are designed to hold their value, but the transaction still needs recording, and any gain on other coins spent through a card is taxable in the same way as a sale on an exchange.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 There is a second tax risk specific to cards: if payments bypass Indian platforms entirely, the 1% TDS that would normally be deducted may never be collected, and the income may never appear in your tax records. That does not make the tax go away — it makes the eventual correction messier. Keep a simple spreadsheet of every card-funded payment, with the date, the coin spent, the amount, and the rupee value at the time, so your tax filing matches reality.
 
@@ -146,7 +146,7 @@ A card issued by a foreign provider can be restricted or deactivated without war
 
 ### Do I have to pay tax when I spend crypto with a card in India?
 
-Spending crypto is generally treated as disposing of it, which can trigger tax on any gain, and India's crypto tax framework applies a flat 30% rate on gains with 1% TDS on many transfers, with no set-off of losses. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing, and keep a record of every card payment.
+Spending crypto is generally treated as disposing of it, which can trigger tax on any gain, and India's crypto tax framework applies a flat 30% rate on gains with 1% TDS on many transfers, with no set-off of losses. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing, and keep a record of every card payment.
 
 ## Keep Learning
 

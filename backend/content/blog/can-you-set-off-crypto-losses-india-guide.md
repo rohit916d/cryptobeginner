@@ -37,7 +37,7 @@ The same section states the loss rule in plain terms. If a transfer results in a
 
 A second rule runs alongside this one. On most sales on Indian exchanges such as CoinDCX, WazirX, and ZebPay, 1% TDS is deducted on the sale consideration under Section 194S and later appears as a credit in your Form 26AS and Annual Information Statement. TDS is not the final tax — it is an advance collection that is adjusted against your total tax liability when you file.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## A Worked Rupee Example
 

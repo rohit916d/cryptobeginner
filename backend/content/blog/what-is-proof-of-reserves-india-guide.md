@@ -85,7 +85,7 @@ If an exchange refuses to publish any proof of reserves, will not identify its w
 
 For Indian beginners, proof of reserves sits alongside a few India-specific checks. First, prefer platforms registered with FIU-IND, since registration brings identity verification and reporting obligations. Second, remember that transparency reports do not change your tax duties: gains from selling or swapping crypto are taxed at a flat 30%, and 1% TDS applies on transfers as per current rules, whether or not the exchange publishes reserves.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 Third, keep your own records regardless of any report. Download your trade history and statements regularly, and save deposit and withdrawal confirmations. If a platform ever restricts withdrawals, your own records are what help you prove what you held, reconcile TDS credits in your AIS and Form 26AS, and file your Schedule VDA correctly.
 

@@ -89,7 +89,7 @@ Most Indian beginners meet custody indirectly, through their exchange. Here is a
 
 **5. Keep your own records.** Whether your crypto sits with an exchange, a custodian, or your own wallet, you still need transaction records for tax filing. Download statements regularly, note purchase and sale dates, and keep them backed up.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Custodian, Self-Custody, or Exchange: Which Fits You?
 

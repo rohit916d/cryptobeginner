@@ -129,7 +129,7 @@ Using CeFi does not change your tax obligations — it usually makes them easier
 
 Keep your own records too: download your trade history and TDS certificates regularly, and report every transfer in Schedule VDA of your income tax return.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Is CeFi Right for You?
 

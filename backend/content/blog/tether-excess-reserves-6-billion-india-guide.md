@@ -13,7 +13,7 @@ faqs:
   - question: "Does a smaller excess reserve mean USDT is no longer backed?"
     answer: "Not by itself. A positive excess reserve means reported assets still exceed reported liabilities, and Tether says USDT remains fully backed and over-collateralised. The concern analysts raise is different: part of the reserve sits in assets whose prices move, such as Bitcoin and gold, so the size of the cushion can shrink quickly in a market selloff, and the latest figure is a company statement rather than an independently attested report."
   - question: "What should USDT users in India keep in mind?"
-    answer: "USDT is issued by a private company and is not guaranteed by the Reserve Bank of India or the Indian government, even when it is traded on an Indian exchange. Indian tax rules also still apply: gains from virtual digital assets are taxed at a flat 30% with 1% TDS on transfers above the threshold. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "USDT is issued by a private company and is not guaranteed by the Reserve Bank of India or the Indian government, even when it is traded on an Indian exchange. Indian tax rules also still apply: gains from virtual digital assets are taxed at a flat 30% with 1% TDS on transfers above the threshold. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
 ---
 
 # Tether Excess Reserves Fall to $6B: USDT Safety Guide
@@ -75,7 +75,7 @@ First, trading USDT on an Indian exchange does not make it an Indian-regulated d
 
 Second, the price you see in rupees mixes two things: whether USDT is holding its one-dollar peg globally, and the local premium or discount in the Indian market. A USDT price of, say, ₹95 when the dollar is around ₹90 does not by itself mean the peg has broken; it usually reflects local demand and the cost of moving money. Checking the global dollar price of USDT, not just the rupee price, is how you tell a peg problem from a local premium.
 
-Third, taxes apply as usual. Selling USDT for rupees, or swapping it for another crypto asset, is a transfer of a virtual digital asset for Indian tax purposes: gains are taxed at a flat 30%, losses cannot be set off against other income, and 1% TDS applies on sell and transfer transactions above the threshold limits. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. Keeping complete records of purchase price, sale price and dates matters for every stablecoin trade, including ones that feel like simply "parking" money.
+Third, taxes apply as usual. Selling USDT for rupees, or swapping it for another crypto asset, is a transfer of a virtual digital asset for Indian tax purposes: gains are taxed at a flat 30%, losses cannot be set off against other income, and 1% TDS applies on sell and transfer transactions above the threshold limits. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. Keeping complete records of purchase price, sale price and dates matters for every stablecoin trade, including ones that feel like simply "parking" money.
 
 ## A Calm Checklist for Reading Stablecoin Headlines
 
@@ -102,7 +102,7 @@ Excess reserves are the amount by which Tether's reserve assets exceed its liabi
 Not by itself. A positive excess reserve means reported assets still exceed reported liabilities, and Tether says USDT remains fully backed and over-collateralised. The concern analysts raise is different: part of the reserve sits in assets whose prices move, such as Bitcoin and gold, so the size of the cushion can shrink quickly in a market selloff, and the latest figure is a company statement rather than an independently attested report.
 
 **What should USDT users in India keep in mind?**
-USDT is issued by a private company and is not guaranteed by the Reserve Bank of India or the Indian government, even when it is traded on an Indian exchange. Indian tax rules also still apply: gains from virtual digital assets are taxed at a flat 30% with 1% TDS on transfers above the threshold. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+USDT is issued by a private company and is not guaranteed by the Reserve Bank of India or the Indian government, even when it is traded on an Indian exchange. Indian tax rules also still apply: gains from virtual digital assets are taxed at a flat 30% with 1% TDS on transfers above the threshold. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Keep Learning
 

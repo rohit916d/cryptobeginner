@@ -23,7 +23,7 @@ Good crypto tax records are the difference between a calm filing season and a st
 
 ## Why Crypto Records Matter More in India
 
-India taxes crypto — called virtual digital assets, or VDAs — under specific rules. Gains on transfer are generally taxed at a flat 30%, losses cannot be set off against gains in the way many beginners expect, and 1% TDS is deducted on consideration for transfers in many situations. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+India taxes crypto — called virtual digital assets, or VDAs — under specific rules. Gains on transfer are generally taxed at a flat 30%, losses cannot be set off against gains in the way many beginners expect, and 1% TDS is deducted on consideration for transfers in many situations. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 Because losses, fees and swaps are treated in particular ways, a rough bank total is not enough. You may need to show, trade by trade, what you bought, what it cost in rupees, when you sold or swapped it, what you received, and how much TDS was already deducted. Records you keep yourself stay under your control, even if an exchange later closes or limits downloads.
 

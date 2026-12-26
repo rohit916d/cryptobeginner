@@ -110,7 +110,7 @@ In many designs, the issuer can revoke or delete a soulbound token. That is usef
 
 Soulbound tokens have no recognised legal status in India. A soulbound certificate is not a government-recognised qualification, and it does not count as proof of identity for KYC, banking, or official purposes. Indian regulators have not issued any guidance specific to soulbound tokens, and they are treated, like other crypto tokens, under the general virtual digital asset framework for tax purposes.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. Receiving a free soulbound token is generally not a taxable event in the same way a sale is, but if you later receive any benefit tied to it, keep records and consult a tax professional if you are unsure.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. Receiving a free soulbound token is generally not a taxable event in the same way a sale is, but if you later receive any benefit tied to it, keep records and consult a tax professional if you are unsure.
 
 ## Should Indian Beginners Collect Soulbound Tokens?
 

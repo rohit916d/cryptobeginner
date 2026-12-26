@@ -118,7 +118,7 @@ Follow these seven rules and API keys become a low-risk convenience instead of a
 
 **7. Keep your records separately.** Your API keys help tax tools gather trade history — but keep your own records too. Save exchange statements and note which keys you created, for which app, and when. If you ever need to report a theft or file taxes, that paper trail matters.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. API keys do not change your tax obligations: trades made through a bot or a connected app are taxed exactly the same as trades you place by hand, and every transaction still needs to be recorded.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. API keys do not change your tax obligations: trades made through a bot or a connected app are taxed exactly the same as trades you place by hand, and every transaction still needs to be recorded.
 
 ## What to Do If an API Key Leaks
 

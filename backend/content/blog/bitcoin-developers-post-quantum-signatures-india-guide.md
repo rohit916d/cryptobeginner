@@ -71,7 +71,7 @@ That comparison also explains why the statement matters even though it promises 
 
 ## What This Means for Indian Readers
 
-Directly, the statement changes nothing about how anyone in India holds, buys or sells Bitcoin today. No coins need to move, no wallet needs to change, and no exchange has announced any change in how it handles deposits or withdrawals as a result of the statement. The developers did not ask holders to do anything, and the Indian rules that govern crypto have not changed: income from transferring crypto in India is still taxed at a flat 30%, with 1% TDS on transactions. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Directly, the statement changes nothing about how anyone in India holds, buys or sells Bitcoin today. No coins need to move, no wallet needs to change, and no exchange has announced any change in how it handles deposits or withdrawals as a result of the statement. The developers did not ask holders to do anything, and the Indian rules that govern crypto have not changed: income from transferring crypto in India is still taxed at a flat 30%, with 1% TDS on transactions. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 Indirectly, there are four things worth taking from the story.
 

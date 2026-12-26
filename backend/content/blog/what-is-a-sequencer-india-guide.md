@@ -125,7 +125,7 @@ Still, there are a few practical things worth knowing:
 
 - **Bridging depends on the sequencer too.** When you move crypto from the main chain to a rollup, or back, the sequencer's ordering affects how quickly your deposit or withdrawal is processed. Withdrawals back to the main chain can take longer than deposits, because the rollup must wait for the main chain to finalise the batch. This is normal, not a sign of a problem.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. Transactions on a rollup are still crypto transactions for tax purposes: selling or swapping on a Layer 2 network is treated the same way as on a main chain, so keep records of your rollup activity just as you would for exchange trades.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. Transactions on a rollup are still crypto transactions for tax purposes: selling or swapping on a Layer 2 network is treated the same way as on a main chain, so keep records of your rollup activity just as you would for exchange trades.
 
 ## A 5-minute sequencer check before using a new rollup
 

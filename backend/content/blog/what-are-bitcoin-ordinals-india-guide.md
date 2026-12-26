@@ -132,7 +132,7 @@ Bitcoin Ordinals proved something surprising: the world's oldest and simplest bl
 
 For Indian beginners, Ordinals are best treated as a learning topic, not a starting point for investing. Understand how satoshis, inscriptions, and fees work first. If you ever explore further, use a compatible wallet, verify everything from official sources, start small, and keep complete records.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 Your next step is simple: open a Bitcoin block explorer, look up any recent inscription transaction, and see the data for yourself. Understanding how it works is worth far more than owning one.
 

@@ -101,7 +101,7 @@ The Binance France closure does not change the law for anyone living in India, a
 
 **3. Your tax obligations do not depend on the platform.** Whether you trade on an Indian exchange, a European one or an offshore one, Indian tax law follows you as an Indian resident. Gains on crypto are taxed at a flat 30% plus a 4% cess — 31.2% in total — with no set-off of losses, and every sale attracts 1% TDS. If you withdraw funds from a Binance France account and later sell or convert crypto, those rules still apply to you, and you still need to report the income when you file your return.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 **4. Exchange risk is not only about hacks.** Indian readers have seen a run of exchange stories in the last two weeks: the Binance security incident and its $6 billion-plus aftermath, the ED searches at CoinDCX and Delta Exchange over alleged offshore routing of Indian users' trades, the CERT-In warning about AI-assisted attacks on crypto exchanges, and the US Treasury's order cutting off MEXC from the American financial system. Hacks get the headlines, but regulatory action can change what an exchange can do just as suddenly — closing accounts, charging fees on leftover balances, or cutting off banking access. No exchange, Indian or offshore, can guarantee that its regulatory position will never change.
 

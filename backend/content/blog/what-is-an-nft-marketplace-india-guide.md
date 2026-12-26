@@ -89,7 +89,7 @@ If you have already clicked something suspicious, move your remaining crypto and
 
 Indian buyers face a few extra considerations. NFTs are treated as virtual digital assets (VDAs) under Indian tax law, which means the same rules that apply to crypto generally apply to NFT trades: gains are taxed at a flat 30% (plus applicable surcharge and cess), losses cannot be set off against other income, and a 1% TDS applies to qualifying transfers above the threshold.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 In practice, that means every NFT sale you make is a taxable event, and you should keep records of each purchase and sale: the date, the price in crypto, the crypto's rupee value at the time, the marketplace fee, and the gas fee. Screenshots of the listing and the transaction receipt are useful too. A simple spreadsheet, updated at the time of each trade, is far easier than reconstructing a year's worth of trades at filing time.
 

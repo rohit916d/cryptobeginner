@@ -139,7 +139,7 @@ Set a calendar reminder for the 10th of June, September, December and March — 
 
 Advance tax is not an extra tax. It is the same 30% crypto tax, paid earlier in the year instead of all at once at filing time. The system exists so that the tax department is not kept waiting, and the interest charges exist to make waiting expensive. For crypto beginners, the practical lesson is simple: every time you book a profit, set aside roughly 30% of it for tax, and pay it in the next quarterly instalment. That habit protects you from interest, keeps your records clean, and makes filing your return a calm exercise instead of a scramble.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## A Tool That Can Help
 

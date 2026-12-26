@@ -118,7 +118,7 @@ Third, report it. Report the account on the platform where you saw it (YouTube, 
 
 Fourth, be realistic about recovery. Crypto transactions are generally irreversible, and anonymous promoters are hard to trace. Reporting still matters — it creates a record, warns others, and can get the account removed before it reaches the next beginner.
 
-Finally, keep your transaction records. Even a loss has a tax angle in India: crypto gains are taxed at a flat 30% and losses cannot be set off against other income or carried forward, and every transfer still needs to be reported. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Finally, keep your transaction records. Even a loss has a tax angle in India: crypto gains are taxed at a flat 30% and losses cannot be set off against other income or carried forward, and every transfer still needs to be reported. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Safer Habits for Following Crypto Creators
 

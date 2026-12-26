@@ -12,7 +12,7 @@ faqs:
   - question: "Do I need to fill Schedule VDA if I only bought crypto and did not sell?"
     answer: "Generally, Schedule VDA is for transfers — selling, exchanging, or spending a virtual digital asset. A simple purchase with rupees is not itself a transfer to report there, but keep the purchase records carefully, because you will need the cost and date when you later transfer that asset."
   - question: "Can I adjust a crypto loss against gains in Schedule VDA?"
-    answer: "No. Under India's current rules, a loss on one virtual digital asset transfer cannot be set off against a gain on another, and it cannot be carried forward to a later year. Each transfer is calculated on its own in Schedule VDA. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "No. Under India's current rules, a loss on one virtual digital asset transfer cannot be set off against a gain on another, and it cannot be carried forward to a later year. Each transfer is calculated on its own in Schedule VDA. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
 ---
 
 # Schedule VDA Explained: Where Crypto Goes in Your ITR
@@ -68,7 +68,7 @@ TDS is not extra tax on top of the 30%. It is an advance collection that should 
 
 A hard rule to remember while you review your rows: a loss on one VDA transfer cannot be set off against a gain on another VDA, against other income, or carried forward. If one coin was sold at a gain and another at a loss, the gain is still taxed on its own. This surprises many first-time filers whose overall portfolio barely moved.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## A Simple Worked Example
 

@@ -116,7 +116,7 @@ Online betting and gambling are largely prohibited under state laws in India, an
 
 That does not mean the topic is irrelevant to you. Prediction-market prices are public information — you can read Polymarket or Kalshi odds in the news without opening an account or spending a rupee. Used that way, they are a useful forecasting signal: one more data point alongside polls, expert analysis and official data. What you should not do is treat them as a loophole, join through a VPN, or send crypto to an offshore platform to trade. The legal risk is yours, and the platform will not protect you if something goes wrong.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. Any gains from offshore betting would not escape Indian tax law, and the reporting and foreign-exchange complications are a further reason to stay away.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. Any gains from offshore betting would not escape Indian tax law, and the reporting and foreign-exchange complications are a further reason to stay away.
 
 ## How to Read Prediction-Market Odds Without Trading
 

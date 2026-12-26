@@ -74,7 +74,7 @@ Rupee-cost averaging is often marketed as safe, and that framing deserves scruti
 
 **Tax still applies.** Every SIP purchase is a separate buy with its own cost basis. When you eventually sell, India's 30% tax on crypto gains applies to the profit, and 1% TDS applies on transactions above the threshold. Keeping clean records of dozens of small purchases is more bookkeeping than a single buy — use the exchange's tax reports or a portfolio tracker, and keep them updated.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Does It Actually "Work" for Bitcoin?
 

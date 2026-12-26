@@ -13,7 +13,7 @@ faqs:
   - question: "What should I do if my Ledger holds Bitcoin in a Taproot address?"
     answer: "Clarke's reported advice is to first update the device firmware and the Bitcoin app through Ledger's official software, then move Taproot funds to a fresh, unused address — preferably one from a newly generated seed phrase on the updated device. Never type your seed phrase into a website, app or chat to do this; a genuine update never needs it. If you are unsure, wait for Ledger's own statement while keeping the device offline."
   - question: "Does moving Bitcoin between my own wallets create a tax bill in India?"
-    answer: "This is a grey area beginners should not guess about. India's rules tax gains on transfers of virtual digital assets at 30% with 1% TDS on sale consideration, and whether a self-transfer counts as a taxable transfer depends on the facts. Keep records of dates, amounts in rupees and transaction IDs, and ask a chartered accountant before filing. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "This is a grey area beginners should not guess about. India's rules tax gains on transfers of virtual digital assets at 30% with 1% TDS on sale consideration, and whether a self-transfer counts as a taxable transfer depends on the facts. Keep records of dates, amounts in rupees and transaction IDs, and ask a chartered accountant before filing. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
 ---
 
 # Ledger Taproot Warning: Old Firmware Risk for India
@@ -83,7 +83,7 @@ The only safe route is the official app you already use, reached by typing the c
 2. **Check your firmware version** in the official app's device settings. Below 2.6.0 is the range Clarke named; 2.6.0 or later sits outside it.
 3. **Update through official software only** — firmware and the Bitcoin app together, as reported in his advice.
 4. **If you hold Taproot funds from old firmware,** consider Clarke's move-to-a-fresh-address step, test with a small amount first, and verify addresses on the device screen.
-5. **Keep records.** Note dates, amounts, rupee values and transaction IDs. India's 30% tax on virtual digital asset gains and 1% TDS on sale consideration make record-keeping essential, and whether a self-transfer is taxable is a question for a chartered accountant, not a headline. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+5. **Keep records.** Note dates, amounts, rupee values and transaction IDs. India's 30% tax on virtual digital asset gains and 1% TDS on sale consideration make record-keeping essential, and whether a self-transfer is taxable is a question for a chartered accountant, not a headline. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 6. **Wait for Ledger's word** before believing either extreme — "everything is drained" or "nothing happened." As of 11 December, neither is established.
 
 ## Why This Matters Beyond One Brand
@@ -101,7 +101,7 @@ According to researcher Robert Clarke, the concern is limited to Bitcoin Taproot
 Clarke's reported advice is to first update the device firmware and the Bitcoin app through Ledger's official software, then move Taproot funds to a fresh, unused address — preferably one from a newly generated seed phrase on the updated device. Never type your seed phrase into a website, app or chat to do this; a genuine update never needs it. If you are unsure, wait for Ledger's own statement while keeping the device offline.
 
 **Does moving Bitcoin between my own wallets create a tax bill in India?**
-This is a grey area beginners should not guess about. India's rules tax gains on transfers of virtual digital assets at 30% with 1% TDS on sale consideration, and whether a self-transfer counts as a taxable transfer depends on the facts. Keep records of dates, amounts in rupees and transaction IDs, and ask a chartered accountant before filing. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+This is a grey area beginners should not guess about. India's rules tax gains on transfers of virtual digital assets at 30% with 1% TDS on sale consideration, and whether a self-transfer counts as a taxable transfer depends on the facts. Keep records of dates, amounts in rupees and transaction IDs, and ask a chartered accountant before filing. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Keep Learning
 

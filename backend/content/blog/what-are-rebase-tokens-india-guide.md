@@ -12,7 +12,7 @@ faqs:
   - question: "Can my token balance go down with a rebase token?"
     answer: "Yes. When the token's market price is below its target, a negative rebase reduces everyone's balance by the same percentage. You lose tokens without selling anything. That is the core risk of elastic supply: your balance is not fixed, and a shrinking balance can combine with a falling price, so the value of your holding can drop on two fronts at once."
   - question: "Are rebase tokens legal in India?"
-    answer: "There is no law in India that bans owning rebase tokens specifically, but they are treated like other crypto assets for tax purposes. Any gain on a sale or swap is taxed at a flat 30% with no set-off of losses, and 1% TDS can apply on transfers. The tax rules described here were current as of September 2026 — verify the latest rules before filing. Buy only through FIU-IND-registered exchanges and keep full records of every rebase event."
+    answer: "There is no law in India that bans owning rebase tokens specifically, but they are treated like other crypto assets for tax purposes. Any gain on a sale or swap is taxed at a flat 30% with no set-off of losses, and 1% TDS can apply on transfers. The tax rules described here were last checked in December 2026 — verify the latest rules before filing. Buy only through FIU-IND-registered exchanges and keep full records of every rebase event."
 ---
 
 Imagine opening your wallet one morning and finding that you hold 150 tokens instead of 100 — even though you bought nothing and sold nothing. Your balance changed overnight, on its own. That is the strange idea behind rebase tokens, a type of crypto token whose supply stretches and shrinks automatically. Instead of a fixed number of coins, the token has an elastic supply: the total number of tokens in existence changes on a schedule, and your balance changes with it.
@@ -110,7 +110,7 @@ Rebase tokens create a tax headache that ordinary tokens do not. Every rebase ch
 
 Practically, this means you should keep a record of every rebase event for any token you hold: the date, the number of tokens before and after, and the price at the time. Keep those records alongside your normal buy, sell, and transfer records. If you later sell, the 30% tax and 1% TDS rules apply to the gain in the usual way.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing, and consider speaking to a chartered accountant if you hold rebase tokens, because the record-keeping is genuinely more complicated than for ordinary tokens.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing, and consider speaking to a chartered accountant if you hold rebase tokens, because the record-keeping is genuinely more complicated than for ordinary tokens.
 
 ## Frequently Asked Questions
 
@@ -124,7 +124,7 @@ Yes. When the token's market price is below its target, a negative rebase reduce
 
 ### Are rebase tokens legal in India?
 
-There is no law in India that bans owning rebase tokens specifically, but they are treated like other crypto assets for tax purposes. Any gain on a sale or swap is taxed at a flat 30% with no set-off of losses, and 1% TDS can apply on transfers. The tax rules described here were current as of September 2026 — verify the latest rules before filing. Buy only through FIU-IND-registered exchanges and keep full records of every rebase event.
+There is no law in India that bans owning rebase tokens specifically, but they are treated like other crypto assets for tax purposes. Any gain on a sale or swap is taxed at a flat 30% with no set-off of losses, and 1% TDS can apply on transfers. The tax rules described here were last checked in December 2026 — verify the latest rules before filing. Buy only through FIU-IND-registered exchanges and keep full records of every rebase event.
 
 ## The Bottom Line
 

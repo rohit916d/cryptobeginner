@@ -113,7 +113,7 @@ You do not need to run a node or audit code to stay safe from Sybil tricks. A fe
 2. **Distrust sudden crowds.** If a new token has thousands of enthusiastic comments but no working product, no named team, and no verifiable information, assume much of the crowd may be fake.
 3. **Use one genuine wallet for airdrops.** Follow the project's official rules, use a wallet you control, and never share your recovery phrase with any "verification" bot or website.
 4. **Check votes, not just results.** In a DAO or community poll, look at who voted and how concentrated the votes are before treating the outcome as the community's will.
-5. **Keep records of everything you receive.** Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. Free tokens received from airdrops can still count as taxable income in India, so keep a note of what you received, when, and from which project.
+5. **Keep records of everything you receive.** Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. Free tokens received from airdrops can still count as taxable income in India, so keep a note of what you received, when, and from which project.
 
 ## Red Flags That Suggest Fake Identities
 

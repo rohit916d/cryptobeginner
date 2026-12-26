@@ -81,7 +81,7 @@ The point is not to find a secret signal. It is to build familiarity, so you can
 
 For Indian users, on-chain data has a second, practical use beyond trading: record-keeping. Your exchange statements, wallet histories, and the public ledger together form the paper trail behind your tax filing — a permanent reference if you ever need to reconstruct a transaction's date, amount, or fee.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. In India, gains from virtual digital assets are taxed at 30%, 1% TDS applies on transfers above the threshold, and losses generally cannot be set off against other income. Keep your own records regardless of what any platform provides, because exchanges can change, shut down, or restrict old statements.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. In India, gains from virtual digital assets are taxed at 30%, 1% TDS applies on transfers above the threshold, and losses generally cannot be set off against other income. Keep your own records regardless of what any platform provides, because exchanges can change, shut down, or restrict old statements.
 
 A related India-specific habit: when you withdraw from an Indian exchange to your own wallet, verify the transaction on a block explorer, check the receiving address matches exactly, and confirm the network matches. A small test transfer first, for any new address, remains the cheapest insurance in crypto.
 

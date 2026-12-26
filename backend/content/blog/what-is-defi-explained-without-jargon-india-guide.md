@@ -91,7 +91,7 @@ Every DeFi action pays a **gas fee** to the blockchain network — approving, sw
 - **Scam lookalikes.** Fake DeFi websites that copy real ones are common. One wrong connection or approval can empty a wallet.
 - **Impermanent loss and liquidations.** Providing liquidity or borrowing against volatile crypto can lose money even when you "did nothing wrong."
 - **No consumer protection.** Indian banking protections, chargebacks and ombudsman routes do not exist inside a smart contract.
-- **Tax still applies.** Gains made in DeFi are still crypto gains under Indian law. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. Note that the 1% TDS is mainly deducted by Indian exchanges; earning or trading outside them does not remove your duty to report and pay tax — it makes record-keeping your own job.
+- **Tax still applies.** Gains made in DeFi are still crypto gains under Indian law. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. Note that the 1% TDS is mainly deducted by Indian exchanges; earning or trading outside them does not remove your duty to report and pay tax — it makes record-keeping your own job.
 
 ## How Indians Usually Reach DeFi
 
@@ -159,7 +159,7 @@ Gas-fee warnings stay abstract until you price a real round trip. Here is an ill
 | Swap back and return to the exchange | another ~₹140–₹1,000 |
 | **Total friction on a ₹5,000 test** | **roughly ₹330–₹2,050 (about 7%–41%)** |
 
-Two lessons fall out of the table. First, fixed network fees punish small amounts: the same round trip on ₹50,000 costs roughly the same rupees in gas, so the percentage shrinks — which is exactly why beginners should learn DeFi by watching first, not by moving real money in small pieces. Second, the expensive step is rarely the swap itself; it is moving between the rupee world and the on-chain world. Anyone quoting you a DeFi return without showing this full round-trip cost is showing you half the maths. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described on this site were current as of September 2026. Verify the latest rules before filing, and remember DeFi swaps are still taxable transfers in India.
+Two lessons fall out of the table. First, fixed network fees punish small amounts: the same round trip on ₹50,000 costs roughly the same rupees in gas, so the percentage shrinks — which is exactly why beginners should learn DeFi by watching first, not by moving real money in small pieces. Second, the expensive step is rarely the swap itself; it is moving between the rupee world and the on-chain world. Anyone quoting you a DeFi return without showing this full round-trip cost is showing you half the maths. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described on this site were last checked in December 2026. Verify the latest rules before filing, and remember DeFi swaps are still taxable transfers in India.
 
 
 

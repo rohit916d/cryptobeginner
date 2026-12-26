@@ -12,7 +12,7 @@ faqs:
   - question: "Should I write my seed phrase in my will?"
     answer: "Writing the full recovery phrase directly in a will is risky, because a will may be read by executors, lawyers, witnesses, and family members, and any one copy can expose the entire wallet. A safer pattern many planners use is to mention in the will that crypto exists and where the separate access instructions are kept, while storing the phrase itself securely and separately. Take personalised advice from a qualified lawyer before deciding."
   - question: "Is inherited crypto taxed in India?"
-    answer: "Tax treatment can depend on the facts of the transfer and what the heir does later, so families should take advice from a chartered accountant. In general, profits when a virtual digital asset is later sold or transferred are taxed under the VDA rules. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "Tax treatment can depend on the facts of the transfer and what the heir does later, so families should take advice from a chartered accountant. In general, profits when a virtual digital asset is later sold or transferred are taxed under the VDA rules. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
 ---
 
 # Crypto Inheritance in India: What Happens After You?
@@ -68,7 +68,7 @@ The way out is not to choose one extreme, but to separate knowledge into layers.
 
 **Step 3: Choose who needs to know.** Tell at least one trusted adult — a spouse, sibling, or parent — that the plan exists and where the inventory is kept. Consider whether a second person, such as your lawyer, should hold a sealed copy of the access letter, so no single person's memory is the only bridge to your assets.
 
-**Step 4: Keep records with the plan.** Add your exchange statements and a simple transaction record file noting dates, amounts, and transaction IDs. Good records help your family prove what you held, and they matter for tax compliance as well. Profits from transfers of virtual digital assets are generally taxed at 30%, with 1% TDS on certain transactions. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+**Step 4: Keep records with the plan.** Add your exchange statements and a simple transaction record file noting dates, amounts, and transaction IDs. Good records help your family prove what you held, and they matter for tax compliance as well. Profits from transfers of virtual digital assets are generally taxed at 30%, with 1% TDS on certain transactions. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 **Step 5: Review once a year.** Update the inventory when you open a new exchange account, buy a new hardware wallet, or change where backups are stored. An outdated plan that points to a wallet you emptied, or misses the one you actually use, can be worse than none.
 

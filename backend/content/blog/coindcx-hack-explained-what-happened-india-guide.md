@@ -88,7 +88,7 @@ News of a hack always triggers a second wave of crime: scams built on the headli
 3. **Check your deposit history.** If you sent crypto to CoinDCX from an external wallet recently, confirm in the app that it was credited. If anything is missing, raise a ticket through official support and keep the transaction hash ready.
 4. **Turn on every security feature.** App-based 2FA, a withdrawal whitelist if your exchange offers one, and a unique strong password. Our step-by-step guide to securing an exchange account walks through each setting.
 5. **Diversify the boring way.** Splitting activity between more than one reputable platform, or moving long-term holdings to self-custody after learning how seed phrases work, reduces the damage any single incident can do to you.
-6. **Keep your records.** Whatever happens — deposits, withdrawals, compensation credits — keep dates, amounts in INR and transaction IDs. You will need them for your own clarity and for taxes. Tax note: crypto tax rules can change — the 30% tax rate and 1% TDS described on this site were current as of September 2026. Verify the latest rules before filing.
+6. **Keep your records.** Whatever happens — deposits, withdrawals, compensation credits — keep dates, amounts in INR and transaction IDs. You will need them for your own clarity and for taxes. Tax note: crypto tax rules can change — the 30% tax rate and 1% TDS described on this site were last checked in December 2026. Verify the latest rules before filing.
 
 ## The 2025 Attack vs the 2026 Loss: Not the Same Story
 

@@ -111,7 +111,7 @@ Blocking one attack is good; making yourself a hard target is better. A few habi
 - **Use withdrawal address whitelisting if your exchange offers it.** Whitelisting means withdrawals can only go to addresses you approved in advance, usually after a waiting period. Even if an attacker logs in, they cannot instantly send funds somewhere new.
 - **Keep records of everything.** Your own transaction history, withdrawal confirmations, and tax documents matter twice over in India: for filing, and as evidence if you ever need to report fraud.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. Keep your own records regardless of what any platform provides, because a phishing incident can lock you out of an account and its statements at the worst possible time.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. Keep your own records regardless of what any platform provides, because a phishing incident can lock you out of an account and its statements at the worst possible time.
 
 ## How to Report Crypto Fraud in India
 

@@ -85,7 +85,7 @@ The comparison between the two countries is the reason this story matters for In
 
 The table makes the trade-off visible. A Russian retail buyer faces a hard ceiling — about ₹3.46 lakh a year per broker — but pays no crypto-specific purchase tax under this framework. An Indian buyer faces no ceiling at all, but every gain is taxed at 31.2% with no set-off of losses, and every sale attracts 1% TDS. Neither system is "free" crypto; they simply charge for it in different ways.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 There is a second, subtler difference. Russia's approach is a **permission system**: the regulator publishes a list of what is allowed, and everything else is off-limits to retail buyers. India's approach is a **tax-and-register system**: the government has not published an approved-coin list, but exchanges must register with the Financial Intelligence Unit (FIU-IND), follow know-your-customer and anti-money-laundering rules, and report transactions. The control in India comes through the exchange and the tax return, not through a whitelist of coins.
 

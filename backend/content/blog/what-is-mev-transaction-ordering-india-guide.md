@@ -85,7 +85,7 @@ For most Indian beginners, the answer is: only if you use decentralised exchange
 
 MEV becomes relevant the moment you move on-chain: swapping tokens on a decentralised exchange, interacting with a DeFi protocol from a self-custody wallet, or bridging assets between networks. That is also the point where several other beginner risks appear at once, including smart contract bugs, fake tokens, and wrong-network transfers, so it pays to slow down and check each step.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. On-chain swaps are still taxable events in India in the same way as exchange trades: each disposal of a crypto asset can attract the 30% tax on gains, and 1% TDS may apply on transfers depending on the platform and route. Keep a record of every swap, including the date, tokens, quantities, and fees, because decentralised exchanges do not issue the neat statements that centralised exchanges provide.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. On-chain swaps are still taxable events in India in the same way as exchange trades: each disposal of a crypto asset can attract the 30% tax on gains, and 1% TDS may apply on transfers depending on the platform and route. Keep a record of every swap, including the date, tokens, quantities, and fees, because decentralised exchanges do not issue the neat statements that centralised exchanges provide.
 
 ## How Beginners Can Reduce MEV Exposure
 

@@ -12,7 +12,7 @@ faqs:
   - question: "Is the 11.6% premium a scam or a price I have to pay?"
     answer: "It is not a scam, and it is not a fee charged by any single exchange. It is a market gap: when more Indians want to buy crypto than there is crypto available on Indian exchanges, the local rupee price rises above the world price. You can see it yourself by comparing an Indian exchange price with the global dollar price multiplied by the rupee rate. The premium moves every day — it was 2.68% on 12 October and averaged 5.91% over the 30 days to 19 November — so it is worth checking before any purchase."
   - question: "Does the premium change how much tax I pay on crypto in India?"
-    answer: "No — the premium changes what you pay, not how you are taxed. Crypto gains in India are taxed at a flat 30% plus a 4% cess, with 1% TDS deducted on covered transfers, and losses cannot be set off against other income. The premium is a cost on top of that: you pay more rupees to buy the coin, and the tax applies to your gains from there. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "No — the premium changes what you pay, not how you are taxed. Crypto gains in India are taxed at a flat 30% plus a 4% cess, with 1% TDS deducted on covered transfers, and losses cannot be set off against other income. The premium is a cost on top of that: you pay more rupees to buy the coin, and the tax applies to your gains from there. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
 ---
 
 # Why Bitcoin, Ethereum and XRP Cost 11.6% More in India
@@ -118,7 +118,7 @@ The premium is a cost, not a verdict. Here is how to handle it practically.
 
 **Do not chase it, and do not pay to escape it.** A high premium is not a reason to buy quickly, and it is not a reason to use unregulated workarounds. Peer-to-peer deals, cash transactions and offshore accounts that promise to dodge the premium carry their own risks — fraud, frozen funds and tax complications — and recent enforcement cases show that Indian agencies are actively tracing exactly these routes. Use FIU-IND registered exchanges and platforms, pay through traceable channels, and keep records of every transaction.
 
-**Keep the tax in mind.** Buying crypto in India has tax consequences that do not change with the premium. Gains are taxed at a flat 30% plus a 4% cess, with 1% TDS on covered transfers, and losses cannot be set off against other income. The premium changes what you pay for the coin; the tax rules decide what you owe on the gain. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+**Keep the tax in mind.** Buying crypto in India has tax consequences that do not change with the premium. Gains are taxed at a flat 30% plus a 4% cess, with 1% TDS on covered transfers, and losses cannot be set off against other income. The premium changes what you pay for the coin; the tax rules decide what you owe on the gain. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Frequently Asked Questions
 
@@ -132,7 +132,7 @@ It is not a scam, and it is not a fee charged by any single exchange. It is a ma
 
 ### Does the premium change how much tax I pay on crypto in India?
 
-No — the premium changes what you pay, not how you are taxed. Crypto gains in India are taxed at a flat 30% plus a 4% cess, with 1% TDS deducted on covered transfers, and losses cannot be set off against other income. The premium is a cost on top of that: you pay more rupees to buy the coin, and the tax applies to your gains from there. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+No — the premium changes what you pay, not how you are taxed. Crypto gains in India are taxed at a flat 30% plus a 4% cess, with 1% TDS deducted on covered transfers, and losses cannot be set off against other income. The premium is a cost on top of that: you pay more rupees to buy the coin, and the tax applies to your gains from there. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Keep Learning
 

@@ -65,7 +65,7 @@ A platform genuinely operating within India's framework leaves visible traces in
 - **INR deposits and withdrawals through Indian banks or UPI:** registered Indian-facing platforms support INR rails with proper banking partners. Platforms that only accept crypto deposits, or route INR through informal peer-to-peer arrangements, are harder to verify and carry extra risk.
 - **Full KYC before trading:** if a platform lets you deposit and trade large amounts with only an email address, its compliance claims do not match its behaviour.
 
-Tax note: crypto tax rules can change — the 30% rate on crypto gains and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate on crypto gains and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ### Step 5: Look for the warning signs
 

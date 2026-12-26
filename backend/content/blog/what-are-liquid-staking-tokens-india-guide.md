@@ -12,7 +12,7 @@ faqs:
   - question: "Can you lose money with liquid staking tokens?"
     answer: "Yes. The token can trade below the value of the crypto backing it, the protocol can be hacked, validators can be slashed, and the price of the underlying crypto itself can fall. There is no guaranteed return, and smart-contract or governance failures can affect your funds. Only consider amounts you can afford to lose, and research a protocol's audit history before using it."
   - question: "How are liquid staking tokens taxed in India?"
-    answer: "Crypto income in India is taxed at a flat 30% on gains, with no loss set-off and no indexation, and a 1% TDS applies on many transfers. Staking rewards are generally treated as income at the time you receive them, and selling an LST is a taxable transfer. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing, and keep records of every deposit, reward, and sale."
+    answer: "Crypto income in India is taxed at a flat 30% on gains, with no loss set-off and no indexation, and a 1% TDS applies on many transfers. Staking rewards are generally treated as income at the time you receive them, and selling an LST is a taxable transfer. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing, and keep records of every deposit, reward, and sale."
 ---
 
 # What Are Liquid Staking Tokens? A Beginner's Guide for India
@@ -118,7 +118,7 @@ There are a few India-specific things to keep in mind:
 
 - **No SEBI-regulated LST product exists in India.** LSTs are accessed through global DeFi protocols, not through Indian regulated platforms. That means no Indian investor-protection framework covers them.
 - **Use FIU-IND registered exchanges for the on-ramp.** If you buy the underlying crypto in India, use an exchange that is registered with FIU-IND, completes KYC, and deducts the 1% TDS where applicable. That keeps your entry and exit clean.
-- **Tax applies at multiple points.** Staking rewards are generally treated as income when received, and selling or swapping an LST is a taxable transfer at a flat 30% on gains, with no loss set-off allowed. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+- **Tax applies at multiple points.** Staking rewards are generally treated as income when received, and selling or swapping an LST is a taxable transfer at a flat 30% on gains, with no loss set-off allowed. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 - **Keep records of everything.** Note the date, amount, and value in rupees of every deposit, every reward, every swap, and every redemption. If you use an LST across several DeFi apps, the trail gets complicated fast — a simple spreadsheet started on day one saves hours at filing time.
 - **Watch the gas fees.** Moving LSTs around on Ethereum can cost significant network fees, especially during busy periods. Small amounts can be eaten up by fees alone, so check the fee before every transaction.
 

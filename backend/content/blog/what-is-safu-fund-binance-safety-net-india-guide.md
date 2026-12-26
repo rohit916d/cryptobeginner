@@ -78,7 +78,7 @@ Even taking Binance's statement at face value, SAFU has limits that every user s
 
 **3. It cannot fix trust instantly.** SAFU can pay money; it cannot, by itself, explain how a laptop compromise led to a service-container breach, or prove that the same route is now closed. That is the job of the promised technical post-mortem, and until it arrives, users are being asked to trust a process they cannot yet inspect.
 
-**4. It does not change your tax position.** In India, gains from virtual digital assets are taxed at a flat 30 percent, with 1 percent TDS on many transactions. An exchange incident does not change those obligations, and a loss caused by an exchange incident is not automatically the same thing as a trading loss for tax purposes. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. Keep records of your balances and transactions regardless of what the exchange promises.
+**4. It does not change your tax position.** In India, gains from virtual digital assets are taxed at a flat 30 percent, with 1 percent TDS on many transactions. An exchange incident does not change those obligations, and a loss caused by an exchange incident is not automatically the same thing as a trading loss for tax purposes. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. Keep records of your balances and transactions regardless of what the exchange promises.
 
 ## What This Means for Indian Users
 

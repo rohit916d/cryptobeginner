@@ -87,7 +87,7 @@ This is also the most common beginner mistake in India. A user buys USDT on an I
 
 **Remember the tax angle.** Paying gas fees does not change the basic tax picture for Indian users: gains on virtual digital assets are taxed at a flat 30% with 1% TDS on transfers, and losses cannot be set off. Gas fees are a cost of using the network, and you should keep records of them along with your other transaction records.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## What Gas Tokens Cannot Do
 

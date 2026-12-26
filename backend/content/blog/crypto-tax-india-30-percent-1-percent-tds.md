@@ -6,6 +6,7 @@ read_time: 8
 author: Crypto Beginner Editorial Team
 cover_image: "/covers/regulation.jpg"
 created_at: "2026-09-29T13:30:00+00:00"
+updated_at: "2026-12-24"
 faqs:
   - question: "Do I need to pay tax on crypto in India if I haven't withdrawn to my bank?"
     answer: "Yes. In India, crypto is taxed when you transfer or sell it — including crypto-to-crypto swaps and spending crypto to buy something. You don't get to wait until you withdraw to your bank account. Simply holding crypto without selling is not taxable."
@@ -21,7 +22,7 @@ Paying tax on your crypto profits is not the fun part of investing — but ignor
 
 *Updated 24 December 2026: added P2P bank-freeze guidance link. Updated 15 December 2026: added a full-year worked example combining a gain, a loss and TDS credits. The 30% rate and 1% TDS described here were current as of December 2026 — verify the latest rules before filing.*
 
-*Tax note: the 30% rate and 1% TDS described here were current as of September 2026. Tax rules can change — verify the latest rules before filing.*
+*Tax note: the 30% rate and 1% TDS described here were last checked in December 2026. Tax rules can change — verify the latest rules before filing.*
 
 ## The Short Version: Two Things That Hit Your Wallet
 
@@ -147,7 +148,7 @@ The practical takeaway for beginners: factor the 30% tax into every decision. A 
 
 Trading on a properly registered platform makes that record-keeping far easier, so before you trust any platform with your money, use our checklist on [how to check if an exchange is FIU-registered](/blog/how-to-check-if-exchange-is-fiu-registered-india-guide).
 
-*Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.*
+*Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.*
 
 ## Advance Tax: The Quarterly Deadline Beginners Miss
 
@@ -161,7 +162,7 @@ For crypto traders, the practical challenge is estimation: you cannot know your 
 
 This is a summary of how the system works, not personal tax advice — the exact calculation depends on your full income picture. Our guide to [crypto advance tax](/blog/crypto-advance-tax-india-quarterly-payments-guide) walks through the quarterly schedule in detail, and a CA can confirm your instalments before each due date.
 
-*Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.*
+*Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.*
 
 ## A Full Year in One Example: Gain, Loss and TDS Together
 
@@ -188,7 +189,7 @@ Notice what this example shows: your combined trading result was ₹67,000 ahead
 - Download your transaction history from every exchange you've used — start the habit now, not in March.
 - If your trades are more than a handful, try a crypto tax calculator built for Indian rules before filing season.
 - When in doubt about gifts, airdrops, or large gains, a one-time consultation with a CA who understands crypto is money well spent.
-- Read our guide on [how crypto exchanges make money](/blog/how-crypto-exchanges-make-money-and-what-it-costs-you) to understand the fees eating into your returns alongside tax.
+- Read our guide on [how crypto exchanges make money](/blog/best-crypto-exchange-for-beginners-india-guide) to understand the fees eating into your returns alongside tax.
 - Selling through P2P instead of an exchange? Read [why bank accounts get frozen after P2P crypto sales in India](/blog/p2p-bank-account-freeze-india-guide/) before you accept a stranger's UPI payment.
 
 *This article is for educational purposes only and is not tax or financial advice. Tax laws are complex and change over time — consult a qualified professional for advice specific to your situation.*

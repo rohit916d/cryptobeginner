@@ -12,7 +12,7 @@ faqs:
   - question: "Do I need an expensive VR headset to enter the metaverse?"
     answer: "No. Most virtual worlds today run on an ordinary smartphone or computer through an app or a web browser, and your avatar is controlled with a touchscreen or keyboard. A VR headset makes the experience more immersive, but it is optional and can cost anywhere from a few thousand rupees for a basic viewer to tens of thousands for a full headset. Start on your phone before spending anything on hardware."
   - question: "Can I earn money in the metaverse, and is it taxed in India?"
-    answer: "Some people earn by selling virtual items, creating experiences or trading virtual land, but income is irregular and many projects fail, so it should never be treated as a reliable job. In India, gains from selling crypto assets or NFTs linked to virtual worlds are generally taxed at a flat 30% with 1% TDS on transfers, with no loss set-off — these rules were current as of September 2026, so verify the latest rules before filing. Keep records of every transaction and be wary of anyone promising guaranteed earnings."
+    answer: "Some people earn by selling virtual items, creating experiences or trading virtual land, but income is irregular and many projects fail, so it should never be treated as a reliable job. In India, gains from selling crypto assets or NFTs linked to virtual worlds are generally taxed at a flat 30% with 1% TDS on transfers, with no loss set-off — these rules were last checked in December 2026, so verify the latest rules before filing. Keep records of every transaction and be wary of anyone promising guaranteed earnings."
 ---
 
 # What Is the Metaverse? Virtual Worlds Guide for India
@@ -104,7 +104,7 @@ This is where the metaverse meets crypto, and where beginners lose the most mone
 
 **Earnings claims** are the biggest trap. You will see videos promising income from "playing games in the metaverse" or "buying land early". In reality, most people who earn anything are skilled builders, developers or early creators with large audiences. Ordinary users usually spend more than they earn, and many play-to-earn games pay so little per hour that the earnings do not cover the time, fees or the cost of the items needed to start.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. Gains from selling NFTs or tokens linked to virtual worlds are generally treated as crypto income in India, and losses cannot be set off against other income. Keep a record of every purchase, sale and fee.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. Gains from selling NFTs or tokens linked to virtual worlds are generally treated as crypto income in India, and losses cannot be set off against other income. Keep a record of every purchase, sale and fee.
 
 ## The Metaverse in India: What Is Real Today
 
@@ -179,7 +179,7 @@ No. Most virtual worlds today run on an ordinary smartphone or computer through 
 
 ### Can I earn money in the metaverse, and is it taxed in India?
 
-Some people earn by selling virtual items, creating experiences or trading virtual land, but income is irregular and many projects fail, so it should never be treated as a reliable job. In India, gains from selling crypto assets or NFTs linked to virtual worlds are generally taxed at a flat 30% with 1% TDS on transfers, with no loss set-off — these rules were current as of September 2026, so verify the latest rules before filing. Keep records of every transaction and be wary of anyone promising guaranteed earnings.
+Some people earn by selling virtual items, creating experiences or trading virtual land, but income is irregular and many projects fail, so it should never be treated as a reliable job. In India, gains from selling crypto assets or NFTs linked to virtual worlds are generally taxed at a flat 30% with 1% TDS on transfers, with no loss set-off — these rules were last checked in December 2026, so verify the latest rules before filing. Keep records of every transaction and be wary of anyone promising guaranteed earnings.
 
 ## What to Do Next
 

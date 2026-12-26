@@ -70,7 +70,7 @@ When U.S. inflation data surprises markets, the dollar often strengthens or weak
 
 There is a third, subtler channel: **local exchange pricing**. Indian exchanges sometimes trade at a small premium or discount to global prices, and that gap widens during volatile macro events when arbitrage slows down. On CPI days you may notice your exchange's price lagging or overshooting the global quote by a percent or two. That is normal market plumbing under stress — not a malfunction, and not an opportunity to chase without understanding the costs (fees, TDS, transfer times).
 
-*Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.*
+*Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.*
 
 ## A Simple Event-Week Routine
 

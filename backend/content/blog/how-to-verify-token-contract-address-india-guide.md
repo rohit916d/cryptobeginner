@@ -117,7 +117,7 @@ If any step fails or feels unclear, the safe action is to pause. There will alwa
 
 It is important to be honest about the limits of this skill. Verifying a contract address proves you are dealing with the genuine token, not a copy. It does not prove the project is well-run, honest, or a good use of your money. Real projects can still fail, lose value sharply, or change direction. A verified address is a necessary first check — it removes the fake-token risk — but it is not a safety certificate for the investment itself.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. Keep records of every purchase, including the contract address you verified and the network used, because that record is what you will need if you ever have to explain a transaction — to your own accounts, to a tax professional, or to an exchange's support team.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. Keep records of every purchase, including the contract address you verified and the network used, because that record is what you will need if you ever have to explain a transaction — to your own accounts, to a tax professional, or to an exchange's support team.
 
 ## Conclusion
 

@@ -80,7 +80,7 @@ Finally, an address prefix never proves a service is genuine. A scammer's fake e
 
 ## Records and Tax Notes for India
 
-Keep records of every purchase, withdrawal and sale: date, amount in BTC, value in INR, fees, and transaction IDs. Moving BTC between your own wallets is different from selling it, but clear records make it far easier to explain what happened when you file. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. If your situation involves large amounts or income from abroad, a qualified tax professional in India is worth consulting.
+Keep records of every purchase, withdrawal and sale: date, amount in BTC, value in INR, fees, and transaction IDs. Moving BTC between your own wallets is different from selling it, but clear records make it far easier to explain what happened when you file. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. If your situation involves large amounts or income from abroad, a qualified tax professional in India is worth consulting.
 
 ## Conclusion: Read the Prefix, Then Slow Down
 

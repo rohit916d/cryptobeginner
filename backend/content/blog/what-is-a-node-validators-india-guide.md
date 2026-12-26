@@ -87,7 +87,7 @@ For most Indian beginners, the honest answer is no — and that is fine. Wallet 
 
 If curiosity still pulls you, understand the practical costs first. A full node for a major network can need hundreds of gigabytes of storage, a computer that stays on for long hours, steady broadband, and electricity you pay for in rupees every month. It earns nothing by itself. Be extremely wary of anyone on Telegram or WhatsApp selling "node packages" or "validator plans" with promised monthly returns in exchange for an upfront payment — legitimate node software is free to download, and guaranteed-income node schemes are a well-known scam pattern targeting Indian investors.
 
-A brief tax note also applies if you ever receive validator rewards: such rewards are generally treated as income, and later transfers of virtual digital assets fall under India's crypto tax framework. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+A brief tax note also applies if you ever receive validator rewards: such rewards are generally treated as income, and later transfers of virtual digital assets fall under India's crypto tax framework. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## The Bottom Line
 

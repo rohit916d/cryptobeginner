@@ -89,7 +89,7 @@ Tracking involves connecting tools to your money, so a few rules are non-negotia
 
 Here is the practical reason tracking matters most in India. Every crypto transfer is taxed at a flat 30%, with 1% TDS deducted on many transactions, and losses cannot be set off against gains or carried forward. Your income tax return asks for transfer-wise details in Schedule VDA: what you transferred, when, what it cost you, and what you received.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 A tracker that records every transaction as it happens makes filing straightforward. A tracker that does not exist makes filing a reconstruction project. If you use a spreadsheet, add a column for TDS deducted on each sale so you can match it against your Form 26AS or AIS later. If you use an app, check that it can export a transaction history you can hand to your accountant — if it cannot export, it is a toy, not a tool.
 

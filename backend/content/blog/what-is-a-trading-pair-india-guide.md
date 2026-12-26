@@ -12,7 +12,7 @@ faqs:
   - question: "Is trading with INR pairs different from USDT pairs for Indians?"
     answer: "Yes, in practical ways. INR pairs let you trade directly with rupees you deposited by UPI or bank transfer, with no extra conversion step. USDT pairs first require you to hold USDT, which adds a conversion cost and an extra trade to track. INR pairs can be less liquid for smaller coins, so compare the spread before trading either way."
   - question: "Can I lose money just by choosing the wrong trading pair?"
-    answer: "You can lose value without any price crash. A thin pair with a wide bid-ask spread, a low-liquidity coin pair, or an accidental conversion through USDT can quietly cost you a few percent. Tax also still applies on completed sales: profits on virtual digital assets are taxed at 30% and 1% TDS applies on sale consideration. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "You can lose value without any price crash. A thin pair with a wide bid-ask spread, a low-liquidity coin pair, or an accidental conversion through USDT can quietly cost you a few percent. Tax also still applies on completed sales: profits on virtual digital assets are taxed at 30% and 1% TDS applies on sale consideration. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
 ---
 
 # What Is a Trading Pair? BTC/INR Explained for Beginners
@@ -70,7 +70,7 @@ Every time you change pairs, you make a separate trade, and each trade has costs
 
 Liquidity matters just as much. A busy pair fills orders close to the displayed price. A thin pair can produce slippage, where a larger order fills at worse prices because the order book runs out of nearby offers. Before trading any pair, glance at its volume and at the gap between the buy and sell prices on the order screen.
 
-Tax follows completed trades, not the pair label — but the pair affects how painful your record-keeping is. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. In practical terms, profits on transfers of virtual digital assets are taxed at 30%, losses cannot be set off against other crypto gains, and 1% TDS is deducted on sale consideration on Indian exchanges. If you route through USDT, note the rupee value of each leg on the day it happens, because your future self will need those figures at filing time.
+Tax follows completed trades, not the pair label — but the pair affects how painful your record-keeping is. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. In practical terms, profits on transfers of virtual digital assets are taxed at 30%, losses cannot be set off against other crypto gains, and 1% TDS is deducted on sale consideration on Indian exchanges. If you route through USDT, note the rupee value of each leg on the day it happens, because your future self will need those figures at filing time.
 
 ## How to Pick the Right Pair as a Beginner
 
@@ -92,7 +92,7 @@ Yes, in practical ways. INR pairs let you trade directly with rupees you deposit
 
 ### Can I lose money just by choosing the wrong trading pair?
 
-You can lose value without any price crash. A thin pair with a wide bid-ask spread, a low-liquidity coin pair, or an accidental conversion through USDT can quietly cost you a few percent. Tax also still applies on completed sales: profits on virtual digital assets are taxed at 30% and 1% TDS applies on sale consideration. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+You can lose value without any price crash. A thin pair with a wide bid-ask spread, a low-liquidity coin pair, or an accidental conversion through USDT can quietly cost you a few percent. Tax also still applies on completed sales: profits on virtual digital assets are taxed at 30% and 1% TDS applies on sale consideration. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Conclusion
 

@@ -85,7 +85,7 @@ For Indian users, WalletConnect usually shows up in a few everyday situations:
 
 **Logging in to Web3 apps.** Some apps use a signed message instead of a password. Signing a login message is normally harmless — it only proves you own the wallet. But never sign a message you cannot read, or one that appears on a website you did not expect.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## WalletConnect vs Browser Extensions
 

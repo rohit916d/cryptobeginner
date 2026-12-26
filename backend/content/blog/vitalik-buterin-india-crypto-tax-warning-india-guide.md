@@ -39,7 +39,7 @@ To understand the warning, it helps to understand the rules themselves. India ta
 
 **Why the two rules combine into a burden.** For a large, infrequent trade, the 30% rate is the main cost and the 1% TDS is a minor cash-flow timing issue. For a small developer making many small transactions, the picture reverses: the 1% TDS applies to each transfer, the record-keeping multiplies with every transaction, and the 30% rate applies to any gain with no way to offset the many small losses that experimentation inevitably produces. That is the mechanism behind Buterin's warning — it is not the rate alone, but the way the rate, the TDS and the no-set-off rule interact for someone doing many small transactions.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Why Small Developers Are the Ones Most Affected
 

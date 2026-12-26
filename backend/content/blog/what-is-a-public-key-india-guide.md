@@ -125,7 +125,7 @@ A few India-specific habits make the learning curve safer:
 - **Keep records.** Note the date, amount, and purpose of each transfer. When you later sell, your records make filing easier.
 - **Remember the tax angle.** Moving crypto between your own wallets is not the same as selling it, but any sale or swap is a taxable transfer under Indian rules.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## A 5-Minute Public Key Check
 

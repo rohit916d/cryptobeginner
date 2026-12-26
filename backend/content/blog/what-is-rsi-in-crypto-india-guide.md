@@ -133,7 +133,7 @@ Do this for a few weeks without trading on it. You will start to see how often R
 
 For Indian users, a few practical points matter. First, RSI works the same on INR pairs as on USDT pairs, but the readings can differ slightly because the pairs move differently — an INR pair includes the rupee's own movement against the dollar. Second, RSI is available on every major FIU-IND registered Indian exchange, so you do not need a foreign platform or a paid tool to use it. Third, beware of Telegram groups and influencers who sell "RSI signals" or "RSI bot" subscriptions: a public indicator cannot be a secret edge, and anyone promising guaranteed profits from RSI is selling a scam, not a strategy.
 
-Finally, the tax angle. If you do trade based on any indicator, remember that every crypto-to-crypto or crypto-to-INR transfer is a taxable event in India: profits are taxed at a flat 30%, plus a 1% TDS on transfers, and losses cannot be set off against gains. Frequent indicator-based trading creates many taxable events and many records to keep. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Finally, the tax angle. If you do trade based on any indicator, remember that every crypto-to-crypto or crypto-to-INR transfer is a taxable event in India: profits are taxed at a flat 30%, plus a 1% TDS on transfers, and losses cannot be set off against gains. Frequent indicator-based trading creates many taxable events and many records to keep. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Conclusion
 

@@ -127,4 +127,4 @@ The lesson is about support desks, not about one exchange. Never share a passwor
 
 The Coinone breach is a reminder that the most dangerous leak is not always the one that steals money. An attacker who takes support records does not need to break into a wallet: the names, phone numbers, passwords and transaction IDs in those records are enough to build a convincing impersonation, and impersonation is how most crypto theft actually happens. Coinone's systems held. Its vendor's did not. For users — in Korea, in India, anywhere — the defence is the same: never give support your password, never reuse one, and never trust a message just because it knows something about you.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.

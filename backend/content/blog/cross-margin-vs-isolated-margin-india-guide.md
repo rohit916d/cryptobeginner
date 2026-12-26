@@ -111,7 +111,7 @@ India has no dedicated law that bans margin trading for individuals, but the pra
 
 There are also tax consequences. Profits from margin and futures trades are treated as income from virtual digital assets, taxed at a flat 30% with no deduction except the cost of acquisition, and 1% TDS applies on transfers in many cases. Losses from one crypto cannot be set off against gains from another, and cannot be carried forward. That means a year of margin trading can leave you with a tax bill on your winning trades while your losing trades give you no relief at all.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 On top of that, the Indian market has its own scam layer around margin trading. Telegram and WhatsApp groups promise "guaranteed profit" margin signals, paid courses sell "secret leverage strategies", and fake trading bots claim to automate margin profits. None of these can deliver what they promise — if a strategy guaranteed profits, nobody would need to sell it. Groups that ask you to deposit money into an unknown platform or share your exchange login are scams, full stop.
 

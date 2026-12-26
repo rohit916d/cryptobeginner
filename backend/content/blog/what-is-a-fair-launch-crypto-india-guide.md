@@ -13,7 +13,7 @@ faqs:
   - question: "How do I know a launch is actually fair?"
     answer: "Check the token contract and its distribution yourself. A genuine fair launch has no pre-minted team allocation, no presale wallets holding a large share of supply, and locked or burned liquidity so the creators cannot pull the pool. Use a block explorer to look at the top holders — if one or two wallets control a big share of the supply before public trading begins, the launch was not as fair as claimed."
   - question: "Can Indians buy tokens at a fair launch?"
-    answer: "Technically yes, through a decentralised exchange using a self-custody wallet, but there are real complications. You need the right network's native coin for gas fees, you may face a 1% TDS when you later sell through an Indian exchange, and any gains are taxed at 30% with no loss set-off. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "Technically yes, through a decentralised exchange using a self-custody wallet, but there are real complications. You need the right network's native coin for gas fees, you may face a 1% TDS when you later sell through an Indian exchange, and any gains are taxed at 30% with no loss set-off. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
 ---
 
 # What Is a Fair Launch in Crypto? A Beginner's Guide
@@ -90,7 +90,7 @@ For Indian beginners, fair launches come with practical complications that go be
 
 There is also the tax angle. Buying a token on a DEX does not trigger tax by itself, but when you later sell — whether on a DEX or through an Indian exchange — the gain is taxed at a flat 30% with no set-off against losses, and a 1% TDS may apply when you convert back to INR through an Indian exchange. Keep records of every swap: the date, the token, the amount, and the INR value at the time. You will need them when you file.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 Finally, remember that no Indian regulator has approved or certified any fair launch, and a token being "fair launched" does not make it legal, safe, or a good investment. The FIU-IND registration of an exchange covers the exchange, not the tokens traded on decentralised platforms. Your protection in a fair launch is your own checking, not any authority.
 

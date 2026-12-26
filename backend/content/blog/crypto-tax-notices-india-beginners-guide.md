@@ -90,7 +90,7 @@ The practical point is simple: a notice is a conversation, and the department ex
 
 Understanding the basic rules helps you see why notices arise. In India, gains from transferring virtual digital assets are taxed at a flat 30% rate, and a 1% TDS generally applies to transfers above a threshold. Losses from crypto cannot be set off against other income or carried forward to later years.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 That is why accurate records matter so much. If your exchange statements, your TDS credits, and your Schedule VDA entries all tell the same story, most mismatches never happen. Keep a simple record for every trade: date, crypto and quantity, INR value at the time, fees, and TDS deducted. Save exchange statements and bank records for several years.
 

@@ -93,7 +93,7 @@ If you want to learn by doing — with a tiny amount:
 - **Sharing the seed phrase.** Anyone with your 12/24-word recovery phrase owns your bitcoin. No legitimate support agent will ever ask for it.
 - **Ignoring taxes.** In India, crypto profits face 30% tax and every transaction triggers 1% TDS. Track everything from day one.
 
-*Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.*
+*Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.*
 
 ## The Bottom Line
 
@@ -120,7 +120,7 @@ The lesson of the walkthrough is not the numbers — prices move constantly, and
 
 Two practical footnotes complete the picture. First, records: save the exchange's transaction statement for every buy and sell, because at ITR time you — not the exchange — are responsible for reporting each gain, and reconstructing a year of small trades from memory is miserable. Most Indian platforms provide downloadable statements, and the TDS deducted appears in your AIS, so cross-check the two. Second, custody: a ₹500 learning balance can reasonably stay on the exchange while you learn, but the habit to build early is knowing the difference between "the exchange holds it for me" and "I hold it myself." The amounts decide when that difference matters; the understanding should come first, while the stakes are small enough that a mistake is a lesson rather than a loss.
 
-*Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.*
+*Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.*
 
 ## Keep Learning
 

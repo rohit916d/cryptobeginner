@@ -77,7 +77,7 @@ Treat dominance as one instrument on a dashboard, not as the steering wheel.
 
 For Indian readers, dominance has one extra layer of relevance: **tax efficiency of attention**. India applies a 30% tax on crypto profits plus 1% TDS on transactions, which makes frequent rotation between dozens of altcoins expensive and complicated to track. Understanding dominance helps you see the big picture — whether the market is in a Bitcoin-led phase or an altcoin-led phase — without needing to chase every small coin individually. Fewer, more deliberate decisions are kinder to both your portfolio and your tax filing.
 
-*Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.*
+*Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.*
 
 ## Reading Dominance Alongside Two Companion Numbers
 

@@ -13,7 +13,7 @@ faqs:
   - question: "Does approving the cap release 520 million ADA at once?"
     answer: "No. The cap is an info action that sets a budget ceiling only. Every individual withdrawal still needs its own proposal, support from 67% of delegated representative (DRep) voting stake, and approval from the Constitutional Committee before any ADA moves."
   - question: "What does this mean for ADA holders in India?"
-    answer: "Nothing changes automatically for your holdings: no new coins are created for you and no action is required. If you hold ADA in your own wallet you may be able to delegate voting power to a DRep, while ADA kept on an exchange depends on that platform's policy. Indian tax rules still apply to gains — a flat 30% tax with 1% TDS on transfers above the threshold. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "Nothing changes automatically for your holdings: no new coins are created for you and no action is required. If you hold ADA in your own wallet you may be able to delegate voting power to a DRep, while ADA kept on an exchange depends on that platform's policy. Indian tax rules still apply to gains — a flat 30% tax with 1% TDS on transfers above the threshold. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
 ---
 
 # Cardano Proposes 520M ADA Treasury Cap: India Guide
@@ -90,7 +90,7 @@ For readers in India, a few practical points cut through the governance detail:
 - **Your holdings do not change.** The proposal does not create, remove or move ADA in anyone's wallet. There is no claim to file and no deadline for ordinary holders.
 - **Voting power depends on where your ADA sits.** Cardano governance works through delegation: holders who keep ADA in their own compatible wallet can delegate voting power to a DRep. If your ADA sits on an Indian or foreign exchange, whether and how that voting power is used depends on the platform's policy — the exchange, not you, controls the keys.
 - **Beware fake voting links.** Governance headlines are a favourite hook for scams. Any message asking you to "connect your wallet to claim" ADA, or to enter your recovery phrase to vote, is a theft attempt. Legitimate delegation never requires sharing your seed phrase with anyone.
-- **Taxes still apply as usual.** Governance news does not change Indian tax treatment. Gains from virtual digital assets are taxed at a flat 30%, with 1% TDS on transfers above the applicable threshold, and losses generally cannot be set off against other income. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+- **Taxes still apply as usual.** Governance news does not change Indian tax treatment. Gains from virtual digital assets are taxed at a flat 30%, with 1% TDS on transfers above the applicable threshold, and losses generally cannot be set off against other income. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 - **Rupee prices include local factors.** ADA's price in INR on Indian exchanges reflects the global dollar price, the rupee exchange rate, and local demand and spreads. A governance vote abroad does not by itself set the rupee price you see.
 
 ## Questions to Ask When You See a Treasury Headline
@@ -116,7 +116,7 @@ It is a proposed Net Change Limit — a ceiling on how much ADA can be withdrawn
 No. The cap is an info action that sets a budget ceiling only. Every individual withdrawal still needs its own proposal, support from 67% of delegated representative (DRep) voting stake, and approval from the Constitutional Committee before any ADA moves.
 
 **What does this mean for ADA holders in India?**
-Nothing changes automatically for your holdings: no new coins are created for you and no action is required. If you hold ADA in your own wallet you may be able to delegate voting power to a DRep, while ADA kept on an exchange depends on that platform's policy. Indian tax rules still apply to gains — a flat 30% tax with 1% TDS on transfers above the threshold. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Nothing changes automatically for your holdings: no new coins are created for you and no action is required. If you hold ADA in your own wallet you may be able to delegate voting power to a DRep, while ADA kept on an exchange depends on that platform's policy. Indian tax rules still apply to gains — a flat 30% tax with 1% TDS on transfers above the threshold. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Keep Learning
 

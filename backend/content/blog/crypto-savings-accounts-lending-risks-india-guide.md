@@ -10,7 +10,7 @@ faqs:
   - question: "Are crypto savings accounts safe?"
     answer: "No crypto savings account is risk-free. Unlike a bank deposit, your coins are usually lent out or locked in a smart contract, and there is no deposit insurance for crypto in India. If the platform fails, the borrower defaults, or a smart contract is exploited, your funds can be delayed, reduced, or lost entirely. Treat any interest rate as a signal of risk, not safety."
   - question: "Is interest earned on crypto taxed in India?"
-    answer: "Crypto income is generally taxed at a flat 30% under India's virtual digital asset rules, and a 1% TDS may apply on transfers in certain cases, with no set-off of losses against other income. Interest received in crypto is still crypto income, so keep a record of every credit, its date, and its INR value. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "Crypto income is generally taxed at a flat 30% under India's virtual digital asset rules, and a 1% TDS may apply on transfers in certain cases, with no set-off of losses against other income. Interest received in crypto is still crypto income, so keep a record of every credit, its date, and its INR value. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
   - question: "What is the difference between a crypto savings account and a bank savings account?"
     answer: "A bank savings account holds a regulated deposit, usually protected by deposit insurance up to a limit, and you can generally withdraw on demand. A crypto savings account is not a deposit at all — it is a lending or yield product where your coins are put to work and your return depends on borrowers, markets, and code. That is why the advertised rate can look much higher, and why the downside can be much larger too."
 ---
@@ -85,7 +85,7 @@ Fake savings apps and Telegram groups promising fixed daily returns are one of t
 
 India does not have a dedicated law licensing crypto savings or lending products. What exists is a framework around them: exchanges serving Indian users must register with FIU-IND under anti-money-laundering rules, and crypto income is taxed under the virtual digital asset regime. A savings product offered through an FIU-IND registered Indian exchange is not thereby "approved" or "guaranteed" — registration is an anti-money-laundering obligation, not a safety certificate. Offshore platforms marketing savings products to Indians may not be registered at all, which makes recovery far harder if something goes wrong.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. Interest credited in crypto counts as crypto income, so record every credit with its date and INR value, and keep withdrawal and deposit records from the platform. If the platform later collapses, those records are also your evidence for any complaint or tax filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. Interest credited in crypto counts as crypto income, so record every credit with its date and INR value, and keep withdrawal and deposit records from the platform. If the platform later collapses, those records are also your evidence for any complaint or tax filing.
 
 For payments, stick to INR routes you can trace — UPI or bank transfer through a registered Indian exchange — rather than sending funds to an unknown wallet address promoted in a chat group. Untraceable deposits are the scammer's favourite starting point.
 
@@ -116,7 +116,7 @@ No crypto savings account is risk-free. Unlike a bank deposit, your coins are us
 
 ### Is interest earned on crypto taxed in India?
 
-Crypto income is generally taxed at a flat 30% under India's virtual digital asset rules, and a 1% TDS may apply on transfers in certain cases, with no set-off of losses against other income. Interest received in crypto is still crypto income, so keep a record of every credit, its date, and its INR value. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Crypto income is generally taxed at a flat 30% under India's virtual digital asset rules, and a 1% TDS may apply on transfers in certain cases, with no set-off of losses against other income. Interest received in crypto is still crypto income, so keep a record of every credit, its date, and its INR value. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ### What is the difference between a crypto savings account and a bank savings account?
 

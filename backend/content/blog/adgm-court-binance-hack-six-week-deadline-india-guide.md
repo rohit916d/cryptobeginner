@@ -109,7 +109,7 @@ But the case carries four lessons that are directly relevant in India:
 
 **Watch out for recovery scams.** The on-chain notices sent on 1 December are now a template that scammers can imitate. A genuine court notice arrives as a tiny payment with a link to court documents; a fake one arrives the same way, with a link to a phishing site. Never click a link in an unexpected crypto payment, never send funds to "verify" an address, and never pay anyone who claims they can recover stolen crypto for you. If you receive an unexplained payment with a message attached, check the transaction on a block explorer and ask your exchange's support team whether your account is affected.
 
-On tax, nothing in this ruling changes the position for Indian users. Crypto income remains taxed at a flat 30% on gains, with 1% TDS on transfers above the threshold, and losses cannot be set off against other income. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+On tax, nothing in this ruling changes the position for Indian users. Crypto income remains taxed at a flat 30% on gains, with 1% TDS on transfers above the threshold, and losses cannot be set off against other income. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## What to Watch Next
 

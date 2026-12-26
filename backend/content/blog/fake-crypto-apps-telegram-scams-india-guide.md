@@ -85,7 +85,7 @@ Stop paying immediately, even if the screen shows a large balance. A fake balanc
 
 Save everything: screenshots of the app, group chats, the admin's username, and your UPI or bank transaction references. Inform your bank about the transfer, and report the incident on India's national cybercrime reporting portal or by calling the 1930 cybercrime helpline. Reporting quickly matters because payment trails go cold fast. Finally, leave the group and warn others still in it.
 
-One related point for genuine platforms: on a real Indian exchange, tax deductions follow published rules. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. A stranger on Telegram asking you to pay "tax" separately to unlock a withdrawal is not following any real tax process — that demand is itself the scam.
+One related point for genuine platforms: on a real Indian exchange, tax deductions follow published rules. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. A stranger on Telegram asking you to pay "tax" separately to unlock a withdrawal is not following any real tax process — that demand is itself the scam.
 
 ## Frequently Asked Questions
 

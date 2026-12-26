@@ -12,7 +12,7 @@ faqs:
   - question: "Do I need governance tokens to use a DeFi app?"
     answer: "Usually not. Most decentralised apps let anyone swap, lend, or borrow without holding the governance token. The token is mainly needed if you want to vote on proposals or delegate your vote to someone else. Many beginners simply read proposals and follow vote results for free before deciding whether participation interests them at all."
   - question: "Are governance token rewards or airdrops taxed in India?"
-    answer: "Tokens received for free, including many airdrops, are generally treated as income at their value when received, and later transfers of virtual digital assets fall under India's crypto tax framework. Keep the date, quantity, and rupee value of anything you receive. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "Tokens received for free, including many airdrops, are generally treated as income at their value when received, and later transfers of virtual digital assets fall under India's crypto tax framework. Keep the date, quantity, and rupee value of anything you receive. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
 ---
 
 Governance tokens are one of the most misunderstood parts of crypto, especially for beginners in India who hear that holders "own" a project. In simple words, **governance tokens** are digital tokens that let holders vote on decisions inside a crypto app — such as changing a fee, spending a shared treasury, or upgrading how the app works. This guide explains how that voting really works, where its limits are, and why a token vote differs from owning a company share.
@@ -105,7 +105,7 @@ A safer habit costs nothing: reach the project's forum and voting page only thro
 
 ## The India Angle: Records and Tax
 
-If you receive governance tokens through an airdrop or buy them with INR after a UPI deposit, keep records: date, quantity, rupee value, and platform used. Free tokens are generally treated as income at receipt value, and later sales or swaps are transfers of a virtual digital asset. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+If you receive governance tokens through an airdrop or buy them with INR after a UPI deposit, keep records: date, quantity, rupee value, and platform used. Free tokens are generally treated as income at receipt value, and later sales or swaps are transfers of a virtual digital asset. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## The Bottom Line
 
@@ -117,7 +117,7 @@ A governance token is a ballot, not a share certificate: it lets holders vote on
 
 **Do I need governance tokens to use a DeFi app?** Usually not. Most decentralised apps let anyone swap, lend, or borrow without holding the governance token. The token is mainly needed if you want to vote on proposals or delegate your vote. Many beginners simply read proposals and follow vote results for free first.
 
-**Are governance token rewards or airdrops taxed in India?** Tokens received for free, including many airdrops, are generally treated as income at their value when received, and later transfers fall under India's crypto tax framework. Keep the date, quantity, and rupee value of anything you receive. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+**Are governance token rewards or airdrops taxed in India?** Tokens received for free, including many airdrops, are generally treated as income at their value when received, and later transfers fall under India's crypto tax framework. Keep the date, quantity, and rupee value of anything you receive. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 
 Not every token that lets holders vote carries real control; [how fan tokens work](/blog/what-are-fan-tokens-india-guide/) is a useful contrast with governance tokens.

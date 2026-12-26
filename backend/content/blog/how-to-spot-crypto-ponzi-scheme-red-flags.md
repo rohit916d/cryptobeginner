@@ -1,7 +1,7 @@
 ---
 title: "How to Spot a Crypto Ponzi Scheme: 10 Red Flags for Indians"
 category: "Security"
-excerpt: "Crypto Ponzi schemes have drained crores from Indian families. Learn how they work, the 10 red flags that expose them, and a simple verification checklist to protect your money."
+excerpt: "Crypto Ponzi schemes have drained crores from Indian families. Learn how they work, the 10 red flags that expose them, and a simple verification checklist…"
 read_time: 8
 author: Crypto Beginner Editorial Team
 cover_image: "/covers/security.jpg"

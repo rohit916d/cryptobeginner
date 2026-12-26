@@ -1,7 +1,7 @@
 ---
 title: "Should You Invest in Bitcoin or Ethereum First? An Honest Comparison"
 category: "Bitcoin"
-excerpt: "Bitcoin vs Ethereum: which should a beginner buy first? An honest, hype-free comparison of how they differ, who each suits, and the risks Indian investors should weigh before choosing."
+excerpt: "Bitcoin vs Ethereum: which should a beginner buy first? An honest, hype-free comparison of how they differ, who each suits, and the risks Indian investors…"
 read_time: 8
 author: Crypto Beginner Editorial Team
 cover_image: "/covers/bitcoin.jpg"
@@ -71,7 +71,7 @@ Before choosing, understand what can go wrong with both:
 
 **Ethereum carries extra technical risk.** Ethereum changes often — major upgrades have altered its issuance, fee structure, and staking mechanics. Upgrades sometimes get delayed or have bugs. Bitcoin changes almost never, which is boring but predictable.
 
-**Regulatory risk in India is real for both.** Crypto is legal to own and trade in India, but the rules are strict and can change. Tax note: crypto tax rules can change — the 30% rate on crypto gains and 1% TDS on transfers described here were current as of September 2026. Verify the latest rules before filing. A harsh new regulation could affect prices or access, and no one can predict it.
+**Regulatory risk in India is real for both.** Crypto is legal to own and trade in India, but the rules are strict and can change. Tax note: crypto tax rules can change — the 30% rate on crypto gains and 1% TDS on transfers described here were last checked in December 2026. Verify the latest rules before filing. A harsh new regulation could affect prices or access, and no one can predict it.
 
 **Scams target both.** Fake "double your BTC" schemes, phishing sites mimicking exchanges, and Telegram tipsters promising "guaranteed ETH returns" are everywhere. Neither Bitcoin nor Ethereum needs a middleman to be bought — if someone asks you to send coins to them first, it's a scam.
 

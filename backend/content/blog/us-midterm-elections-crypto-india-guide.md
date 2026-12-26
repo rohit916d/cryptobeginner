@@ -64,7 +64,7 @@ Understanding those limits is itself a form of protection. Much of the misinform
 
 ## Why This Matters for Indian Users
 
-India has its own crypto framework, and nothing in the US election changes it directly. Crypto is not legal tender in India, but buying, holding, and selling it is not illegal. Gains on virtual digital assets are taxed at a flat 30% plus cess, losses cannot be set off against other income, and a 1% TDS applies on transfers. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. Exchanges serving Indian users must register with India's Financial Intelligence Unit (FIU-IND) under anti-money-laundering rules.
+India has its own crypto framework, and nothing in the US election changes it directly. Crypto is not legal tender in India, but buying, holding, and selling it is not illegal. Gains on virtual digital assets are taxed at a flat 30% plus cess, losses cannot be set off against other income, and a 1% TDS applies on transfers. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. Exchanges serving Indian users must register with India's Financial Intelligence Unit (FIU-IND) under anti-money-laundering rules.
 
 So why follow a US vote at all? Three reasons.
 

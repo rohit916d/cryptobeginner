@@ -57,7 +57,7 @@ A natural worry for readers is whether this enforcement action means ordinary cr
 
 The dividing line is not "crypto versus no crypto". It is "authorised channel versus unauthorised channel". A rupee transfer through a bank and a stablecoin transfer through an unlicensed platform can have the same economic effect — money ends up abroad — but only one of them goes through the system FEMA requires. That is the distinction the ED is enforcing.
 
-There is a related distinction worth keeping in mind. India taxes crypto gains at a flat 30%, with 1% TDS on many transactions, and losses generally cannot be set off against other income. Tax compliance and FEMA compliance are separate obligations: paying tax on a trade does not make an unauthorised cross-border transfer lawful, and using an authorised channel does not remove your tax duties. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+There is a related distinction worth keeping in mind. India taxes crypto gains at a flat 30%, with 1% TDS on many transactions, and losses generally cannot be set off against other income. Tax compliance and FEMA compliance are separate obligations: paying tax on a trade does not make an unauthorised cross-border transfer lawful, and using an authorised channel does not remove your tax duties. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## What Searches Mean — and What They Do Not Mean
 

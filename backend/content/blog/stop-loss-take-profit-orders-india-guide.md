@@ -84,7 +84,7 @@ Exact screens differ, but the flow is similar everywhere: open the INR pair, cho
 
 Be blunt about the limits. A stop-loss does not protect you if the exchange is down during a crash, if you hold the asset in your own wallet rather than on the exchange where the order sits, or if a project fails, a token is delisted, or you are scammed — in those cases the price itself, or access to the asset, is the problem. A take-profit order also stops at its target: re-buying higher out of regret turns a disciplined exit into an undisciplined re-entry.
 
-Neither order type changes the tax picture. In India, gains on virtual digital assets are taxed at 30% under current rules, with 1% TDS applicable on transfers, and losses generally cannot be set off against other income. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing, and keep a record of every triggered order — entry price, exit price, date, and fees.
+Neither order type changes the tax picture. In India, gains on virtual digital assets are taxed at 30% under current rules, with 1% TDS applicable on transfers, and losses generally cannot be set off against other income. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing, and keep a record of every triggered order — entry price, exit price, date, and fees.
 
 ## A Simple Planning Checklist
 

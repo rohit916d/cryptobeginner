@@ -120,7 +120,7 @@ You probably will never mine a block or run a validator yourself — and that is
 3. **Spotting scams.** Be wary of any scheme that promises you a share of "block rewards" for a small upfront payment, a Telegram group, or a UPI deposit. Real block rewards go to people who mine or validate — they are not handed out by strangers on WhatsApp. Fake mining apps and "cloud mining" schemes are a common trap in India.
 4. **Understanding mining claims.** If someone tells you mining is "free money", remember the costs: electricity, hardware, and competition. In India, where electricity is not free and summers are hot, home mining of major coins is rarely profitable for a beginner, and many cloud-mining offers are scams.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. Rewards earned from mining or staking are generally treated as income from virtual digital assets in India, so keep records of any rewards you receive.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. Rewards earned from mining or staking are generally treated as income from virtual digital assets in India, so keep records of any rewards you receive.
 
 ## A 5-Minute Block Reward Check
 

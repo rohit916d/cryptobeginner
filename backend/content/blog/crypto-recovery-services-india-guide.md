@@ -110,7 +110,7 @@ If you have already sent money to a recovery service and now suspect it was a sc
 4. **Tell your bank and exchange.** If you paid by bank transfer or UPI, inform your bank immediately. If you sent crypto from an exchange, ask the exchange to flag the receiving address.
 5. **Warn others.** Reporting the scammer's accounts and website helps protect the next victim.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. If you lost crypto to fraud, keep your records anyway: a loss does not erase the need to report your transactions, and your records may be needed for a police complaint or an insurance claim.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. If you lost crypto to fraud, keep your records anyway: a loss does not erase the need to report your transactions, and your records may be needed for a police complaint or an insurance claim.
 
 ## What To Do Instead of Hiring a Recovery Service
 

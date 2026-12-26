@@ -67,7 +67,7 @@ Adoption statistics can make crypto sound officially welcomed in India. It is no
 - Profits from selling crypto are taxed at a flat **30%**, and a **1% TDS** applies to transfers above the specified thresholds. Losses cannot be set off against other income. Our full breakdown is in the [crypto tax guide: 30% tax and 1% TDS explained](/blog/crypto-tax-india-30-percent-1-percent-tds/).
 - Exchanges that serve Indian users must register with **FIU-IND** and follow KYC and anti-money-laundering rules. Before using any platform, check it the way we explain in [how to check if an exchange is FIU-registered](/blog/how-to-check-if-exchange-is-fiu-registered-india-guide/).
 
-> Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+> Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 In short, India pairs the world's highest grassroots adoption with one of the world's stricter tax treatments. The ranking reflects the behaviour of users, not a policy endorsement.
 
@@ -121,7 +121,7 @@ A statistics page is only useful if its numbers can be trusted, so here is how t
 
 **Figures are quoted as published.** Where a source gives an approximation (such as "roughly $338 billion"), we keep the approximation rather than inventing false precision. Where estimates from different firms disagree — as ownership counts often do — we say so on the page instead of picking the largest number.
 
-**Reviewed on a fixed cadence.** This page is reviewed whenever Chainalysis publishes a new annual edition of the index (normally each September), and the headline figures, rankings, and top-five table are updated to the new edition at that point. If a cited source issues a correction or a materially revised figure between editions, we update the page and note the change. Tax and regulatory statements follow the same discipline as the rest of this site: they carry a dated qualifier (the 30% rate and 1% TDS described here were current as of September 2026) and are checked against the latest rules before republication.
+**Reviewed on a fixed cadence.** This page is reviewed whenever Chainalysis publishes a new annual edition of the index (normally each September), and the headline figures, rankings, and top-five table are updated to the new edition at that point. If a cited source issues a correction or a materially revised figure between editions, we update the page and note the change. Tax and regulatory statements follow the same discipline as the rest of this site: they carry a dated qualifier (the 30% rate and 1% TDS described here were last checked in December 2026) and are checked against the latest rules before republication.
 
 **Corrections are welcome.** If you spot a figure here that does not match the cited source, that is exactly the kind of error we want to fix — accuracy is the entire point of a reference page like this one.
 

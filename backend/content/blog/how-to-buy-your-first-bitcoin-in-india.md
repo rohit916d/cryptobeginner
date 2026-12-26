@@ -6,6 +6,7 @@ read_time: 8
 author: Crypto Beginner Editorial Team
 cover_image: "/covers/bitcoin.jpg"
 created_at: "2026-09-29T11:00:00+00:00"
+updated_at: "2026-12-24"
 faqs:
   - question: "How much money do I need to buy Bitcoin in India?"
     answer: "You don't need to buy a whole Bitcoin. Most Indian exchanges let you start with as little as ₹100. Bitcoin is divisible into tiny fractions called satoshis, so you can own a small piece of one Bitcoin. Start with an amount you are comfortable completely losing while you learn."
@@ -124,7 +125,7 @@ Buying Bitcoin isn't free, but the costs are modest:
 - **Withdrawal fee:** moving Bitcoin off the exchange incurs a network fee (varies with blockchain congestion)
 - **Tax:** profits are taxed at 30% (plus surcharge and cess) in India, and 1% TDS applies on crypto transfers
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ### What a ₹1,000 first buy actually costs
 
@@ -228,7 +229,7 @@ Most first purchases in India happen through UPI, because it is instant and fami
 5. **Place the buy order.** Go to the BTC/INR trading pair, choose a market buy, enter the rupee amount, and review the summary screen: the quantity of BTC, the trading fee, and the total. Confirm only when all three look right.
 6. **Verify and record.** Your order history should now show the completed buy. Save a screenshot and note the date, amount, and BTC quantity for your tax records.
 
-Two tax points belong in every UPI walkthrough, because the deposit screen never shows them. First, 1% TDS applies to crypto transfers and sales under India's current rules, deducted by the exchange in most cases. Second, any profit when you eventually sell is taxed at a flat 30% (plus surcharge and cess). Buying itself is not taxed, but the records you keep from this first deposit are what make filing straightforward later. (Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.) If a deposit gets stuck, our guide to [depositing INR on exchanges with UPI](https://cryptobeginner.in/blog/upi-to-crypto-how-indians-deposit-inr-on-exchanges) covers the common failure modes and fixes.
+Two tax points belong in every UPI walkthrough, because the deposit screen never shows them. First, 1% TDS applies to crypto transfers and sales under India's current rules, deducted by the exchange in most cases. Second, any profit when you eventually sell is taxed at a flat 30% (plus surcharge and cess). Buying itself is not taxed, but the records you keep from this first deposit are what make filing straightforward later. (Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.) If a deposit gets stuck, our guide to [depositing INR on exchanges with UPI](https://cryptobeginner.in/blog/upi-to-crypto-how-indians-deposit-inr-on-exchanges) covers the common failure modes and fixes.
 
 ## Common Mistakes First-Time Buyers in India Make
 

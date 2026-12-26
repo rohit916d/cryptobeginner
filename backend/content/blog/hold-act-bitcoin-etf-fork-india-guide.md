@@ -12,7 +12,7 @@ faqs:
   - question: "What happens to forked coins in a Bitcoin ETF today?"
     answer: "Today it depends on each fund's own documents. Some large issuers reserve the right to choose which chain the fund follows and to sell, keep or abandon coins created on the other chain. Shareholders generally have no direct claim on a forked coin and no vote on the decision, which is exactly the gap the HOLD Act is aimed at."
   - question: "Does the HOLD Act affect crypto users in India?"
-    answer: "Not directly, because it would apply to US-listed funds, not to Indian exchanges or Indian wallets. Indirectly it matters because US spot Bitcoin ETFs hold a large share of Bitcoin, so how their issuers treat a fork could affect which chain gets market support and how prices behave. Indian tax rules would be unchanged: gains from virtual digital assets are taxed at a flat 30% with 1% TDS on transfers above the threshold. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "Not directly, because it would apply to US-listed funds, not to Indian exchanges or Indian wallets. Indirectly it matters because US spot Bitcoin ETFs hold a large share of Bitcoin, so how their issuers treat a fork could affect which chain gets market support and how prices behave. Indian tax rules would be unchanged: gains from virtual digital assets are taxed at a flat 30% with 1% TDS on transfers above the threshold. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
 ---
 
 # HOLD Act: Bitcoin ETF Fork Rules Explained for India
@@ -75,7 +75,7 @@ For a reader in India, the effects are indirect but real, and they are worth sep
 
 **Prices in rupees can still move.** US ETFs hold enough Bitcoin that their fork decisions could affect global prices, and Indian prices track the global dollar price converted into rupees, sometimes with a local premium or discount. A contentious fork anywhere is therefore a volatility event everywhere, including on INR pairs. Understanding that a split creates two assets with two prices — and that early prices for the smaller chain are often chaotic — is basic protective knowledge.
 
-**Tax does not care about the story.** However a fork plays out, Indian tax treatment is unchanged: gains from virtual digital assets are taxed at a flat 30%, losses cannot be set off against other income, and a 1% TDS applies on sell and transfer transactions above the threshold limits. Receiving a forked coin, and later selling it, creates record-keeping questions of its own, so keeping complete transaction records matters more, not less, around unusual events. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+**Tax does not care about the story.** However a fork plays out, Indian tax treatment is unchanged: gains from virtual digital assets are taxed at a flat 30%, losses cannot be set off against other income, and a 1% TDS applies on sell and transfer transactions above the threshold limits. Receiving a forked coin, and later selling it, creates record-keeping questions of its own, so keeping complete transaction records matters more, not less, around unusual events. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## The Bigger Lesson: Read the Rulebook You Are Buying
 
@@ -98,7 +98,7 @@ The HOLD Act is a proposed US law introduced by Senator Cynthia Lummis on 9 Dece
 Today it depends on each fund's own documents. Some large issuers reserve the right to choose which chain the fund follows and to sell, keep or abandon coins created on the other chain. Shareholders generally have no direct claim on a forked coin and no vote on the decision, which is exactly the gap the HOLD Act is aimed at.
 
 **Does the HOLD Act affect crypto users in India?**
-Not directly, because it would apply to US-listed funds, not to Indian exchanges or Indian wallets. Indirectly it matters because US spot Bitcoin ETFs hold a large share of Bitcoin, so how their issuers treat a fork could affect which chain gets market support and how prices behave. Indian tax rules would be unchanged: gains from virtual digital assets are taxed at a flat 30% with 1% TDS on transfers above the threshold. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Not directly, because it would apply to US-listed funds, not to Indian exchanges or Indian wallets. Indirectly it matters because US spot Bitcoin ETFs hold a large share of Bitcoin, so how their issuers treat a fork could affect which chain gets market support and how prices behave. Indian tax rules would be unchanged: gains from virtual digital assets are taxed at a flat 30% with 1% TDS on transfers above the threshold. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Keep Learning
 

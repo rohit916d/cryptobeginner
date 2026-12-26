@@ -12,7 +12,7 @@ faqs:
   - question: "Can escrow guarantee I will not be scammed?"
     answer: "No service can guarantee that. Genuine escrow reduces one specific risk — the other side taking your money or crypto and disappearing before completing their part. It does not protect you from fake escrow websites, reversed bank payments, stolen accounts, or deals that were dishonest from the start, so verification still matters."
   - question: "Do I pay tax if I use escrow to buy crypto in India?"
-    answer: "Escrow does not change India's tax rules. Buying and later selling crypto is still a transfer of a virtual digital asset, so keep records of dates, amounts in rupees, fees and the other party's details where available. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "Escrow does not change India's tax rules. Buying and later selling crypto is still a transfer of a virtual digital asset, so keep records of dates, amounts in rupees, fees and the other party's details where available. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
 ---
 
 Imagine you agree to buy crypto from a stranger online. If you send rupees first, they might never send the crypto. If they send the crypto first, you might never pay. A **crypto escrow service** exists to break this deadlock: a neutral third party holds the asset until both sides have done what they promised, and only then releases it.
@@ -71,7 +71,7 @@ A useful Indian reality check: legitimate Indian exchanges operate with KYC veri
 
 Using escrow does not make a transaction invisible or tax-free. When you buy crypto, note the date, the rupee amount paid, fees, and how much crypto you received. When you later sell or swap it, that is a transfer that belongs in your records for Schedule VDA reporting. If the other party is an individual, details may be limited, which is another reason platform trades with proper records are easier to account for than informal chat-based deals.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing, and consider a qualified tax professional for anything beyond simple purchases.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing, and consider a qualified tax professional for anything beyond simple purchases.
 
 ## The Bottom Line
 

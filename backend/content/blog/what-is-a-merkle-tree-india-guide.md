@@ -87,7 +87,7 @@ A second appearance is in wallet behaviour. If your mobile wallet syncs quickly 
 
 You may also encounter the term in Indian crypto discussions, social media threads, and tutorial videos. When you do, apply a simple test: is the speaker using the Merkle tree to explain how something is verified, or merely as impressive-sounding decoration? The first is education; the second is often marketing. Real explanations will mention leaves, a root, and a short proof. Vague claims about "Merkle security" with no verifiable proof to show you are worth ignoring.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described on this site were current as of September 2026. Verify the latest rules before filing. Merkle trees themselves have no tax effect, but the transactions they help verify are the same ones you should record — dates, amounts in INR, and transaction IDs — because accurate records make filing far simpler later.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described on this site were last checked in December 2026. Verify the latest rules before filing. Merkle trees themselves have no tax effect, but the transactions they help verify are the same ones you should record — dates, amounts in INR, and transaction IDs — because accurate records make filing far simpler later.
 
 ## Conclusion
 

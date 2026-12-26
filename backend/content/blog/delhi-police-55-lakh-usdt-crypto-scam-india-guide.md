@@ -10,7 +10,7 @@ faqs:
   - question: "How did the Delhi ₹55 lakh USDT crypto scam work?"
     answer: "According to Delhi Police, the accused first built trust with a small, completed deal — ₹36 lakh in cash for 36,000 USDT delivered into the victim's Trust Wallet on 3 October. The next day, the victim paid ₹55 lakh in cash for 55,000 USDT, and the accused then withdrew the cryptocurrency from his wallet. The pattern is a classic trust-first trap: a real first transaction makes the second, larger one feel safe."
   - question: "Is buying USDT with cash in person legal in India?"
-    answer: "Cash-for-crypto deals with strangers sit in a grey and risky zone. India taxes crypto gains at a flat 30% with 1% TDS on covered transfers, and platforms serving Indian users should be registered with FIU-IND, the anti-money-laundering regulator. A cash deal leaves almost no paper trail, which is exactly why fraudsters prefer it. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "Cash-for-crypto deals with strangers sit in a grey and risky zone. India taxes crypto gains at a flat 30% with 1% TDS on covered transfers, and platforms serving Indian users should be registered with FIU-IND, the anti-money-laundering regulator. A cash deal leaves almost no paper trail, which is exactly why fraudsters prefer it. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
   - question: "What should I do if I am cheated in a crypto deal in India?"
     answer: "Report it immediately on the National Cybercrime Reporting Portal at cybercrime.gov.in or by calling the helpline 1930, and file a complaint at your local police station with every detail — wallet addresses, transaction IDs, chats and payment proof. Save screenshots before anything is deleted, and do not pay anyone who promises to recover your funds for a fee, because recovery-fee offers are themselves a common second scam."
 ---
@@ -147,7 +147,7 @@ If you are approached with a crypto investment offer, or you think you have alre
 4. If the funds went to an exchange wallet, contact that exchange's support team quickly with the transaction details and your police complaint number.
 5. Do not pay anyone who offers to recover your funds for a fee. Recovery-fee offers are themselves one of the most common second-stage scams, and they target people who have already lost money once.
 
-**About tax:** Buying, selling or transferring crypto in India has tax consequences. Gains are taxed at a flat 30% plus a 4% cess, with 1% TDS on covered transfers, and losses cannot be set off against other income. Cash deals do not make the tax disappear — they only make it harder to prove what happened. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+**About tax:** Buying, selling or transferring crypto in India has tax consequences. Gains are taxed at a flat 30% plus a 4% cess, with 1% TDS on covered transfers, and losses cannot be set off against other income. Cash deals do not make the tax disappear — they only make it harder to prove what happened. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Frequently Asked Questions
 
@@ -157,7 +157,7 @@ According to Delhi Police, the accused first built trust with a small, completed
 
 ### Is buying USDT with cash in person legal in India?
 
-Cash-for-crypto deals with strangers sit in a grey and risky zone. India taxes crypto gains at a flat 30% with 1% TDS on covered transfers, and platforms serving Indian users should be registered with FIU-IND, the anti-money-laundering regulator. A cash deal leaves almost no paper trail, which is exactly why fraudsters prefer it. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Cash-for-crypto deals with strangers sit in a grey and risky zone. India taxes crypto gains at a flat 30% with 1% TDS on covered transfers, and platforms serving Indian users should be registered with FIU-IND, the anti-money-laundering regulator. A cash deal leaves almost no paper trail, which is exactly why fraudsters prefer it. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ### What should I do if I am cheated in a crypto deal in India?
 

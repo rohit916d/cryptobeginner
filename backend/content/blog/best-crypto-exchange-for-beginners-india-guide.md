@@ -81,7 +81,7 @@ Check whether the platform:
 - Provides downloadable tax reports or Form 16A
 - Clearly explains TDS in its help centre
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## 6. Customer Support Quality
 

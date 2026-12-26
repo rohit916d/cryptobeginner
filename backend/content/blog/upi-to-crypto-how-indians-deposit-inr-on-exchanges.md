@@ -8,7 +8,7 @@ cover_image: "/covers/trading-basics.jpg"
 created_at: "2026-09-30T13:22:15+00:00"
 faqs:
   - question: "Is it legal to deposit INR on a crypto exchange using UPI?"
-    answer: "Yes — buying and selling crypto is legal in India; there is no ban on owning or trading it. UPI itself is just a payment rail, and using it to deposit money onto a registered Indian exchange is a normal banking transaction. What you must handle yourself is tax: profits from crypto transfers are taxed at a flat 30% (plus surcharge and cess), and a 1% TDS applies on transactions above thresholds. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "Yes — buying and selling crypto is legal in India; there is no ban on owning or trading it. UPI itself is just a payment rail, and using it to deposit money onto a registered Indian exchange is a normal banking transaction. What you must handle yourself is tax: profits from crypto transfers are taxed at a flat 30% (plus surcharge and cess), and a 1% TDS applies on transactions above thresholds. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
   - question: "My UPI deposit to a crypto exchange failed. What should I do?"
     answer: "First, don't panic and don't immediately retry ten times — each failed attempt can trigger your bank's fraud filters. Check the usual suspects: your bank's daily UPI limit (most banks cap transfers around ₹1,00,000 per day), whether your bank blocks crypto-related transactions (some do), and whether you typed the exchange's reference details correctly. If the money left your bank account but never reached the exchange, contact the exchange's support with your UPI transaction ID (UTR number) — they can trace it. Funds stuck this way are almost always recoverable; it just takes patience and a proper support ticket."
   - question: "How long does a UPI deposit to a crypto exchange take?"
@@ -162,7 +162,7 @@ How to plan around all three: for a first deposit, start with a small test amoun
 
 ### Is it legal to deposit INR on a crypto exchange using UPI?
 
-Yes — buying and selling crypto is legal in India; there is no ban on owning or trading it. UPI itself is just a payment rail, and using it to deposit money onto a registered Indian exchange is a normal banking transaction. What you must handle yourself is tax: profits from crypto transfers are taxed at a flat 30% (plus surcharge and cess), and a 1% TDS applies on transactions above thresholds. *Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.*
+Yes — buying and selling crypto is legal in India; there is no ban on owning or trading it. UPI itself is just a payment rail, and using it to deposit money onto a registered Indian exchange is a normal banking transaction. What you must handle yourself is tax: profits from crypto transfers are taxed at a flat 30% (plus surcharge and cess), and a 1% TDS applies on transactions above thresholds. *Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.*
 
 ### My UPI deposit to a crypto exchange failed. What should I do?
 

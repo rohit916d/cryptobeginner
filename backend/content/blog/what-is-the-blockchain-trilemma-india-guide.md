@@ -121,7 +121,7 @@ If a project fails this check, you do not need to understand its technology in d
 
 The trilemma affects which network you use, but it does not change your tax duties. In India, gains from crypto transfers are taxed at a flat 30% (plus applicable surcharge and cess), and a 1% TDS applies on most crypto transactions above the threshold. These rules apply whether you transact on Bitcoin, Ethereum, or a fast new chain — the network does not change the tax treatment.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 Keep records of your transactions whichever network you use, including the network, the date, and the amount in INR. Good records make filing easier and protect you if questions ever arise.
 

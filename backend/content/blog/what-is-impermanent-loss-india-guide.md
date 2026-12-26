@@ -12,7 +12,7 @@ faqs:
   - question: "Can trading fees make up for impermanent loss?"
     answer: "Sometimes, but not always. Busy pools earn more in trading fees, which can offset a small price move. A large or fast price move can easily create a gap bigger than all the fees earned. Fees are never guaranteed, so beginners should treat them as a possible offset, not as protection."
   - question: "How does impermanent loss affect Indian users for tax?"
-    answer: "Indian users should record the deposit date, token amounts, INR values, fees earned, and withdrawal values for every pool, because later transfers can have tax consequences. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "Indian users should record the deposit date, token amounts, INR values, fees earned, and withdrawal values for every pool, because later transfers can have tax consequences. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
 ---
 
 # What Is Impermanent Loss? Liquidity Risk Explained
@@ -89,7 +89,7 @@ Any person or group promising that pool fees will definitely cover losses, or ad
 
 For Indian beginners, the practical side matters as much as the maths. Liquidity pools live in self-custody wallets connected to DeFi protocols, not inside your exchange account. That means no support team can reverse a deposit made to a fake pool website, a wrong contract, or an incorrect network. Verifying the official site and contract address from the protocol's own documentation is a basic safety habit, and your recovery phrase should never be typed into any pool or farming page.
 
-Records are equally important. Keep a simple sheet with the date of each deposit, the tokens and amounts, their INR value at deposit, fees earned, and the amounts and INR value at withdrawal. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. In general, gains on transfers of virtual digital assets are taxed at a flat 30% in India and 1% TDS applies on consideration for transfers in many situations, while the tax treatment of specific DeFi rewards and withdrawals can depend on the facts. Because Indian rules generally do not allow losses to be set off in the usual way, a pool result that looks mildly positive on screen can look different after tax. Clean records and professional advice for your own situation are worth far more than summaries on social media.
+Records are equally important. Keep a simple sheet with the date of each deposit, the tokens and amounts, their INR value at deposit, fees earned, and the amounts and INR value at withdrawal. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. In general, gains on transfers of virtual digital assets are taxed at a flat 30% in India and 1% TDS applies on consideration for transfers in many situations, while the tax treatment of specific DeFi rewards and withdrawals can depend on the facts. Because Indian rules generally do not allow losses to be set off in the usual way, a pool result that looks mildly positive on screen can look different after tax. Clean records and professional advice for your own situation are worth far more than summaries on social media.
 
 ## A Beginner's Check Before Judging Any Pool
 
@@ -109,7 +109,7 @@ Sometimes, but not always. Busy pools earn more in trading fees, which can offse
 
 ### How does impermanent loss affect Indian users for tax?
 
-Indian users should record the deposit date, token amounts, INR values, fees earned, and withdrawal values for every pool, because later transfers can have tax consequences. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Indian users should record the deposit date, token amounts, INR values, fees earned, and withdrawal values for every pool, because later transfers can have tax consequences. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Conclusion
 

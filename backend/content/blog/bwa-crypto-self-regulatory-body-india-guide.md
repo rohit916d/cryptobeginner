@@ -10,7 +10,7 @@ faqs:
   - question: "What is India's new crypto self-regulatory body?"
     answer: "It is the Bharat Web3 Association Self-Regulatory Body (BWA-SRB), an industry-led body launched on 28 October 2026 to set voluntary standards for India's virtual digital asset sector. It covers areas such as market integrity, cybersecurity, consumer protection, transparent token listings, grievance redressal and anti-money-laundering practices. It is not a government regulator and does not replace the RBI, SEBI or FIU-IND."
   - question: "Does the BWA self-regulatory body change crypto tax or legality in India?"
-    answer: "No. Crypto remains taxed in India at a flat 30% on gains with 1% TDS on many transactions, and it is still not legal tender. The SRB sets voluntary industry guidelines for its members; it cannot change tax law, grant licences or make crypto legal tender. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "No. Crypto remains taxed in India at a flat 30% on gains with 1% TDS on many transactions, and it is still not legal tender. The SRB sets voluntary industry guidelines for its members; it cannot change tax law, grant licences or make crypto legal tender. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
   - question: "What should Indian crypto beginners do differently after the SRB launch?"
     answer: "Nothing urgent changes for ordinary users. You can still check whether an exchange is FIU-IND registered, keep your own security habits strong, and treat any new 'SRB-approved' marketing claim with scepticism until you verify it. The practical value of the SRB will depend on whether member firms actually follow its guidelines and publish how they handle complaints — so watch for that evidence over the coming months rather than assuming protection on day one."
 ---
@@ -60,7 +60,7 @@ The SRB will also review members' governance and compliance practices periodical
 India still has no dedicated, comprehensive law for crypto assets. Instead, it currently governs crypto through a patchwork:
 
 - Crypto is not banned, but it is not legal tender either — you cannot be forced to accept it as payment, and the RBI has repeatedly warned about its risks.
-- Gains are taxed at a flat 30%, with 1% tax deducted at source (TDS) on many transactions. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+- Gains are taxed at a flat 30%, with 1% tax deducted at source (TDS) on many transactions. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 - Exchanges operating in India must register with Financial Intelligence Unit–India (FIU-IND) as reporting entities and follow anti-money-laundering rules, including the strengthened KYC guidelines issued in January 2026, which require a live selfie with liveness detection, a second identity document, and penny-drop bank verification.
 - A separate central bank digital currency, the e-Rupee, is being piloted by the RBI — but that is RBI-issued digital cash, not the same thing as Bitcoin or other VDAs.
 
@@ -124,7 +124,7 @@ Whatever the SRB becomes, the basics of staying safe do not change:
 It is the Bharat Web3 Association Self-Regulatory Body (BWA-SRB), an industry-led body launched on 28 October 2026 to set voluntary standards for India's virtual digital asset sector. It covers areas such as market integrity, cybersecurity, consumer protection, transparent token listings, grievance redressal and anti-money-laundering practices. It is not a government regulator and does not replace the RBI, SEBI or FIU-IND.
 
 **Does the BWA self-regulatory body change crypto tax or legality in India?**
-No. Crypto remains taxed in India at a flat 30% on gains with 1% TDS on many transactions, and it is still not legal tender. The SRB sets voluntary industry guidelines for its members; it cannot change tax law, grant licences or make crypto legal tender. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+No. Crypto remains taxed in India at a flat 30% on gains with 1% TDS on many transactions, and it is still not legal tender. The SRB sets voluntary industry guidelines for its members; it cannot change tax law, grant licences or make crypto legal tender. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 **What should Indian crypto beginners do differently after the SRB launch?**
 Nothing urgent changes for ordinary users. You can still check whether an exchange is FIU-IND registered, keep your own security habits strong, and treat any new "SRB-approved" marketing claim with scepticism until you verify it. The practical value of the SRB will depend on whether member firms actually follow its guidelines and publish how they handle complaints — so watch for that evidence over the coming months rather than assuming protection on day one.

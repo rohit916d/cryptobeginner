@@ -67,7 +67,7 @@ Indian exchanges make it easy to deposit rupees, and the methods they offer carr
 - **Netbanking / NEFT / IMPS:** Bank transfers may carry a small fixed fee or be free above a minimum amount, depending on the exchange and your bank.
 - **Debit/credit card deposits:** Some exchanges accept cards, but card deposits usually carry the highest deposit fee — sometimes a few percent — because the exchange pays card-processing charges.
 
-Note the distinction: the **deposit fee** is what the exchange charges you. Your bank may also charge separately. And a tax point worth knowing: deposits themselves are not taxable events in India — tax applies when you sell, swap, or spend crypto, or receive it as income (including airdrops and staking rewards). Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Note the distinction: the **deposit fee** is what the exchange charges you. Your bank may also charge separately. And a tax point worth knowing: deposits themselves are not taxable events in India — tax applies when you sell, swap, or spend crypto, or receive it as income (including airdrops and staking rewards). Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## 4. Withdrawal Fees: Getting Money Out
 

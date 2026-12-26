@@ -71,7 +71,7 @@ Layer 2 networks reduce fees; they do not remove risk. Bridges have historically
 
 Your personal safety rules stay exactly the same as on Layer 1. Never share your seed phrase with anyone, for any reason. Start with a tiny test transfer before moving a larger amount. Bookmark official websites instead of searching for them each time, because fake copies of popular network and wallet sites are common. And remember that a cheaper transaction is still a real transaction: a swap on a Layer 2 is just as final, and just as taxable, as one on the main chain.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. Swapping one token for another on any network counts as a transfer for tax purposes in India, so keep a simple record of dates, amounts in INR, and fees for every transaction, whichever network you used.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. Swapping one token for another on any network counts as a transfer for tax purposes in India, so keep a simple record of dates, amounts in INR, and fees for every transaction, whichever network you used.
 
 ## How to Use a Layer 2 Network: A Beginner Walkthrough
 

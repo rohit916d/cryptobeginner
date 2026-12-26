@@ -92,7 +92,7 @@ For Indian readers, the report's findings land in a market that has had its own 
 
 The tax angle is also specific to India, and it cuts against a common assumption. In some countries, selling at a loss creates a tax benefit, because the loss can be set off against gains. In India it cannot: losses on crypto transfers cannot be set off against other income, and gains are taxed at a flat 30% with 1% TDS on covered transfers. Selling at a loss therefore locks in the loss without creating any offset, which is one more reason to distinguish carefully between an unrealised loss — the value of your holding on screen — and a realized one.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 There is also a measurement point worth making for Indian readers. The figures in the Glassnode report are in dollars, and the rupee has weakened against the dollar in recent weeks — the rate used in this guide is about ₹93.75 to the dollar. That means the same dollar fall looks smaller in rupees than it does in dollars: a Bitcoin bought at $74,100 cost about ₹69.5 lakh, and at $62,000 it is worth about ₹58.1 lakh, a fall of roughly 16% in rupee terms against a 16% fall in dollars at a fixed rate — but if the rupee moves, the two numbers diverge. When you see a dollar figure in a global report, convert it at the current rate before judging what it means for your own holding.
 

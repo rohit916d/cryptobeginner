@@ -10,7 +10,7 @@ faqs:
   - question: "Do I need to pay anything to join a crypto bounty program?"
     answer: "No. A genuine bounty program never charges an entry fee, a registration fee, or a withdrawal fee. You are the one doing the work, so the project pays you — not the other way round. Any program that asks you to deposit crypto, pay for a premium slot, or buy tokens first is almost certainly a scam. Walk away and report the page if you can."
   - question: "Are bounty rewards taxed in India?"
-    answer: "Yes. Crypto received as a bounty reward is a virtual digital asset, so any gain when you later sell or swap it is taxed at a flat 30% plus applicable surcharge and cess, and 1% TDS usually applies on the transfer. Losses cannot be set off against gains. Keep a record of every reward — the date, the token, the quantity, and its approximate rupee value on the day you received it — so filing is straightforward. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "Yes. Crypto received as a bounty reward is a virtual digital asset, so any gain when you later sell or swap it is taxed at a flat 30% plus applicable surcharge and cess, and 1% TDS usually applies on the transfer. Losses cannot be set off against gains. Keep a record of every reward — the date, the token, the quantity, and its approximate rupee value on the day you received it — so filing is straightforward. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
   - question: "Can I earn a full-time income from crypto bounties?"
     answer: "For most people, no. Bounty rewards are usually small, many programs pay only the best submissions, and some pay in tokens that cannot be sold for months. Skilled work like bug bounties and technical writing pays far better than simple social-media tasks, but even then the income is irregular. Treat bounties as a way to learn, build a portfolio, and earn a little on the side — not as a replacement for a salary."
 ---
@@ -104,7 +104,7 @@ When you later sell or swap bounty tokens, any gain is taxed at a flat 30% plus 
 
 The practical habit is simple: keep a record of every reward. Note the date you received it, the token name, the quantity, and its approximate rupee value on that day. A simple spreadsheet is enough, and it makes tax filing far easier. Keep the same records for any sale, including the date, the amount, and the TDS deducted.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Are Bounty Programs Worth Your Time?
 

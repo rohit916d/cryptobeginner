@@ -76,7 +76,7 @@ For most Indian beginners, the first contact is simple: ETH appears as the secon
 
 Beyond holding ETH, Ethereum is usually the network behind your first steps into wider crypto. If you move crypto to your own wallet, you will likely meet Ethereum addresses (they start with "0x"), choose a network when withdrawing, and discover that sending tokens on the wrong network can mean losing them. That practical layer is where many beginners get hurt — not by price moves, but by copy-paste mistakes, wrong-network withdrawals and fake apps. Go slowly, test with tiny amounts, and double-check addresses.
 
-Tax applies here too, just as it does to Bitcoin. Profits on selling ETH are taxed under India's crypto rules, and TDS can apply on transactions. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. Keep records of every buy and sell from day one; reconstructing them later is miserable.
+Tax applies here too, just as it does to Bitcoin. Profits on selling ETH are taxed under India's crypto rules, and TDS can apply on transactions. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. Keep records of every buy and sell from day one; reconstructing them later is miserable.
 
 ## The Honest Risks of Ethereum
 

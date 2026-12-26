@@ -101,7 +101,7 @@ Finally, do not panic about your funds. Nothing in the reporting so far suggests
 
 ## The Tax and Regulation Position Is Unchanged
 
-For completeness: this breach changes nothing about the tax or regulatory position of Indian crypto users. Gains on crypto transfers are taxed at a flat 30% plus a 4% cess, with 1% TDS on sales, and those rules apply whether or not your data was exposed in a vendor breach. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+For completeness: this breach changes nothing about the tax or regulatory position of Indian crypto users. Gains on crypto transfers are taxed at a flat 30% plus a 4% cess, with 1% TDS on sales, and those rules apply whether or not your data was exposed in a vendor breach. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 The regulatory picture is also unchanged. The ED's FEMA investigation into CoinDCX and Delta Exchange, which began with searches on 4–5 November, is a separate matter and remains open, with no charges or findings announced. The Plotline breach is a data-security incident, not a regulatory finding, and it should not be confused with the investigation. Likewise, the exchange's FIU-IND registration as a reporting entity under the Prevention of Money Laundering Act is about anti-money-laundering compliance, not a guarantee of data security — and this incident is a reminder of the difference.
 

@@ -88,7 +88,7 @@ First, **do not read wallet movement as a market signal**. Headlines about billi
 
 Second, **understand your own UTXOs before copying anyone**. If you withdraw small amounts repeatedly, your wallet accumulates small UTXOs, and future spending may involve higher fees or a consolidation decision. That is a practical wallet-management question, not an urgent one, and it should be weighed against the privacy linkage described above.
 
-Third, **keep records**. Moving bitcoin between wallets you control is different from selling it, but Indian tax compliance still depends on clear records of purchases, transfers, fees and sales. Gains from virtual digital assets in India are generally taxed at a flat 30% rate, and 1% TDS applies on transfers in many situations. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. Keeping dates, amounts in rupees and transaction IDs for every movement makes that filing far easier, whatever the current rules require.
+Third, **keep records**. Moving bitcoin between wallets you control is different from selling it, but Indian tax compliance still depends on clear records of purchases, transfers, fees and sales. Gains from virtual digital assets in India are generally taxed at a flat 30% rate, and 1% TDS applies on transfers in many situations. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. Keeping dates, amounts in rupees and transaction IDs for every movement makes that filing far easier, whatever the current rules require.
 
 ## Conclusion
 

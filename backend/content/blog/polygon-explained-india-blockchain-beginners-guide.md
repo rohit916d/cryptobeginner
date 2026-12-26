@@ -12,7 +12,7 @@ faqs:
   - question: "What is the difference between MATIC and POL?"
     answer: "MATIC was Polygon's original token; POL is its replacement after a 2024 network upgrade. POL now powers gas fees and staking on the Polygon network. If you see old guides or apps mentioning MATIC, they usually mean POL — most exchanges and wallets completed the migration automatically."
   - question: "Do I need to pay tax on Polygon transactions in India?"
-    answer: "Yes. Polygon transactions are crypto transactions, so India's rules apply: 30% tax on profits from selling or swapping POL, plus 1% TDS deducted by Indian exchanges on transfers. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "Yes. Polygon transactions are crypto transactions, so India's rules apply: 30% tax on profits from selling or swapping POL, plus 1% TDS deducted by Indian exchanges on transfers. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
 ---
 
 Most global blockchains were born in the US or Europe. **Polygon** is the big exception — and for Indian beginners, that makes it worth understanding. Polygon is a blockchain built to make Ethereum faster and cheaper to use, and it was founded by Indian engineers. If you have ever been quoted an Ethereum fee of several hundred rupees for a tiny transaction and wondered why crypto has to be so expensive, Polygon is one of the answers the industry built.
@@ -86,7 +86,7 @@ Polygon solves the fee problem — it does not solve the risk problem. Be clear-
 - **Bridging risk.** Moving assets between Ethereum and Polygon uses software called a **bridge**. Bridges have been hacked repeatedly across the industry, sometimes for hundreds of crores of rupees. Only use well-established bridges, and move large amounts with extra caution.
 - **It is still crypto.** POL's price swings like any crypto asset. The network being useful does not make its token a safe investment — those are completely different things.
 - **Scam impersonation.** Fake "Polygon airdrop" and "POL giveaway" scams target beginners on Telegram and WhatsApp, often using Polygon's Indian fame as bait. Polygon has never asked random users to send tokens to receive more back — any message claiming otherwise is a scam.
-- **Regulatory reality.** Using Polygon changes nothing about Indian law. Profits from selling or swapping POL are taxed at 30%, and Indian exchanges deduct 1% TDS on transfers. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+- **Regulatory reality.** Using Polygon changes nothing about Indian law. Profits from selling or swapping POL are taxed at 30%, and Indian exchanges deduct 1% TDS on transfers. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Should You "Invest" in POL? Read This First
 

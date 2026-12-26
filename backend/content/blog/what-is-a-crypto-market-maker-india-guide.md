@@ -128,7 +128,7 @@ For Indian users, market makers mostly work behind the scenes on the exchanges y
 A few India-specific points are worth remembering:
 
 - **INR pairs can be thinner than USDT pairs.** A BTC/INR pair may have wider spreads than the same coin's USDT pair on a global exchange, because fewer market makers quote in rupees. That is normal, but it means your effective cost can be slightly higher on INR pairs.
-- **Tax applies the same way regardless of liquidity.** In India, gains from selling crypto are taxed at a flat 30% plus applicable surcharge and cess, with 1% TDS on transfers above the threshold. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+- **Tax applies the same way regardless of liquidity.** In India, gains from selling crypto are taxed at a flat 30% plus applicable surcharge and cess, with 1% TDS on transfers above the threshold. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 - **Keep records of every trade.** Even if a market maker filled your order in a second, you still need the date, price and quantity for your tax records. Your exchange's trade history download is the simplest source.
 - **Beware of "market maker" job and investment offers.** Scammers in India use the term in fake work-from-home offers and guaranteed-return schemes. Real market-making firms do not recruit through WhatsApp groups or promise fixed daily profits.
 

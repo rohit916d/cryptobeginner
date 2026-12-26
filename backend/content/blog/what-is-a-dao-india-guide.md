@@ -12,7 +12,7 @@ faqs:
   - question: "How does voting work in a DAO?"
     answer: "A member first publishes a proposal explaining an idea and its cost. Other members then vote during a fixed period, often with weight linked to the governance tokens they hold, and a minimum quorum may be required. If the proposal passes, a smart contract or a trusted multisig team carries out the approved action, such as paying a contributor from the treasury."
   - question: "Are DAOs legal in India and how is tax handled?"
-    answer: "India has no dedicated DAO law and a DAO is not automatically a recognised company or partnership, so legal responsibility can be unclear. Crypto received through a DAO may still create tax events. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing and keep full records."
+    answer: "India has no dedicated DAO law and a DAO is not automatically a recognised company or partnership, so legal responsibility can be unclear. Crypto received through a DAO may still create tax events. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing and keep full records."
 ---
 
 # What Is a DAO? Decentralized Organizations Explained
@@ -103,7 +103,7 @@ For Indian readers, three practical points matter most.
 
 First, access and payments. Joining discussions is usually free, but voting often requires holding a token in a self-custody wallet, which means paying network fees and taking full responsibility for your recovery phrase. Buying any token through an Indian exchange such as CoinDCX, WazirX, or ZebPay involves KYC and INR deposits through UPI or bank transfer, but holding an exchange balance does not automatically give you DAO voting rights — voting normally happens from your own wallet.
 
-Second, tax. Receiving tokens for DAO work, grants, or rewards can be taxable income, and selling or swapping tokens is a transfer. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. In India, gains on crypto transfers are generally taxed at a flat 30%, losses cannot be set off in the usual way, and 1% TDS applies on sale consideration in many cases, including on many foreign or decentralised platforms where the buyer may need to handle it. Keep records of every receipt and transfer: date, value in INR, wallet addresses, and the proposal or payment reference.
+Second, tax. Receiving tokens for DAO work, grants, or rewards can be taxable income, and selling or swapping tokens is a transfer. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. In India, gains on crypto transfers are generally taxed at a flat 30%, losses cannot be set off in the usual way, and 1% TDS applies on sale consideration in many cases, including on many foreign or decentralised platforms where the buyer may need to handle it. Keep records of every receipt and transfer: date, value in INR, wallet addresses, and the proposal or payment reference.
 
 Third, regulation. Indian crypto exchanges operate under FIU-IND registration and PMLA obligations, but a global DAO itself usually sits outside that framework. That means fewer protections if something goes wrong. Treat participation as an advanced learning activity, not a beginner's first step.
 
@@ -123,7 +123,7 @@ A member first publishes a proposal explaining an idea and its cost. Other membe
 
 ### Are DAOs legal in India and how is tax handled?
 
-India has no dedicated DAO law and a DAO is not automatically a recognised company or partnership, so legal responsibility can be unclear. Crypto received through a DAO may still create tax events. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing and keep full records.
+India has no dedicated DAO law and a DAO is not automatically a recognised company or partnership, so legal responsibility can be unclear. Crypto received through a DAO may still create tax events. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing and keep full records.
 
 ## Conclusion
 

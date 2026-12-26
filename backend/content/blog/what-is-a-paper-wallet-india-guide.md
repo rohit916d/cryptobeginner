@@ -82,7 +82,7 @@ First, **printing and storage habits matter**. In many Indian households, import
 
 Second, **scams still use the paper wallet idea**. Fraudsters have sold "pre-loaded paper wallets" or sent printed keys as part of fake giveaways. A paper wallet created by someone else is never safe — the creator always keeps a copy of the key. Only ever use a key you generated yourself, and treat any gifted or pre-printed wallet as compromised.
 
-Third, **tax records still apply**. Crypto received or held through any method — including a paper wallet — is part of your tax picture in India. When you eventually move or sell those funds, keep records of dates, amounts, and wallet addresses. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Third, **tax records still apply**. Crypto received or held through any method — including a paper wallet — is part of your tax picture in India. When you eventually move or sell those funds, keep records of dates, amounts, and wallet addresses. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## If You Already Have a Paper Wallet
 

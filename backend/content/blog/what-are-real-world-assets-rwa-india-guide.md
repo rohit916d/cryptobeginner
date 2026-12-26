@@ -107,7 +107,7 @@ India does not yet have a dedicated law for tokenised real-world assets. There i
 
 That creates three practical points for Indians. First, check whether the platform is registered with FIU-IND, India's Financial Intelligence Unit, which oversees crypto platforms serving Indian users. A platform that is not registered may still be reachable online, but using it carries extra risk and fewer protections. Second, keep records of every transaction — dates, amounts in INR, platform, and token — because you will need them for tax filing. Third, remember that gains from crypto tokens, including RWA tokens, fall under India's crypto tax rules.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 There is also a scam angle. As RWA becomes a popular search term, fake platforms appear offering "tokenised" property or gold with no real asset behind them. The pattern is familiar from other crypto scams: a polished website, promises of steady returns, and pressure to deposit quickly. A genuine RWA product will show you the legal documents, the custodian, and the audit reports. If a platform cannot show you those, walk away.
 

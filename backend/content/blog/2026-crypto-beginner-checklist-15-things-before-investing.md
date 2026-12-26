@@ -10,7 +10,7 @@ faqs:
   - question: "How much money should a beginner put into crypto?"
     answer: "There is no fixed number, but a widely taught principle is to only use surplus money — funds you can afford to lose without affecting rent, EMIs, or emergency savings. Many educators suggest starting with a very small amount, such as a few hundred rupees, purely to learn how wallets and exchanges work. Crypto is highly volatile, so sizing your position small while learning is the safer approach."
   - question: "Do I need to pay tax on crypto gains in India?"
-    answer: "Yes. India taxes crypto gains at a flat 30% (plus surcharge and cess), with 1% TDS deducted on transfers — these rules were current as of September 2026, so verify the latest position before filing. Keeping a record of every buy, sell, and transfer from day one makes tax reporting far easier. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "Yes. India taxes crypto gains at a flat 30% (plus surcharge and cess), with 1% TDS deducted on transfers — these rules were last checked in December 2026, so verify the latest position before filing. Keeping a record of every buy, sell, and transfer from day one makes tax reporting far easier. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
   - question: "Is it safe to keep my crypto on an exchange?"
     answer: "Exchanges are convenient for buying and selling, but coins held on an exchange are in the exchange's custody, not truly yours — if the exchange halts withdrawals or shuts down, your funds can be at risk. Most educators recommend moving larger holdings to a personal wallet where you control the private keys or seed phrase. For a beginner, a common pattern is keeping small trading amounts on the exchange and larger amounts in a self-custody wallet."
 ---
@@ -35,7 +35,7 @@ Crypto investing requires understanding three moving parts: exchanges (where you
 
 India taxes gains from virtual digital assets at a flat 30% (plus applicable surcharge and cess), and 1% TDS is deducted on qualifying transfers. You don't need to become a tax expert — but you should know these basics *before* you trade, because every buy, sell, swap, and airdrop can be a taxable event, and cleaning up a year of missing records is painful. Set up a simple habit now: a spreadsheet or notebook logging every transaction's date, amount, and INR value.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Part 2: Protect Your Money and Your Identity
 

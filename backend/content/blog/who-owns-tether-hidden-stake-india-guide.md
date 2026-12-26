@@ -88,7 +88,7 @@ What does not change is the day-to-day experience. USDT still trades near one do
 
 What does change is the diligence checklist. A stablecoin is only as good as its issuer, and an issuer is a company with owners, managers, auditors and regulators. When a major shareholder turns out to have been undisclosed, the reasonable response is not panic but a sharper version of the checks you should already be doing: use only FIU-IND-registered platforms, check that the platform you use discloses its own reserves or audits, keep records of every purchase and sale, and never treat a stablecoin as equivalent to a bank deposit — it is a private company's promise, backed by that company's reserves, not a government guarantee.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## What to Watch Next
 

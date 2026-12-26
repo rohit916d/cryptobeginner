@@ -119,7 +119,7 @@ New-token sales carry risks that are bigger and less obvious than ordinary crypt
 
 **Regulatory uncertainty.** India has no dedicated law for crypto launchpads, and rules can change. A platform that works for Indian users today may restrict access tomorrow. Using an offshore platform also raises questions about how to report the activity for tax.
 
-**Tax note:** crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. Gains from launchpad tokens are treated like other crypto gains, and you should keep a record of the purchase price, date, fees, and sale details for every transaction.
+**Tax note:** crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. Gains from launchpad tokens are treated like other crypto gains, and you should keep a record of the purchase price, date, fees, and sale details for every transaction.
 
 ## How to Check a Launchpad Before Using It
 

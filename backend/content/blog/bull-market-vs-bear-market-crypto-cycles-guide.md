@@ -91,7 +91,7 @@ In a bear market, the mistakes are panic and misinformation. Beginners may belie
 
 You cannot control which phase the market is in, but you can control your learning and records. First, learn the vocabulary in this guide so headlines stop sounding mysterious. Second, when a group claims a new bull market has begun, ask what time period and data they are using; a one-day rise is not a cycle. Third, keep a simple record of any transactions, with dates, quantities, and values in INR.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. The cycle phase does not change your tax duties: profits on transfers are taxed under India's virtual digital asset rules, and 1% TDS may apply on certain transactions whether prices are rising or falling. Depositing INR through UPI does not remove these duties; the taxable event is generally the transfer itself.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. The cycle phase does not change your tax duties: profits on transfers are taxed under India's virtual digital asset rules, and 1% TDS may apply on certain transactions whether prices are rising or falling. Depositing INR through UPI does not remove these duties; the taxable event is generally the transfer itself.
 
 Finally, protect your time. Reading one solid explainer beats following daily price predictions, which are guesses presented as certainty.
 

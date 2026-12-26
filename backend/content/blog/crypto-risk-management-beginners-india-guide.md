@@ -91,7 +91,7 @@ Custody is part of risk management too. Money left on an exchange depends on tha
 
 Good records are a quiet form of protection. Save deposit proofs, trade history, fees, wallet addresses and withdrawal records. Screenshots alone are not enough; download statements from exchanges such as CoinDCX, WazirX or ZebPay where available, and keep backups.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. In India, gains on virtual digital assets are generally taxed at 30 percent plus applicable surcharge and cess, losses generally cannot be set off against other gains, and 1 percent TDS generally applies on transfers above the relevant thresholds. Because losses receive harsh treatment, risk management matters even more: a strategy that wins small amounts and loses large amounts can leave you with both a market loss and a tax bill. When amounts are significant, consult a qualified tax professional.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. In India, gains on virtual digital assets are generally taxed at 30 percent plus applicable surcharge and cess, losses generally cannot be set off against other gains, and 1 percent TDS generally applies on transfers above the relevant thresholds. Because losses receive harsh treatment, risk management matters even more: a strategy that wins small amounts and loses large amounts can leave you with both a market loss and a tax bill. When amounts are significant, consult a qualified tax professional.
 
 ## A Simple Beginner Risk Checklist
 

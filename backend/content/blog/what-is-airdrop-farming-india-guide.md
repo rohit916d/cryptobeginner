@@ -103,7 +103,7 @@ If you decide to try airdrop farming, run through this checklist for every new p
 
 Free tokens are not free from tax. In India, tokens received from an airdrop are treated as income from virtual digital assets. When you later sell or swap them, the gain is taxed at a flat 30% plus applicable surcharge and cess, and a 1% TDS often applies to the transfer. Losses cannot be set off against gains from other crypto, and they cannot be carried forward.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 This matters for farmers because airdrop rewards arrive as tokens, not rupees. You need the token's INR value on the day you received it for your records, and you need the same for the day you sell. If you farm ten projects and each gives a small reward, that is ten sets of records. Many beginners discover the paperwork only at tax-filing time, when reconstructing months of transactions is painful.
 

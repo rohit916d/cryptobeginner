@@ -1,7 +1,7 @@
 ---
 title: "How Crypto Scammers Contact You: 7 Channels and Tactics to Recognize"
 category: Security
-excerpt: "Scams don't start with a scam — they start with a message. Learn the 7 channels crypto scammers use to reach you, from fake Google ads to WhatsApp 'wrong numbers,' and how to shut each one down."
+excerpt: "India me crypto beginners ko target karne wale sabse aam scams — pehchan, red flags aur bachne ke practical steps, simple bhasha me."
 read_time: 7
 author: Crypto Beginner Editorial Team
 cover_image: /covers/security.jpg

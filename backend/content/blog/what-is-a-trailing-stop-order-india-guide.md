@@ -12,7 +12,7 @@ faqs:
   - question: "What trailing distance should a beginner use?"
     answer: "There is no single right distance — it depends on how much the coin normally moves in a day. A 2% distance on a coin that regularly swings 8% in a day will trigger quickly, while a 15% distance may rarely trigger at all. Beginners often start with a wider distance on volatile coins and treat the order as a safety net, not a profit-maximisation tool."
   - question: "Is a trailing stop taxed the same way as any other crypto sale in India?"
-    answer: "Yes. Selling crypto through a trailing stop is still a transfer of a virtual digital asset, so the gains are taxed at the flat 30% rate and 1% TDS applies on the sale value above the threshold. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing."
+    answer: "Yes. Selling crypto through a trailing stop is still a transfer of a virtual digital asset, so the gains are taxed at the flat 30% rate and 1% TDS applies on the sale value above the threshold. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing."
 ---
 
 # What Is a Trailing Stop Order? Beginner's Guide India
@@ -110,7 +110,7 @@ Remember that the distance is a percentage of the peak price, not of your purcha
 
 **2. Using it on every holding.** A trailing stop is a trading tool. Using it on a long-term holding turns normal volatility into an unwanted sale, and every sale is a taxable event in India.
 
-**3. Forgetting about taxes.** Every sale, including a sale triggered by a trailing stop, is a transfer of a virtual digital asset. Gains are taxed at a flat 30% rate, and 1% TDS applies on the sale value above the threshold. A trailing stop that fires five times in a month creates five tax events. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+**3. Forgetting about taxes.** Every sale, including a sale triggered by a trailing stop, is a transfer of a virtual digital asset. Gains are taxed at a flat 30% rate, and 1% TDS applies on the sale value above the threshold. A trailing stop that fires five times in a month creates five tax events. Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 **4. Assuming the exchange will always execute.** Orders can fail during extreme volatility, exchange outages, or maintenance. A trailing stop is a tool, not a guarantee. It does not replace checking your account.
 

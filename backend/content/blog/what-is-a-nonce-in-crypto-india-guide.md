@@ -127,7 +127,7 @@ You do not need to understand nonces deeply to use crypto safely. But seeing one
 4. **Check your own wallet.** If you use a self-custody wallet, open your transaction history. The transactions are listed in nonce order, even if the wallet does not show the number directly. Some wallets show it under "advanced" transaction details.
 5. **Keep your records.** If you ever move crypto between an Indian exchange and your own wallet, note the transaction hash and the date. You will need these records for tax filing, since every transfer is a data point for your Schedule VDA reporting. A nonce on its own is not a tax record — but the transaction it belongs to is.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## The Bottom Line
 

@@ -12,7 +12,7 @@ faqs:
   - question: "Do I need to buy crypto to use Web3?"
     answer: "To simply read, learn, and browse Web3 apps, no. But to actually transact — swap tokens, mint an NFT, vote in a DAO — you need a crypto wallet funded with a small amount of the network's native token to pay transaction fees. Start with tiny amounts you can afford to lose completely, and treat the first few weeks as paid learning, not investing."
   - question: "Is Web3 legal in India?"
-    answer: "India has no law banning Web3 or crypto. Tokens are legal to hold and trade, but profits are taxed at 30% plus applicable surcharge, with 1% TDS on transfers — these rates were current as of September 2026, so verify the latest rules before filing. Use FIU-IND registered platforms, stay alert to scams, and remember regulation is still evolving."
+    answer: "India has no law banning Web3 or crypto. Tokens are legal to hold and trade, but profits are taxed at 30% plus applicable surcharge, with 1% TDS on transfers — these rates were last checked in December 2026, so verify the latest rules before filing. Use FIU-IND registered platforms, stay alert to scams, and remember regulation is still evolving."
 ---
 
 You've probably heard the word **Web3** thrown around — in YouTube thumbnails, startup pitches, and crypto Twitter threads. It sounds futuristic and important, but most explanations either drown you in jargon or hype it like a get-rich scheme. So let's do something different: explain Web3 in plain language, with honest pros and cons, and examples that make sense if you live in India.

@@ -115,7 +115,7 @@ Most Indian exchanges that are registered with FIU-IND offer spot trading — bu
 
 There are also practical problems: deposits and withdrawals may not support INR or UPI, customer support may be unreachable, and dispute resolution is difficult across borders. For a beginner, these are strong reasons to stay away, regardless of what an influencer promises.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing. In India, gains from virtual digital assets are taxed at 30%, and a 1% TDS generally applies on transfers, with no set-off of losses against other income. Options trades would fall under the same broad tax framework, but the exact reporting depends on the platform and the nature of the transaction — keep complete records of every trade, premium paid, and settlement, and consult a tax professional before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing. In India, gains from virtual digital assets are taxed at 30%, and a 1% TDS generally applies on transfers, with no set-off of losses against other income. Options trades would fall under the same broad tax framework, but the exact reporting depends on the platform and the nature of the transaction — keep complete records of every trade, premium paid, and settlement, and consult a tax professional before filing.
 
 ## Five Warning Signs in Options Promotions
 

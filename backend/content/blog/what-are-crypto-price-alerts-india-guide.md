@@ -145,7 +145,7 @@ A price alert does not create any tax. Tax only arises when you actually buy, se
 
 Keep a simple record of every sale an alert leads to — the date, the coin, the amount, and the price. This makes filing much easier later, because India taxes crypto gains at a flat 30% with no loss set-off, and every transfer needs to be reported in Schedule VDA of your income tax return.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## Your 5-Minute Price Alert Checklist
 

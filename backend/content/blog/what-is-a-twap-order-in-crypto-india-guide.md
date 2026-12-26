@@ -123,7 +123,7 @@ If you are considering a TWAP order, run through this checklist first. It takes 
 6. **Stay available.** A TWAP order runs on its own, but you should still be able to cancel it if the market moves sharply or news breaks.
 7. **Use only a registered exchange.** Check that your exchange is registered with FIU-IND and offers TWAP inside its own platform. Never run TWAP through a third-party tool that asks for your login or recovery phrase.
 
-Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were current as of September 2026. Verify the latest rules before filing.
+Tax note: crypto tax rules can change — the 30% rate and 1% TDS described here were last checked in December 2026. Verify the latest rules before filing.
 
 ## The Bottom Line
 
